@@ -1,202 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/21/576362",
-      "title_hash": "81c452a425aa9795292373d3eabd0ed6d027fe18",
-      "title": "Prithvi Highway closed for five hours daily starting today",
-      "category": "action",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16103",
-      "title_hash": "6908e549e6b627638e8a03740111bad250457a4d",
-      "title": "Tribhuvan University IOST releases M.Sc. II Semester exam schedule",
-      "category": "education_tu",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/liveblog/2026/11/21/iran-war-live-saudi-led-coalition-repels-houthi-missiles",
-      "title_hash": "6e5a490a4c473429f8125b343f5f11217f75b5e9",
-      "title": "Saudi coalition intercepts Houthi missiles amid ongoing regional conflict",
-      "category": "world_major",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/576388",
-      "title_hash": "b65fa9f829bdbd3efb880971a3081298150f6467",
-      "title": "Nepal Rastra Bank publishes official foreign currency exchange rates",
-      "category": "bank_local",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74960793",
-      "title_hash": "135f9626ab961eca70022c2ba93d181a290d6038",
-      "title": "Jimoto no Ijimekko-tachi manga gets television anime adaptation",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74961677",
-      "title_hash": "f540c199119e0b7e67288b4a186e2da10833b206",
-      "title": "Kaketa Tsuki no Mercedes anime adaptation announces supporting cast",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74960710",
-      "title_hash": "de9a64b3ddce8ef4e417aed27b347779c8062afa",
-      "title": "Pen to Wappa to Jijitsukon anime unveils production details and promo",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74961851",
-      "title_hash": "bb209558bd8c1b82ea84a0293d5da4cedd5cd66c",
-      "title": "Takamine-san manga series announces upcoming serialization conclusion",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74961958",
-      "title_hash": "5b311b489415067c2a897b9cc2f6686faf064f61",
-      "title": "Tougen Anki anime adaptation reveals additional cast members",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/fifa-afc-nepal-football-crisis.html",
-      "title_hash": "e762efde69c0e61c0d43666e585e6c8f1b3b0467",
-      "title": "FIFA and AFC advance talks to resolve football suspension in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/576385",
-      "title_hash": "1934da1e22f6b3620f0e7fb894f09b6bc4bb25c9",
-      "title": "Police arrest two Indian nationals with marijuana in Chitwan district",
-      "category": "nepal",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/576398",
-      "title_hash": "a7d830bd11151c632ff8f3eb7f732cd0250c30de",
-      "title": "Kathmandu Valley Temperature Drops to 8.3 Degrees Celsius",
-      "category": "local_city",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486",
-      "title_hash": "84d4aa371ed85ee6d6ba49a6cc71ad94a00638e1",
-      "title": "PHP 8.6 Update Introduces Stricter Default Behaviors",
-      "category": "tech_career",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/576401",
-      "title_hash": "60c24e4233c9adfb8d226258e1d244d9b5f1d6aa",
-      "title": "Lumbini Lions and Sudurpaschim Royals Face Off in Nepal Premier League Final",
-      "category": "nepal",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "polygon.com/the-witcher-4-physical-release-cd-projekt-red-ps5",
-      "title_hash": "28d236f582508d7325698c6740c9c5195a10c6f4",
-      "title": "CD Projekt Red Shares Update Regarding Physical Release Plans for The Witcher 4",
-      "category": "gaming",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/national-hackathon-begins-in-sudurpaschim-university",
-      "title_hash": "b2198ffa9d13c7d203f243ed82fb42652bcbed50",
-      "title": "Sudurpaschim University Commences National Hackathon with Ten Teams",
-      "category": "nepal",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/doraemon-anime-1-hour-new-year-special-to-feature-new-tool/.244044",
-      "title_hash": "0e06c18ebfa37272e9b5c79bc058d4f9918e20f5",
-      "title": "Doraemon Anime Announces 1-Hour New Year's Special Featuring Secret Tool Memo",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/japanese-animation-tv-ranking-november-9-15/.244015",
-      "title_hash": "50c191cdbb4492a8551f4eee35de03ef0e6c6e32",
-      "title": "Japanese Animation TV Ranking for November 9-15 Released",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/suu-morishita-a-sign-of-affection-manga-ends-in-3-chapters/.244046",
-      "title_hash": "efc47f046c4a1272d20d83d04c0d19e596a23578",
-      "title": "Suu Morishita's 'A Sign of Affection' Manga Set to End in Three Chapters",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/please-put-them-on-takamine-san-manga-ends-in-january/.244048",
-      "title_hash": "b72693937bec630c65891aa91c711c6e85f35231",
-      "title": "Yuuichi Hiiragi's 'Please Put Them On, Takamine-san' Manga Ending in January",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/omniscient-reader-viewpoint-webtoon-returns-with-season-2-on-november-24/.244045",
-      "title_hash": "589c6041f613e9aa730c0e400bb930b0f1cff6f8",
-      "title": "Omniscient Reader's Viewpoint Webtoon Season 2 Premieres on November 24",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/c6wy0qj7w5zqo",
-      "title_hash": "47575a3ca822e495f598438a9a2685679baf78f2",
-      "title": "Zelenskyy Characterizes Crimean Bridge Strikes as Fair Response Amid Aerial Attacks",
-      "category": "world_major",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2062661/gorkhas-senior-citizens-home-comes-into-operation",
-      "title_hash": "6abd3f14ab3962e8f689f840b39035e3328f833c",
-      "title": "Gorkha Municipality Opens Senior Citizens Home in Chepetar",
-      "category": "local_city",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-21/tamon-b-side-anime-gets-2nd-season/.244056",
-      "title_hash": "afb72a3bd247ae05cec5f65b09eb0bfff949edde",
-      "title": "Tamon's B-Side Anime Officially Confirms Second Season in Production",
-      "category": "anime",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/rpg/deltarune-chapter-6-is-structurally-complete-while-development-has-begun-on-chapter-7-according-to-toby-fox",
-      "title_hash": "43bc13267a0acbb170062333fcbfe5a6eb8d873c",
-      "title": "Deltarune Chapter 6 Structurally Complete with Development Underway on Chapter 7",
-      "category": "gaming",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/sports/lumbini-lions-set-156-run-target-for-sudurpaschim-royals-in-npl-final",
-      "title_hash": "76ee2deeb2d647d63c17dc24eb899828ccfde3c1",
-      "title": "Lumbini Lions Set 156-Run Target for Sudurpaschim Royals in Nepal Premier League Final",
-      "category": "nepal",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/nov/21/trump-class-warships",
-      "title_hash": "77541cb91d7c340119fca62b0243d6062a3c7953",
-      "title": "CBO Report Warns US Navy Fleet Costs Have Blown Out Due to New Warship Commitments",
-      "category": "world_major",
-      "date_sent": "2026-11-21"
-    },
-    {
-      "url_normalized": "theregister.com/offbeat/2026/11/21/chatgpt-shrunk-down-to-run-on-a-super-nintendo/5311418",
-      "title_hash": "12dee7ea6a08fdc9e098213f15fa6a73d8942b9a",
-      "title": "ChatGPT Model Shrunk Down to Execute on Super Nintendo Entertainment System",
-      "category": "tech_career",
-      "date_sent": "2026-11-21"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/11/2062777/prime-minister-balen-to-visit-india-today-meet-modi-tomorrow",
       "title_hash": "dabccc4c0c4611f3a5b17ab72d02a7ba0c813bb7",
       "title": "PM Balendra Shah begins two-day state visit to India",
@@ -1091,6 +895,41 @@
       "title": "Victoria Coalition Secures Majority Government in 2026 State Election",
       "category": "world_major",
       "date_sent": "2026-11-28"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/11/2067067/narayangadh-muglin-road-to-be-closed-for-5-hours-daily-from-today",
+      "title_hash": "013cb5b2b29bf65019a189c503358c48b79d8884",
+      "title": "Narayangadh-Mugling Road to Be Closed for 5 Hours Daily Starting Today",
+      "category": "action",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/577405",
+      "title_hash": "ed141507a966ff8580e84b5fe3da8b0a38c67450",
+      "title": "Government Approves One-Year Extension for US-Funded MCC Projects in Nepal",
+      "category": "nepal",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.244079",
+      "title_hash": "3c8f3430320b54f2435abde29350b2c08e699f0c",
+      "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga Series",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo",
+      "title_hash": "a564868e2de763035f0cfe7eba2c4f77c03769e1",
+      "title": "Game of Thrones Prequel A Knight of the Seven Kingdoms Season 2 Confirmed for 2027",
+      "category": "gaming",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "title_hash": "f4b2a82355b4eb68f098bd0bf7ef81b92dbecdf6",
+      "title": "Subnautica 2 First Major Update Scheduled for Next Week with New Mech Suit and Leviathan",
+      "category": "gaming",
+      "date_sent": "2026-11-29"
     }
   ]
 }
