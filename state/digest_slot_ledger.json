@@ -208,8 +208,8 @@
     "2026-11-29": {
       "morning": {
         "built_at": "2026-11-29T00:58:49Z",
-        "source_health_state": "degraded",
-        "story_count": 5
+        "source_health_state": "partial",
+        "story_count": 6
       }
     }
   },

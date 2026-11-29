@@ -930,6 +930,48 @@
       "title": "Subnautica 2 First Major Update Scheduled for Next Week with New Mech Suit and Leviathan",
       "category": "gaming",
       "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/577422",
+      "title_hash": "bdf8ddca7632c2ff290fca419577adc01d5ff9a4",
+      "title": "Nepal Rastra Bank Fixes Foreign Currency Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+      "title_hash": "6ff1b262892aa46451dd2a84395f5e5e174228bc",
+      "title": "Oil Tanker Catches Fire Near Strait of Hormuz Following Naval Mine Detonation",
+      "category": "world_major",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "title_hash": "e3e3e83fdfda0d4a05bbeebcf2785702ec01de17",
+      "title": "Magnitude 5 Earthquake Strikes Los Angeles Area Triggering Over 40 Aftershocks",
+      "category": "world_major",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "polygon.com/netflix-persona-tv-show-live-action",
+      "title_hash": "b2af080a824504eca66fa1e5aef6813311b4b99c",
+      "title": "Netflix Announces Live-Action Adaptation for Atlus Persona Franchise",
+      "category": "gaming",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/577424",
+      "title_hash": "7112a57bc2a7be365f0ad7041812d81f9951416d",
+      "title": "Energy Minister Inspects Flood-Damaged Infrastructure in Myagdi and Parbat",
+      "category": "nepal",
+      "date_sent": "2026-11-29"
+    },
+    {
+      "url_normalized": "theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "title_hash": "87033d995e84ecc3cb8dd7040b21f02cb9679b4f",
+      "title": "Victorian Coalition Wins Majority Government in Australian State Election",
+      "category": "world_major",
+      "date_sent": "2026-11-29"
     }
   ]
 }
