@@ -577,7 +577,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "latest_development": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "alerted": false,
@@ -587,7 +587,7 @@
       "in_evening": "2026-11-01",
       "deadline": "2026-11-23",
       "effective_date": "2026-11-23",
-      "updated_at": "2026-11-30T07:21:38+05:45"
+      "updated_at": "2026-11-30T18:41:48+05:45"
     },
     {
       "event_id": "evt-15d07f280a39",
@@ -1417,7 +1417,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "latest_development": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "alerted": false,
@@ -1427,7 +1427,7 @@
       "in_evening": null,
       "deadline": "2026-11-03",
       "effective_date": "2026-11-02",
-      "updated_at": "2026-11-30T07:21:38+05:45"
+      "updated_at": "2026-11-30T18:41:48+05:45"
     },
     {
       "event_id": "evt-db4899fdc78b",
@@ -16775,7 +16775,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -16785,7 +16785,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-11-30T07:21:38+05:45"
+      "updated_at": "2026-11-30T18:41:48+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -18119,7 +18119,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -18129,7 +18129,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-11-30T07:21:38+05:45"
+      "updated_at": "2026-11-30T18:41:48+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -25304,6 +25304,146 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-11-30T07:21:38+05:45"
+    },
+    {
+      "event_id": "evt-c2468b01cf98",
+      "event_key": "tu-b-sc-csit-8th-semester-exam-schedule",
+      "canonical_title": "Tribhuvan University B.Sc. CSIT 8th Semester Exam Schedule Published",
+      "category": "education_tu",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 10,
+      "sources": [
+        "iost.tu.edu.np/notices/16457"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Institute of Science and Technology (IOST) has officially released the exam schedule for the B.Sc. CSIT and BIT 8th-semester examinations for the 2079 batch.",
+      "latest_development": "Confirmed: The Institute of Science and Technology (IOST) has officially released the exam schedule for the B.Sc. CSIT and BIT 8th-semester examinations for the 2079 batch.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-11-30",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T18:41:48+05:45"
+    },
+    {
+      "event_id": "evt-58737b0ac063",
+      "event_key": "tu-b-sc-csit-7th-semester-results",
+      "canonical_title": "B.Sc. CSIT 7th Semester Exam Results Released",
+      "category": "education_tu",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 9,
+      "sources": [
+        "iost.tu.edu.np/notices/16456"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The IOST has published the results for the B.Sc. CSIT 7th-semester examinations of the 2079 batch.",
+      "latest_development": "Confirmed: The IOST has published the results for the B.Sc. CSIT 7th-semester examinations of the 2079 batch.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-11-30",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T18:41:48+05:45"
+    },
+    {
+      "event_id": "evt-32158d0d8d90",
+      "event_key": "nepal-microfinance-loan-auction-delay",
+      "canonical_title": "New Government Directive Delays Microfinance Loan Auctions",
+      "category": "bank_local",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/11/2068193/microfinance-must-wait-another-6-months-to-auction-borrowers-collateral"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Central Bank has issued a directive requiring microfinance institutions to grant borrowers an additional 6-month grace period before proceeding with the auction of collateral for suspected non-performing loans.",
+      "latest_development": "Confirmed: The Central Bank has issued a directive requiring microfinance institutions to grant borrowers an additional 6-month grace period before proceeding with the auction of collateral for suspected non-performing loans.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-11-30",
+      "deadline": null,
+      "effective_date": "2026-11-30",
+      "updated_at": "2026-11-30T18:41:48+05:45"
+    },
+    {
+      "event_id": "evt-1ca1da31560d",
+      "event_key": "nepal-norway-grant-agreement",
+      "canonical_title": "Norway Provides Grant Assistance to Nepal",
+      "category": "nepal",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "onlinekhabar.com/2026/11/2068186/nepal-and-norway-sign-grant-agreement-worth-rs-835-million"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Nepal and Norway have signed a grant agreement worth approximately Rs 835 million to support bilateral economic cooperation.",
+      "latest_development": "Confirmed: Nepal and Norway have signed a grant agreement worth approximately Rs 835 million to support bilateral economic cooperation.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-11-30",
+      "deadline": null,
+      "effective_date": "2026-11-30",
+      "updated_at": "2026-11-30T18:41:48+05:45"
+    },
+    {
+      "event_id": "evt-5a7514680da8",
+      "event_key": "nepal-recent-accidents-fatalities",
+      "canonical_title": "Eight Fatalities Reported in Separate Accidents Nationwide",
+      "category": "nepal",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 4,
+      "sources": [
+        "english.nepalnews.com/s/society/eight-dead-in-separate-accidents"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Central Police Newsroom confirmed that eight individuals have died in various accidents across the country within the last 24 hours.",
+      "latest_development": "Reported: The Central Police Newsroom confirmed that eight individuals have died in various accidents across the country within the last 24 hours.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-11-30",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T18:41:48+05:45"
     }
   ],
   "archived": [
