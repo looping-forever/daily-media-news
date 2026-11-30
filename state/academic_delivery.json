@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "at_npt": "2026-11-30T16:34:43+0545",
-  "emitted": 0,
+  "at_npt": "2026-11-30T21:15:21+0545",
+  "emitted": 1,
   "deliveries_owed": 1,
   "ntfy_delivered": 1,
   "page_ok": true,
   "dry_run": false,
   "ok": true,
-  "reason": "degraded_delivered",
-  "degraded": true,
-  "monitor_exit_code": "2",
-  "degraded_payload_count": 1,
+  "reason": "delivered",
+  "degraded": false,
+  "monitor_exit_code": "0",
+  "degraded_payload_count": -1,
   "payload_titles": [
-    "⚠️ Academic monitor DEGRADED (exit 2)"
+    "🎓 CSIT exam notice: semester 8"
   ]
 }
