@@ -577,7 +577,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "latest_development": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "alerted": false,
@@ -587,7 +587,7 @@
       "in_evening": "2026-11-01",
       "deadline": "2026-11-23",
       "effective_date": "2026-11-23",
-      "updated_at": "2026-11-30T06:42:22+05:45"
+      "updated_at": "2026-11-30T07:21:38+05:45"
     },
     {
       "event_id": "evt-15d07f280a39",
@@ -1417,7 +1417,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "latest_development": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "alerted": false,
@@ -1427,7 +1427,7 @@
       "in_evening": null,
       "deadline": "2026-11-03",
       "effective_date": "2026-11-02",
-      "updated_at": "2026-11-30T06:42:22+05:45"
+      "updated_at": "2026-11-30T07:21:38+05:45"
     },
     {
       "event_id": "evt-db4899fdc78b",
@@ -16775,7 +16775,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -16785,7 +16785,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-11-30T06:42:22+05:45"
+      "updated_at": "2026-11-30T07:21:38+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -18119,7 +18119,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -18129,7 +18129,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-11-30T06:42:22+05:45"
+      "updated_at": "2026-11-30T07:21:38+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -25192,6 +25192,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-11-30T06:42:22+05:45"
+    },
+    {
+      "event_id": "evt-8efc550cf55d",
+      "event_key": "chepang-road-priority",
+      "canonical_title": "Government Prioritizes Chepang Road Infrastructure Development",
+      "category": "nepal",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/11/2067648/chepang-road-a-priority-for-the-government-to-be-completed-within-three-years"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Minister for Infrastructure Development Sunil Lamsal announced the government has allocated specific budget to complete the Chepang Road project within the next three years, identifying it as a top priority.",
+      "latest_development": "Confirmed: Minister for Infrastructure Development Sunil Lamsal announced the government has allocated specific budget to complete the Chepang Road project within the next three years, identifying it as a top priority.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-11-30",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T07:21:38+05:45"
+    },
+    {
+      "event_id": "evt-57d4b957f6e0",
+      "event_key": "spain-election-results",
+      "canonical_title": "Spain's Conservative Leader Alberto Núñez Feijóo Favored for Government",
+      "category": "world_major",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Following success in national polls, Alberto Núñez Feijóo of the mainstream conservative party is widely considered the favorite to form the next government in Spain.",
+      "latest_development": "Reported: Following success in national polls, Alberto Núñez Feijóo of the mainstream conservative party is widely considered the favorite to form the next government in Spain.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-11-30",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T07:21:38+05:45"
+    },
+    {
+      "event_id": "evt-92f9729a95f3",
+      "event_key": "tes6-development-update",
+      "canonical_title": "Todd Howard Confirms Ongoing Development of The Elder Scrolls VI",
+      "category": "gaming",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Bethesda executive producer Todd Howard stated that the team is actively developing and testing the game on a daily basis, maintaining a steady production pace.",
+      "latest_development": "Confirmed: Bethesda executive producer Todd Howard stated that the team is actively developing and testing the game on a daily basis, maintaining a steady production pace.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-11-30",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T07:21:38+05:45"
+    },
+    {
+      "event_id": "evt-1feab6d504b7",
+      "event_key": "kono-light-novel-2027",
+      "canonical_title": "2027 Kono Light Novel ga Sugoi! Rankings Revealed",
+      "category": "manga_manhwa_manhua",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "first_reported": "2026-11-30",
+      "last_reported": "2026-11-30",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "myanimelist.net/news/74996933"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: The annual guidebook has released its rankings for the top 10 most popular light novel series and illustrators, based on reader polls conducted between September 2025 and October 2026.",
+      "latest_development": "Confirmed: The annual guidebook has released its rankings for the top 10 most popular light novel series and illustrators, based on reader polls conducted between September 2025 and October 2026.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-11-30",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-11-30T07:21:38+05:45"
     }
   ],
   "archived": [
