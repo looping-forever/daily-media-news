@@ -1,40 +1,6 @@
 {
-  "as_of": "2026-11-29T12:56:57Z",
+  "as_of": "2026-11-30T00:57:58Z",
   "days": {
-    "2026-11-23": {
-      "evening": {
-        "actions_dispatch_at": "2026-11-23T13:35:28Z",
-        "actions_dispatch_reason": null,
-        "attempts": 1,
-        "build": "723ebbf",
-        "deduped_via": null,
-        "edition": "fresh",
-        "first_ntfy_sent_at": "2026-11-23T13:36:59Z",
-        "kind": "delivered",
-        "ntfy_sent_at": "2026-11-23T13:36:59Z",
-        "pending_at": "2026-11-23T13:35:26Z",
-        "scheduled_instant": "2026-11-23T13:35:00Z",
-        "sequence_id": "dmn-2026-11-23-evening",
-        "state": "sent",
-        "trigger_source": "worker"
-      },
-      "morning": {
-        "attempts": 1,
-        "build": "723ebbf",
-        "edition": "fresh",
-        "edition_kind": "full",
-        "first_ntfy_sent_at": "2026-11-23T01:35:28Z",
-        "http_status": 200,
-        "is_partial": false,
-        "kind": "delivered",
-        "ntfy_failed": false,
-        "ntfy_sent_at": "2026-11-23T01:35:28Z",
-        "pending_at": "2026-11-23T01:35:26Z",
-        "scheduled_instant": "2026-11-23T01:35:00Z",
-        "sequence_id": "dmn-2026-11-23-morning",
-        "state": "sent"
-      }
-    },
     "2026-11-24": {
       "evening": {
         "attempts": 1,
@@ -207,9 +173,20 @@
     },
     "2026-11-29": {
       "evening": {
-        "built_at": "2026-11-29T12:56:52Z",
-        "source_health_state": "partial",
-        "story_count": 7
+        "attempts": 1,
+        "build": "723ebbf",
+        "edition": "partial",
+        "edition_kind": "full",
+        "first_ntfy_sent_at": "2026-11-29T13:35:25Z",
+        "http_status": 200,
+        "is_partial": true,
+        "kind": "partial",
+        "ntfy_failed": false,
+        "ntfy_sent_at": "2026-11-29T13:35:25Z",
+        "pending_at": "2026-11-29T13:35:25Z",
+        "scheduled_instant": "2026-11-29T13:35:00Z",
+        "sequence_id": "dmn-2026-11-29-evening",
+        "state": "sent"
       },
       "morning": {
         "actions_dispatch_at": "2026-11-29T01:35:27Z",
@@ -226,6 +203,13 @@
         "sequence_id": "dmn-2026-11-29-morning",
         "state": "sent",
         "trigger_source": "worker"
+      }
+    },
+    "2026-11-30": {
+      "morning": {
+        "built_at": "2026-11-30T00:57:51Z",
+        "source_health_state": "partial",
+        "story_count": 4
       }
     }
   },
