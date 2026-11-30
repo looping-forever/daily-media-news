@@ -1,6 +1,6 @@
 {
-  "exit_code": 0,
-  "checked_at": "2026-11-29T13:26:28Z",
+  "exit_code": 2,
+  "checked_at": "2026-11-30T10:49:43Z",
   "last_poll_time": "2026-11-29",
   "hosts_down": {},
   "pending_overflow": false,
