@@ -216,6 +216,7 @@
         "actions_dispatch_reason": null,
         "attempts": 3,
         "build": "723ebbf",
+        "built_at": "2026-12-02 00:43",
         "deduped_via": "sequence_id read-back",
         "edition": "partial",
         "first_ntfy_sent_at": "2026-12-01T01:40:04Z",
@@ -227,7 +228,9 @@
         "pending_at": "2026-12-01T01:40:25Z",
         "scheduled_instant": "2026-12-01T01:35:00Z",
         "sequence_id": "dmn-2026-12-01-morning",
-        "state": "sent"
+        "source_health_state": "ok",
+        "state": "sent",
+        "story_count": 4
       }
     }
   },
