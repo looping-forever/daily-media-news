@@ -1070,6 +1070,34 @@
       "title": "Westerly winds bring cloudy conditions to parts of Nepal",
       "category": "nepal",
       "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16465",
+      "title_hash": "213b5f72fb7477ac3599ca98c62c4808511f4428",
+      "title": "Tribhuvan University IOST issues notice regarding BIT merit-based scholarships",
+      "category": "education_tu",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
+      "title_hash": "a47de11ddf5b55531503b8ad5b0dcafe37dfe446",
+      "title": "One-Punch Man Season 3 Part 2 announces January 9 debut",
+      "category": "anime",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2068894/investigation-into-former-chief-secretary-aryal-extended-by-4-days",
+      "title_hash": "02ac93f2dd835abf28dc6521931043f997783dd8",
+      "title": "Investigation into former Chief Secretary Aryal extended by four days",
+      "category": "nepal",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75005357",
+      "title_hash": "74640b1c4773f3663263e73c0d7536b7721b2818",
+      "title": "New television anime adaptation announced for 'Make It an Eternity' manga",
+      "category": "anime",
+      "date_sent": "2026-12-01"
     }
   ]
 }

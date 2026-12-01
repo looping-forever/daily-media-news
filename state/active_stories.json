@@ -297,7 +297,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "latest_development": "Reported: The Nepal International Trade Fair is scheduled to commence on 7th Mangsir (November 23, 2026), featuring over 200 stalls with domestic and foreign products.",
       "alerted": false,
@@ -307,7 +307,7 @@
       "in_evening": "2026-11-01",
       "deadline": "2026-11-23",
       "effective_date": "2026-11-23",
-      "updated_at": "2026-12-01T07:24:33+05:45"
+      "updated_at": "2026-12-01T18:45:31+05:45"
     },
     {
       "event_id": "evt-15d07f280a39",
@@ -1137,7 +1137,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "latest_development": "Reported: Bank employees are protesting the Fairfax privatisation deal with a scheduled strike on November 2 and 3, which may affect branch services and ATM operations.",
       "alerted": false,
@@ -1147,7 +1147,7 @@
       "in_evening": null,
       "deadline": "2026-11-03",
       "effective_date": "2026-11-02",
-      "updated_at": "2026-12-01T07:24:33+05:45"
+      "updated_at": "2026-12-01T18:45:31+05:45"
     },
     {
       "event_id": "evt-db4899fdc78b",
@@ -16495,7 +16495,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -16505,7 +16505,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-01T07:24:33+05:45"
+      "updated_at": "2026-12-01T18:45:31+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -17839,7 +17839,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -17849,7 +17849,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-01T07:24:33+05:45"
+      "updated_at": "2026-12-01T18:45:31+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -25920,6 +25920,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-01T07:24:33+05:45"
+    },
+    {
+      "event_id": "evt-ffd0ef661d22",
+      "event_key": "tu-iost-bit-scholarship-2083",
+      "canonical_title": "Tribhuvan University IOST issues notice regarding BIT merit-based scholarships",
+      "category": "education_tu",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "first_reported": "2026-12-01",
+      "last_reported": "2026-12-01",
+      "importance": 0,
+      "personal_relevance": 9,
+      "sources": [
+        "iost.tu.edu.np/notices/16465"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Tribhuvan University's Institute of Science and Technology has released an official notice regarding merit-based scholarships for the BIT program for 2083.",
+      "latest_development": "Confirmed: Tribhuvan University's Institute of Science and Technology has released an official notice regarding merit-based scholarships for the BIT program for 2083.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-01T18:45:31+05:45"
+    },
+    {
+      "event_id": "evt-797a59381e46",
+      "event_key": "aryal-fraud-investigation",
+      "canonical_title": "Investigation into former Chief Secretary Aryal extended by four days",
+      "category": "nepal",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "first_reported": "2026-12-01",
+      "last_reported": "2026-12-01",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "onlinekhabar.com/2026/12/2068894/investigation-into-former-chief-secretary-aryal-extended-by-4-days"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Kathmandu District Court has granted a four-day extension for the investigation into former Chief Secretary Aryal, who is accused of involvement in a foreign employment fraud case involving Nepali workers in Malaysia.",
+      "latest_development": "Reported: The Kathmandu District Court has granted a four-day extension for the investigation into former Chief Secretary Aryal, who is accused of involvement in a foreign employment fraud case involving Nepali workers in Malaysia.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-01T18:45:31+05:45"
+    },
+    {
+      "event_id": "evt-c2a76aa6e00c",
+      "event_key": "one-punch-man-s3-p2-debut",
+      "canonical_title": "One-Punch Man Season 3 Part 2 announces January 9 debut",
+      "category": "anime",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "first_reported": "2026-12-01",
+      "last_reported": "2026-12-01",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: The official website for the One-Punch Man anime has confirmed that Part 2 of Season 3 will premiere on January 9, 2027, with Yōko Hikasa and Mitsuo Iwata joining the cast.",
+      "latest_development": "Confirmed: The official website for the One-Punch Man anime has confirmed that Part 2 of Season 3 will premiere on January 9, 2027, with Yōko Hikasa and Mitsuo Iwata joining the cast.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-01",
+      "deadline": "2027-01-09",
+      "effective_date": null,
+      "updated_at": "2026-12-01T18:45:31+05:45"
+    },
+    {
+      "event_id": "evt-fb91255cd971",
+      "event_key": "make-it-an-eternity-anime-announcement",
+      "canonical_title": "New television anime adaptation announced for 'Make It an Eternity' manga",
+      "category": "anime",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "first_reported": "2026-12-01",
+      "last_reported": "2026-12-01",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "myanimelist.net/news/75005357"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Toei Video has announced that the web manga 'Make It an Eternity' (Eikyuu Shimei Onegaishimasu!) by Sato Kanae will be adapted into a television anime in 2027.",
+      "latest_development": "Confirmed: Toei Video has announced that the web manga 'Make It an Eternity' (Eikyuu Shimei Onegaishimasu!) by Sato Kanae will be adapted into a television anime in 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-01T18:45:31+05:45"
     }
   ],
   "archived": [
