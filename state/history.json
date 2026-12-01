@@ -1,118 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/576643",
-      "title_hash": "be37bc3ea1f316d5c82ea17eda98d4d64886e584",
-      "title": "Kathmandu Valley Minimum Temperature Drops to 8.1 Degrees Celsius",
-      "category": "local_city",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74968322",
-      "title_hash": "d36e7a6dfeb3b1862017cf1c9f83c890cdd13043",
-      "title": "Light Novel Sono Mono. Nochi ni… Adaptation Announced for 2027",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74968755",
-      "title_hash": "3771c90529e14ab0b07efb92d3e6af35aeac9a73",
-      "title": "Manga Sakamoto Days Concludes Serialization After Six Years",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-22/martial-arts-manhwa-yeolhyeol-gangho-to-end-next-year-after-33-years/.244079",
-      "title_hash": "7b06a7da4a20a4338d8a704cb9cb183701af1c21",
-      "title": "Martial Arts Manhwa Yeolhyeol Gangho Scheduled to Conclude Next Year",
-      "category": "anime",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/576641",
-      "title_hash": "f98756e2cdaa9ec736c810763fefb3c6a55e86dd",
-      "title": "Nepal Rastra Bank Publishes Foreign Currency Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/576638",
-      "title_hash": "0ee63ba170333d93c4a5aeb08fb970781b21a347",
-      "title": "Prime Minister Balendra Shah Holds High-Level Bilateral Talks in New Delhi",
-      "category": "nepal",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cqwy06zrd26lo",
-      "title_hash": "6acde27286b34fbe16fa4c0d4f7e850283804d95",
-      "title": "COP31 Climate Talks Conclude Without Reaching Major Agreement",
-      "category": "world_major",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/science-technology/authorities-to-test-mobile-emergency-alert-system-in-kathmandu-valley-on-monday",
-      "title_hash": "dce550e6d33751443bd3569a2894e0e7a3c8d6a7",
-      "title": "Kathmandu Valley to Test Mobile Emergency Alert System on Monday",
-      "category": "local_city",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16315",
-      "title_hash": "e6b733a30c1de8a8713b80c45faab5838981c674",
-      "title": "Tribhuvan University IOST Publishes Application Form Notice for Physics Postgraduate Programs",
-      "category": "education_tu",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/science-technology/supreme-court-orders-registration-of-petition-challenging-tribhuvan-universitys-ai-detection-system",
-      "title_hash": "93e21f2609d4dd01d06176b7cf145ccefea8cfab",
-      "title": "Supreme Court Orders Registration of Writ Against Tribhuvan University AI Detection System",
-      "category": "nepal",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/23/576772",
-      "title_hash": "1c287674a3f85b61edc82cfdf2286b51948ffba6",
-      "title": "Prime Minister Balendra Shah Returns to Nepal Following State Visit to India",
-      "category": "nepal",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2063982/three-nepalis-held-hostage-in-delhi-hotel-for-45-days-rescued",
-      "title_hash": "c062c19e1d1e6255e0ae50a117d988e1e67edfab",
-      "title": "Three Nepali Nationals Rescued After Being Held Hostage in New Delhi Hotel",
-      "category": "nepal",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16314",
-      "title_hash": "b3dad12b27e9aedf411d5a95699a210782ad9ef7",
-      "title": "Tribhuvan University IOST Publishes Master in Data Science Exam Schedule",
-      "category": "education_tu",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/nvidia-release-hotfix-for-latest-graphics-card-driver-battering-ssds-with-excessive-writes-but-it-looks-like-reverting-still-better-option",
-      "title_hash": "4f103f07e08ec68f5c77548e2d5fa706a336251a",
-      "title": "Nvidia Releases Hotfix Driver for GeForce 621.24 Addressing Excessive SSD Writes",
-      "category": "tech_career",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-23/magical-buffs-anime-announces-3-more-cast-members/.244111",
-      "title_hash": "023fa9e1e6c47e61ff2169d41c7be9861600df07",
-      "title": "Magical Buffs Anime Adaptation Announces Three Additional Cast Members",
-      "category": "anime",
-      "date_sent": "2026-11-23"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cwdr155e2d05o",
-      "title_hash": "9416c2a0ed29f681443883af232f6f35b6ac94d1",
-      "title": "Flights and Train Services Cancelled Across Belgium Amid General Strike",
-      "category": "world_major",
-      "date_sent": "2026-11-23"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/24/576796",
       "title_hash": "2883d8e4e3df76f2dff7b1ab8e9a0d7d575e1ddc",
       "title": "NRB Fixes Foreign Currency Exchange Rates for November 24",
@@ -1007,6 +895,76 @@
       "title": "Eight Fatalities Reported in Separate Accidents Nationwide",
       "category": "nepal",
       "date_sent": "2026-11-30"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2068309/the-dollar-euro-pound-and-swiss-franc-fell-in-value-2",
+      "title_hash": "19005e710d800bf98e02a3120fa79bbfa884d249",
+      "title": "Foreign Currency Exchange Rates Adjusted",
+      "category": "bank_local",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html",
+      "title_hash": "997355213ced0fe8c2e96859da01501f9de286bd",
+      "title": "Student Organizations Demand Suspension of New Academic Programmes",
+      "category": "nepal",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "title_hash": "aacf6de60b02fa6189e8a557fe033f5df0405818",
+      "title": "ChatGPT Model Performance Under Investigation",
+      "category": "tech_career",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+      "title_hash": "9981350643a7d91f7d79874d58fbf8fa7f418599",
+      "title": "EU Opposes Proposed US Chip Export Restrictions",
+      "category": "world_major",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/01/577556",
+      "title_hash": "4ea5350b54315d4d661630256ed21546d4d1d56c",
+      "title": "Residents of Chumnubri Relocation Approved",
+      "category": "nepal",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "title_hash": "f8e1e2f99706b8eceb33396d24e0c90c3633e3f9",
+      "title": "North Korea–China Bilateral Summit Held",
+      "category": "world_major",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2068325/light-rain-and-snowfall-likely-in-the-mountainous-regions-of-koshi-and-gandaki-2",
+      "title_hash": "17bf624231fe0f7e93f4d5b071ea9d9f216e1dca",
+      "title": "Weather Forecast: Generally Clear Skies Expected",
+      "category": "nepal",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
+      "title_hash": "f1dc897a1d99c7f0c433909ce98edaed06cf96be",
+      "title": "Cloud Services Disruption Continues for Allstate",
+      "category": "tech_career",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria",
+      "title_hash": "c2ec61ff868a68c060cdd2c68dc732b1f6e109a7",
+      "title": "Telerobotic Surgery Developments in Nigeria",
+      "category": "world_major",
+      "date_sent": "2026-12-01"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister",
+      "title_hash": "000ab88ac35f12e2c58c5b363a3e1cc10641b28f",
+      "title": "Chilean Parliament Rejects Impeachment of Justice Minister",
+      "category": "world_major",
+      "date_sent": "2026-12-01"
     }
   ]
 }
