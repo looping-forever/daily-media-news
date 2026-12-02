@@ -1,8 +1,14 @@
 {
   "models": {
+    "gemini/gemini-3.5-flash-lite": {
+      "hits": 1,
+      "last_hit": "2026-12-02T01:36:49.030261+00:00",
+      "reason": "quota_exhausted",
+      "until": "2026-12-02T07:36:49.030261+00:00"
+    },
     "opencode/tidepool-alpha-free": {
       "hits": 1,
-      "last_hit": "2026-12-01T01:38:23.752583+00:00",
+      "last_hit": "2026-12-02T01:39:31.091561+00:00",
       "reason": "provider_outage"
     }
   },
