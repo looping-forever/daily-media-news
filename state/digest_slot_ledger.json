@@ -1,40 +1,6 @@
 {
-  "as_of": "2026-12-01T13:01:12Z",
+  "as_of": "2026-12-02T01:01:12Z",
   "days": {
-    "2026-11-25": {
-      "evening": {
-        "actions_dispatch_at": "2026-11-25T13:35:27Z",
-        "actions_dispatch_reason": null,
-        "attempts": 1,
-        "build": "723ebbf",
-        "deduped_via": null,
-        "edition": "fresh",
-        "first_ntfy_sent_at": "2026-11-25T13:37:02Z",
-        "kind": "delivered",
-        "ntfy_sent_at": "2026-11-25T13:37:02Z",
-        "pending_at": "2026-11-25T13:35:26Z",
-        "scheduled_instant": "2026-11-25T13:35:00Z",
-        "sequence_id": "dmn-2026-11-25-evening",
-        "state": "sent",
-        "trigger_source": "worker"
-      },
-      "morning": {
-        "actions_dispatch_at": "2026-11-25T01:35:26Z",
-        "actions_dispatch_reason": null,
-        "attempts": 1,
-        "build": "723ebbf",
-        "deduped_via": null,
-        "edition": "fresh",
-        "first_ntfy_sent_at": "2026-11-25T01:36:57Z",
-        "kind": "delivered",
-        "ntfy_sent_at": "2026-11-25T01:36:57Z",
-        "pending_at": "2026-11-25T01:35:25Z",
-        "scheduled_instant": "2026-11-25T01:35:00Z",
-        "sequence_id": "dmn-2026-11-25-morning",
-        "state": "sent",
-        "trigger_source": "worker"
-      }
-    },
     "2026-11-26": {
       "evening": {
         "actions_dispatch_at": "2026-11-26T13:35:26Z",
@@ -207,16 +173,26 @@
     },
     "2026-12-01": {
       "evening": {
-        "built_at": "2026-12-01T13:01:05Z",
-        "source_health_state": "partial",
-        "story_count": 4
+        "attempts": 1,
+        "build": "723ebbf",
+        "edition": "partial",
+        "edition_kind": "full",
+        "first_ntfy_sent_at": "2026-12-01T13:35:25Z",
+        "http_status": 200,
+        "is_partial": true,
+        "kind": "partial",
+        "ntfy_failed": false,
+        "ntfy_sent_at": "2026-12-01T13:35:25Z",
+        "pending_at": "2026-12-01T13:35:25Z",
+        "scheduled_instant": "2026-12-01T13:35:00Z",
+        "sequence_id": "dmn-2026-12-01-evening",
+        "state": "sent"
       },
       "morning": {
         "actions_dispatch_at": "2026-12-01T01:35:58Z",
         "actions_dispatch_reason": null,
         "attempts": 3,
         "build": "723ebbf",
-        "built_at": "2026-12-02 00:43",
         "deduped_via": "sequence_id read-back",
         "edition": "partial",
         "first_ntfy_sent_at": "2026-12-01T01:40:04Z",
@@ -228,9 +204,14 @@
         "pending_at": "2026-12-01T01:40:25Z",
         "scheduled_instant": "2026-12-01T01:35:00Z",
         "sequence_id": "dmn-2026-12-01-morning",
+        "state": "sent"
+      }
+    },
+    "2026-12-02": {
+      "morning": {
+        "built_at": "2026-12-02T01:01:07Z",
         "source_health_state": "ok",
-        "state": "sent",
-        "story_count": 4
+        "story_count": 7
       }
     }
   },
