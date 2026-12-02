@@ -1161,6 +1161,48 @@
       "title": "The History of Hosting — an archival history of web hosting",
       "category": "tech_career",
       "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "title_hash": "dc3b40eed19336bda636470867132c44bce2f628",
+      "title": "Global Average Temperatures Exceed 2 Degrees Celsius Above Preindustrial Levels",
+      "category": "world_major",
+      "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2069517/government-to-bear-treatment-expenses-of-those-injured-in-crowd-at-10th-national-games-opening",
+      "title_hash": "8f00025bdbd9cbbdb56c18271a9e2b916d0af79d",
+      "title": "Government to Bear Treatment Expenses for Injured at 10th National Games Opening",
+      "category": "nepal",
+      "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957",
+      "title_hash": "0b8db1fa85f0ee0ac3ddc224d0cb550e4fd94371",
+      "title": "BreachForums Exposed in Rival Hacker Data Dump Affecting 711,000 Users",
+      "category": "tech_career",
+      "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
+      "title_hash": "a1601e23016b1428d0484c6e60fbf44a63fa07ed",
+      "title": "UK Universal Credit Online Platform Restored Following AI Cyber Attack",
+      "category": "world_major",
+      "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-02/new-spice-and-wolf-season-2-latest-video-reveals-more-cast-theme-song-artists-january-13-debut/.244400",
+      "title_hash": "58763d49a6100a8b7d054bbe9f011d674e213552",
+      "title": "New Spice and Wolf Season 2 Anime Scheduled for January 13 Debut",
+      "category": "anime",
+      "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924",
+      "title_hash": "1ad57fabcc19a1f3438bb63762ed652b0f6cc046",
+      "title": "Windows Updates Trigger False Firewall Alarms and Autodesk Download Issues",
+      "category": "tech_career",
+      "date_sent": "2026-12-02"
     }
   ]
 }
