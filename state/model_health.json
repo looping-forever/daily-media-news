@@ -109,12 +109,12 @@
     "opencode/mimo-v2.5-free": {
       "success": 0,
       "timeout": 0,
-      "transport": 3,
+      "transport": 4,
       "garbage": 3,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "last_failure": "transport",
-      "last_fail_at": 1795527063.6124651,
-      "cooldown_until": 1795613463.6124651,
+      "last_fail_at": 1796315909.1703835,
+      "cooldown_until": 1796402309.1703835,
       "quota_notice": 0
     },
     "opencode/big-pickle": {
@@ -141,36 +141,39 @@
     },
     "gemini/gemini-3.1-flash-lite": {
       "success": 102,
-      "timeout": 5,
+      "timeout": 6,
       "transport": 0,
       "garbage": 3,
       "quota_notice": 0,
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_failure": "timeout",
-      "last_fail_at": 1796315245.1768994,
+      "last_fail_at": 1796315605.3839176,
       "last_ok_at": 1796276762.812128,
-      "cooldown_until": 1796380045.1768994
+      "cooldown_until": 1796402005.3839176
     },
     "gemini-key2/gemini-3.1-flash-lite": {
       "success": 46,
-      "timeout": 2,
+      "timeout": 3,
       "transport": 0,
       "garbage": 2,
       "quota_notice": 0,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_ok_at": 1795501590.7353706,
       "last_failure": "timeout",
-      "last_fail_at": 1796311438.6615772,
-      "cooldown_until": 1796354638.6615772
+      "last_fail_at": 1796315907.0460753,
+      "cooldown_until": 1796380707.0460753
     },
     "gemini-key2/gemini-3.5-flash-lite": {
       "success": 10,
-      "timeout": 0,
+      "timeout": 1,
       "transport": 0,
       "garbage": 0,
       "quota_notice": 0,
-      "consecutive_failures": 0,
-      "last_ok_at": 1796315355.663829
+      "consecutive_failures": 1,
+      "last_ok_at": 1796315355.663829,
+      "last_failure": "timeout",
+      "last_fail_at": 1796315756.8900964,
+      "cooldown_until": 1796337356.8900964
     }
   }
 }
