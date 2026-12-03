@@ -25890,6 +25890,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-03T06:42:09+05:45"
+    },
+    {
+      "event_id": "evt-3dec74ac9ef6",
+      "event_key": null,
+      "canonical_title": "Nepal declares 3,915 people dead months after a flash flood devastated its Himalayan border region - DW.com",
+      "category": "local_city",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmi3wfbvv95cuxpndu4ouhqrkljrdlmte9xegf2mvpyswr1d1i2nu82umpledj1wfu1egm3u29sv2f0ofdosg1ttki4ynnrnlphdlzimxbonzhfrjrmr1jpt0xjwuhnbmhjvffqltnot3bot29ssfbumetryy1nt1honhdzug1qalizenzwn0lxug13dzvszg1mtwtizkd1bznvys1wmznhvmlst3jhclbyrwx4rkdkszktsu96delpwgw4wenddw94qwlzz3zkswtwzxa1nnhoowfxvs1qt3h0wjzstxh5sfi40ghfaufvx3lxte4wclvzqxhjetjjwey4bzvkbhy2u1llukzouvhwczhjehd1t1d5tmjftfktttzvdufnvdnvy2tpwxqwctjmrzdcckrxakz2u0i3s2gxnvljuvvgrupjqxq4sgzlt0jldwhxdepkntuxcvjry3zlbfpmowqxatvrc3rfx1rozhnwnhj6vvvasxznd0vqskh2d0pddtb3bk5aumyyzevjtelhvgxdc29ga0rzddrmeldjcfrttfh0aunoc3jqte5sy2wwcvlhrkrjs1h4au5vxzbfzmlfofd5q1e"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-03T11:16:02+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-03T11:16:02+05:45",
+      "alert_anchor": "Nepal declares 3,915 people dead months after a flash flood devastated its Himalayan border region - DW.com",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
