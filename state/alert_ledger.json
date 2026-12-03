@@ -4,6 +4,7 @@
       "alerted_at": "2026-12-03T16:38:34Z",
       "cause": "ai_fail_safe: models=gemini/gemini-3.1-flash-lite,gemini-key2/gemini-3.5-flash-lite,gemini-key2/gemini-3.1-flash-lite,opencode/mimo-v2.5-free source=live; gemini/gemini-3.1-flash-lite: timed out after 150s -- 8ffer",
       "first_seen": "2026-12-03T16:38:34Z",
+      "healthy_streak": 1,
       "last_seen": "2026-12-03T16:38:34Z",
       "runs": 1,
       "window_first": "",
