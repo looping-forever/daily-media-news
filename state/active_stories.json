@@ -25952,6 +25952,37 @@
       "alert_anchor": "Nepal declares all 3,915 missing after devastating August floods dead - India Today",
       "last_confidence": "HIGH",
       "detection_source": "google-news"
+    },
+    {
+      "event_id": "evt-e6030646f429",
+      "event_key": null,
+      "canonical_title": "Nepal Declares 3,915 Missing Flood Victims Dead, Toll Rises to 5,379 - https://www.businesstimes-bd.com/",
+      "category": "local_city",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmiaefvx3lxte92zv9wwjrfvwxizhvaegpyn2hny3pud2qzbxdlyy1vr1zoym5wcddvews1tnvzrlzhujjnylo5eg9uxznjsznlugjtm0dkwxjiwdfsnv9svfzfbxvkvmnmdfbpti1rtfjl"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-03T16:21:59+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-03T16:21:59+05:45",
+      "alert_anchor": "Nepal Declares 3,915 Missing Flood Victims Dead, Toll Rises to 5,379 - https://www.businesstimes-bd.com/",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
