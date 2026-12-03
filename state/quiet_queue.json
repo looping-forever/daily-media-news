@@ -1,7 +1,20 @@
 {
   "dropped": 0,
   "dropped_titles": [],
-  "items": [],
+  "items": [
+    {
+      "body": "The breaking honesty gate (AI ladder) is working again: the condition that was alerting has stopped occurring. 1 run(s) were affected between 2026-12-03T16:38:34Z and 2026-12-03T16:38:34Z (1h 18m). Confirmed by 2 consecutive healthy runs; a single quiet run is never treated as a recovery.\n\nLast recorded cause: ai_fail_safe: models=gemini/gemini-3.1-flash-lite,gemini-key2/gemini-3.5-flash-lite,gemini-key2/gemini-3.1-flash-lite,opencode/mimo-v2.5-free source=live; gemini/gemini-3.1-flash-lite: timed out after 150s -- 8ffer",
+      "condition": "breaking.honesty_gate||",
+      "kind": "honesty_gate_recovery",
+      "priority": 3,
+      "raised_at": "2026-12-03T17:56:55Z",
+      "raised_npt": "2026-12-03 23:41",
+      "tags": [
+        "white_check_mark"
+      ],
+      "title": "The breaking honesty gate (AI ladder) recovered"
+    }
+  ],
   "schema_version": 1,
   "superseded": 0
 }
