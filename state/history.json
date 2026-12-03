@@ -1,167 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/11/2064788/distribution-of-house-rent-money-to-970-families-affected-by-bhotekoshi-flood-begins",
-      "title_hash": "b2d19b2d6f2192938f942c0183bfd689be7d1ed2",
-      "title": "Rent Subsidy Distribution Begins for Bhotekoshi Flood Victims",
-      "category": "local_city",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/25/576956",
-      "title_hash": "548782de03c1cda7f09a8d7b7a5be953038598c2",
-      "title": "NRB Publishes Official Exchange Rates",
-      "category": "bank_local",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2064786/siddharthanagars-waste-management-to-be-handed-over-to-private-company-for-five-years",
-      "title_hash": "08da922ecc315ac0aef9107ca9446d4ae8397da3",
-      "title": "Siddharthanagar Waste Management Handed to Private Firm",
-      "category": "local_city",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues",
-      "title_hash": "67172aba72f0766043f421a586f89d2333603b14",
-      "title": "Half of NASA's Mars Fleet Facing Technical Issues",
-      "category": "tech_career",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "france24.com/en/europe/20261125-ukraine-seeks-%e2%82%ac115-billion-in-foreign-aid-for-2027-zelensky-says",
-      "title_hash": "621bf421bd58f204acef28e0a61cba55beff54c3",
-      "title": "Ukraine Requests €115 Billion in Foreign Aid for 2027",
-      "category": "world_major",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cmy49ngydqzpo",
-      "title_hash": "2b6ea443251455ab212e58a197f08ee4555374de",
-      "title": "Huawei Found Guilty of Stealing Trade Secrets in New York Trial",
-      "category": "world_major",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2064809/2-chinese-nationals-arrested-with-illegal-gold-at-kathmandu-airport",
-      "title_hash": "3f12774fad9c5f1ab6d7d420c3f5cc1acd2f884c",
-      "title": "Two Chinese Nationals Arrested at Tribhuvan International Airport for Gold Smuggling",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/25/576959",
-      "title_hash": "66c0f96dd83da2dad28081f3a5258a93ceda9eca",
-      "title": "Mechi Customs Office Exceeds Kartik Revenue Target",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16359",
-      "title_hash": "13bcd4bd2ada1fad98c44f850cc4435c6e73e3da",
-      "title": "Tribhuvan University BIT VII Semester Exam Results Published",
-      "category": "education_tu",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.nepalpress.com/2026/11/25/noc-directs-gas-industries-to-increase-imports-supplies-of-cooking-gas",
-      "title_hash": "37d5d5e7a6b9e1709e1391ad31d133d1d1cdb5fe",
-      "title": "NOC Directs Gas Industries to Enhance Supply",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16313",
-      "title_hash": "16ca4a12e423ace4717e19ff6f0d18db96aa69a1",
-      "title": "Food Technology II Semester Exam Center Notice",
-      "category": "education_tu",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "eurogamer.net/cd-projekt-red-signs-new-marketing-partnership-deal-with-sony-for-the-witcher-4-and-to-increase-the-presence-of-its-games-on-playstation",
-      "title_hash": "0b37e5ce93bca47e70496d8c262870610eb42940",
-      "title": "CD Projekt Red Partnership with Sony for The Witcher 4",
-      "category": "gaming",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/climate/50-million-dollars-project-planned-to-minimize-glof-risks",
-      "title_hash": "2de39292cda973c6069cb799867e051ac992778b",
-      "title": "Climate Project Launched to Mitigate GLOF Risks in Himalayas",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "ycombinator.com/companies/hazel-2/jobs/8ehsvye-product-designer-contract",
-      "title_hash": "9db41383cbcfa3656f7a95394e76af699485124b",
-      "title": "Hiring Alert: Product Designer Opportunity at Hazel (YC W24)",
-      "category": "tech_career",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/sc-refuses-interim-order-dan-bahadur-karki.html",
-      "title_hash": "034e4cfe62239a173c2ad2fc33ae2e89e8be63cd",
-      "title": "Supreme Court Rejects Interim Order on Former IGP Petition",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-25/kindergarten-wars-anime-video-reveals-more-staff-ado-opening-song-april-debut/.244176",
-      "title_hash": "59cc3bda0323ccc7bf55225b46acc12567b73f52",
-      "title": "Kindergarten Wars Anime Sets April Debut",
-      "category": "anime",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-25/at-25-00-in-akasaka-boys-love-manga-gets-tv-anime-in-2027/.244187",
-      "title_hash": "d3c7f14dfc7eb8b9e94fc17ce8ccd830493c34d3",
-      "title": "New Anime Adaptation Announced for 'At 25:00, in Akasaka'",
-      "category": "anime",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/capcom-dinosaur-shooter-exoprimals-servers-will-go-extinct-next-year-as-shutdown-meteor-looms",
-      "title_hash": "0f7ef7bc2cfbfc61eb3adfe9259221a1705c71bf",
-      "title": "Capcom to Shutdown Exoprimal Online Services",
-      "category": "gaming",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065248/raju-shrestha-appointed-as-bagmati-province-coordinator-of-deuba-faction",
-      "title_hash": "1466099022e4b518c80c0ae1ee2ec03f5d61bca9",
-      "title": "New Appointment in Deuba Faction of Congress Party",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/business/noc-directs-gas-industries-to-increase-imports-supplies-of-cooking-gas",
-      "title_hash": "ca520a149e9f57a14cf16ee4bdc3409c140d0882",
-      "title": "NOC Instructs Gas Industries to Increase Imports",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065284/electricity-leakage-drops-to-12-16-percent",
-      "title_hash": "fa058ca0c47c75aed41d4b7fab706479721d7ffa",
-      "title": "Electricity Leakage Decreases to 12.16%",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065220/npl-winner-sudurpaschim-royals-trophy-tour-begins-on-november-13",
-      "title_hash": "0f9f5585b678aa67aed2d66bf4022afbdbd9ad50",
-      "title": "Sudurpashchim Royals Trophy Tour Begins December 29",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065281/paddy-production-increases-by-2-70-percent-in-myagdi",
-      "title_hash": "88344151438da3a684a2817e2844d259705b11a1",
-      "title": "Paddy Production Increases in Myagdi",
-      "category": "nepal",
-      "date_sent": "2026-11-25"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/26/576987",
       "title_hash": "c5aaff4f53c0ca491fd527840e518dd3333fd43f",
       "title": "Strategic Considerations Raised Over Proposed IIT Offshore Campus in Nepal",
@@ -1203,6 +1042,48 @@
       "title": "Windows Updates Trigger False Firewall Alarms and Autodesk Download Issues",
       "category": "tech_career",
       "date_sent": "2026-12-02"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/03/577819",
+      "title_hash": "9396dc0f0ccf298f5dadaa9ee5688ebcd166f85c",
+      "title": "Nepal Rastra Bank Foreign Exchange Rates",
+      "category": "nepal",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "title_hash": "91d0e2b4c6d61b46e0ecf2fc264a0e91cfdc4fe0",
+      "title": "NSA Pushes Post-Quantum Cryptography Standards",
+      "category": "tech_career",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
+      "title_hash": "6d7e43bbbaf97ccabb8eb7f9f76d9c9cfa18d98e",
+      "title": "One Piece Anime Remake Global Debut Set for February 4",
+      "category": "anime",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development",
+      "title_hash": "64ba7e5246db9654ef9a03bc4558bdc9a0bde127",
+      "title": "Dan Houser’s New Game in Development",
+      "category": "gaming",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2069668/impact-of-westerly-winds-possibility-of-light-rain-and-snowfall-in-the-himalayan-region",
+      "title_hash": "ac8869cc7d58e4edee12cadde989dcbcb920e550",
+      "title": "Partial Impact of Westerly Winds in Nepal",
+      "category": "nepal",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2069664/new-variant-of-corona-spreads-to-18-countries-risk-of-immediate-large-wave-reduced",
+      "title_hash": "24b2aa560704bfeea51a51fe284b040315840144",
+      "title": "New Coronavirus Variant PJ.2.1 Detected in 18 Countries",
+      "category": "nepal",
+      "date_sent": "2026-12-03"
     }
   ]
 }
