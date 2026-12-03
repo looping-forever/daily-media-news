@@ -1084,6 +1084,69 @@
       "title": "New Coronavirus Variant PJ.2.1 Detected in 18 Countries",
       "category": "nepal",
       "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "blog.cloudflare.com/project-quantum-leap",
+      "title_hash": "85654dfaadd3e45c0d013e4eb68281970bd6d37a",
+      "title": "Cloudflare commits to post-quantum readiness by 2027",
+      "category": "tech_career",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "title_hash": "ecbd5fa3890c51974d67252f38685b9c6a866004",
+      "title": "Nvidia CEO Jensen Huang to testify before US Senate",
+      "category": "world_major",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-03/tsugumi-project-anime-reveals-more-cast-main-staff-january-7-debut-in-video/.244439",
+      "title_hash": "e18867b8ed3cbd29f4e28e81a249da3cc552bd5c",
+      "title": "Tsugumi Project Anime debut set for January 7",
+      "category": "anime",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-03/fujiko-f-fujio-esper-mami-manga-gets-new-tv-anime-in-fall-2027/.244436",
+      "title_hash": "bf13d5099668374abdcc1331e36f61c03845c6b9",
+      "title": "Fujiko F. Fujio's ESPer Mami gets new anime adaptation",
+      "category": "anime",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+      "title_hash": "0f34cd0e96ba3fecac418afa08d7ace42e0255e0",
+      "title": "State of Decay 3 moves to new publisher with early access date",
+      "category": "gaming",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2070241/benchmark-index-to-be-introduced-in-stock-market-by-november-based-on-free-float-shares",
+      "title_hash": "148afcb5ba35c587ac720aa9655f3759aff8e1e1",
+      "title": "NEPSE to introduce new benchmark index by November 2083",
+      "category": "nepal",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks",
+      "title_hash": "52c88b10e283b452445c609cfa12a7d8c82bd23e",
+      "title": "Sony continues PS5 security updates",
+      "category": "gaming",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants",
+      "title_hash": "7e156c418d1234948812cdf06c53dbd318aab6b2",
+      "title": "AMD releases new Ryzen 8000 variants",
+      "category": "tech_career",
+      "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2070236/4200-delegates-to-participate-in-rpps-general-convention",
+      "title_hash": "6d2e896013f1670c552d92c3e64b55af7f7645f9",
+      "title": "RPP to hold 8th General Convention in Kathmandu",
+      "category": "nepal",
+      "date_sent": "2026-12-03"
     }
   ]
 }
