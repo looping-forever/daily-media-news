@@ -1,20 +1,7 @@
 {
   "dropped": 0,
   "dropped_titles": [],
-  "items": [
-    {
-      "body": "The AI ladder that decides whether something is genuinely breaking returned no verdict, so this run decided NOTHING. If something is breaking right now it is being missed: detection tripped the gate, the classifier failed, and no verdict was reached. That is a fault, not a quiet news day.\n\nThis is the first run affected. Further occurrences of this same condition will not alert again for 6h.\n\nUN-JUDGED HEADLINE(S) — check these by hand now:\n  * Nepal flood ruling clears legal block on life insurance claims - Insurance Business\n  * Nepal declares dead 3,915 people missing after flood - Taipei Times\n\nDetail: ai_fail_safe: models=gemini/gemini-3.1-flash-lite,gemini-key2/gemini-3.5-flash-lite,gemini-key2/gemini-3.1-flash-lite,opencode/mimo-v2.5-free source=live; gemini/gemini-3.1-flash-lite: timed out after (level=1 confidence= sent=False). No model produced a verdict and the ladder spent 459.24s of wall clock. A model that used its whole 150s window is not asked again: the retry only covers a connection that failed fast, so a timeout here is not a skipped second attempt. Per-model attempt detail (window granted, measured wall, stderr and output tail) is in the `breaking-attempts` artifact for this run.",
-      "condition": "breaking.honesty_gate||",
-      "kind": "honesty_gate",
-      "priority": 4,
-      "raised_at": "2026-12-03T16:38:34Z",
-      "raised_npt": "2026-12-03 22:23",
-      "tags": [
-        "warning"
-      ],
-      "title": "Breaking honesty gate FAILED — breaking news was not judged this run"
-    }
-  ],
+  "items": [],
   "schema_version": 1,
   "superseded": 0
 }
