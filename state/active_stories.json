@@ -25921,6 +25921,37 @@
       "alert_anchor": "Nepal declares 3,915 people dead months after a flash flood devastated its Himalayan border region - DW.com",
       "last_confidence": "HIGH",
       "detection_source": "google-news"
+    },
+    {
+      "event_id": "evt-79a97950b9b2",
+      "event_key": null,
+      "canonical_title": "Nepal Declares 3,915 Missing Persons Dead 99 Days After Devastating Floods - news.sbs.co.kr",
+      "category": "local_city",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmibkfvx3lxte15mjjqc3fnullpd2tuvk9xmdniskdwuw1wnvytevpdowd5cnnsqnptvwrvew5untvatuhlwjk0agzjbunrnnd2blzns3jzvte5qmlhvuxns05pdudhtjuyzk5uegrtmdzunkdqzhbr"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-03T15:30:49+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-03T15:30:49+05:45",
+      "alert_anchor": "Nepal declares all 3,915 missing after devastating August floods dead - India Today",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
