@@ -5,6 +5,12 @@
       "last_hit": "2026-12-03T12:56:29.965695+00:00",
       "reason": "quota_exhausted",
       "until": "2026-12-03T18:56:29.965695+00:00"
+    },
+    "opencode/mimo-v2.5-free": {
+      "hits": 1,
+      "last_hit": "2026-12-03T16:38:29.166400+00:00",
+      "reason": "model_not_found",
+      "until": "2026-12-04T16:38:29.166400+00:00"
     }
   },
   "pool": {},
