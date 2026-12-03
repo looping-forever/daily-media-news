@@ -141,15 +141,15 @@
     },
     "gemini/gemini-3.1-flash-lite": {
       "success": 102,
-      "timeout": 8,
+      "timeout": 9,
       "transport": 0,
       "garbage": 3,
       "quota_notice": 0,
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "last_failure": "timeout",
-      "last_fail_at": 1796320473.9686108,
+      "last_fail_at": 1796321914.9538214,
       "last_ok_at": 1796276762.812128,
-      "cooldown_until": 1796406873.9686108
+      "cooldown_until": 1796408314.9538214
     },
     "gemini-key2/gemini-3.1-flash-lite": {
       "success": 46,
@@ -164,13 +164,13 @@
       "cooldown_until": 1796403250.6463788
     },
     "gemini-key2/gemini-3.5-flash-lite": {
-      "success": 12,
+      "success": 13,
       "timeout": 1,
       "transport": 0,
       "garbage": 0,
       "quota_notice": 0,
       "consecutive_failures": 0,
-      "last_ok_at": 1796320612.1849077,
+      "last_ok_at": 1796322019.7725835,
       "last_failure": "timeout",
       "last_fail_at": 1796315756.8900964
     }
