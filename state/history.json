@@ -1,167 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/26/576987",
-      "title_hash": "c5aaff4f53c0ca491fd527840e518dd3333fd43f",
-      "title": "Strategic Considerations Raised Over Proposed IIT Offshore Campus in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/26/577059",
-      "title_hash": "3e7d9afa81b87b6ad6e8b250f5e3a8890726dad3",
-      "title": "Weather Across Nepal to Remain Mainly Clear Today with Localized Fog",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065393/trump-announces-new-tariffs-on-14-countries-including-china-and-india",
-      "title_hash": "3f1a7974cd6137e4f307d0b23ef6c74be83b39ee",
-      "title": "US President Announces New Tariffs on 14 Countries Including China and India",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-25/k-on-naoko-yamada-helms-official-hige-dandism-pokemon-music-video-with-madhouse/.244183",
-      "title_hash": "a324cef51a6d150b71b3bc0e39c6ee6e7d14da52",
-      "title": "Madhouse and Director Naoko Yamada Team Up for Official Pokémon Music Video Evergreen",
-      "category": "anime",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-25/now-that-we-draw-anime-new-video-unveils-more-cast-ending-song-artist-january-8-debut/.244186",
-      "title_hash": "8eb56b57a040c2d19752084e8a4c4ed65cadad1a",
-      "title": "Now That We Draw Anime Adaptation Confirms January 8 Premiere and Additional Cast",
-      "category": "anime",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065400/locals-request-for-construction-of-swing-bridge",
-      "title_hash": "6094931d394a157de9bd76cc819225033445c2a9",
-      "title": "Locals Urge Construction of Trishuli River Swing Bridge Between Tanahun and Chitwan",
-      "category": "local_city",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "polygon.com/exoprimal-capcom-shutting-down-2027",
-      "title_hash": "1ecd5342677a96ca63d4625dd913473c20c9762c",
-      "title": "Capcom Announces Official Shutdown Date for Multiplayer Shooter Exoprimal in 2027",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "videogameschronicle.com/news/playstation-plus-games-for-december-include-tony-hawks-pro-skater-34",
-      "title_hash": "6b6b6d183e04e4940181aed99603a2442bbdbef4",
-      "title": "PlayStation Plus Reveals December Game Lineup Headlined by Tony Hawk's Pro Skater 3+4",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16379",
-      "title_hash": "ecab2bb82473121f4751301377ab5998e62018b2",
-      "title": "TU IOST Announces Postgraduate Entrance Exam Details",
-      "category": "education_tu",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301",
-      "title_hash": "493870985d00f71bc60a12c81ee37c299055ae20",
-      "title": "Microsoft Patches Windows Server 2025 Hotpatching Issue",
-      "category": "tech_career",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065911/presidents-chure-tarai-madhes-conservation-development-committee-dissolved-16-billion-spent-in-12-years",
-      "title_hash": "ea193010e911265ab20550c66177b62fd575f765",
-      "title": "UPDATE: President Chure Conservation Committee Dissolved",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
-      "title_hash": "1a3934080d834d4d121c9407882ad703d9041a12",
-      "title": "Ubisoft Implements Generative AI Strategy",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/nirmala-rai-win-bronze-asia-pacific-trail-running.html",
-      "title_hash": "5914e89313ba4111af94b226954421ab562ba2d3",
-      "title": "Nepali Runner Nirmala Rai Wins Bronze in Trail Running Championship",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "polygon.com/critical-role-wedding-episode-will-not-return",
-      "title_hash": "24db5a1e73b9fbcb2c7c73b1cd87fb29f02ee11d",
-      "title": "Critical Role Confirms Changes to Episode Formats",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065903/two-lakh-fine-for-misuse-of-subsidized-fertilizer",
-      "title_hash": "a47b08dc30e9337c15b11f2946669a374ff02efc",
-      "title": "Two Lakh Fine Imposed for Subsidized Fertilizer Misuse",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
-      "title_hash": "efe0815ecd4d3fa861a1e186a5ba0bfb782a9962",
-      "title": "U.K. Net Migration Reaches Historic Low",
-      "category": "world_major",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/clearly-not-everything-has-gone-well-during-fables-lengthy-creation-says-playground-boss-but-the-original-vision-remains-intact-despite-taking-cues-from-other-rpgs",
-      "title_hash": "25cb35c8aa0d7059cdbfb41fc5ea0fc34acf90dc",
-      "title": "Deltarune Chapter 6 Structurally Complete",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/26/577173",
-      "title_hash": "707ade7afce55f602e5c6bdb6a000efb5ce2cfa6",
-      "title": "Bagmati Province Formulates 10-Year Development Framework",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234",
-      "title_hash": "c031824c695a3f7bc0373b439da07c0c6eb80b4b",
-      "title": "Company Backup Infrastructure Vulnerabilities Exposed Due to Windows Domain Misconfiguration",
-      "category": "tech_career",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "eurogamer.net/umamusame-pretty-derby-ai-clone-taken-off-mobile-after-reports",
-      "title_hash": "a46ba92145f019db9c8e351b43fb46d9b3d47bcc",
-      "title": "Google Play Store Removes Unauthorized Umamusume: Pretty Derby AI Clone App",
-      "category": "gaming",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065934/special-trolley-for-targeted-passengers-at-tribhuvan-airport",
-      "title_hash": "fae3b92c31fbe19e1ddddd107c23bb3a874a8e24",
-      "title": "Tribhuvan International Airport Introduces Dedicated Passenger Trolley Service",
-      "category": "local_city",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2065943/trying-to-evacuate-holding-centers-without-making-alternative-arrangements-is-inhumane-mp-gurung",
-      "title_hash": "1d4c26bbb1b18b71550a94eeb374088fab4e3ae2",
-      "title": "Nepali Congress Objects to Eviction Plans for Holding Centers without Alternative Housing",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/balen-lamichhane-five-hour-meet.html",
-      "title_hash": "363b8df071e820bbfb6c4cc64f7543dbb7629395",
-      "title": "Prime Minister Balendra Shah and RSP Chair Rabi Lamichhane Hold Extended Discussion",
-      "category": "nepal",
-      "date_sent": "2026-11-26"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/27/577204",
       "title_hash": "ca0d20a61f0afa024b5467e2731b7f355cd13668",
       "title": "Nepal Rastra Bank Announces Foreign Currency Exchange Rates",
@@ -1147,6 +986,55 @@
       "title": "RPP to hold 8th General Convention in Kathmandu",
       "category": "nepal",
       "date_sent": "2026-12-03"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
+      "title_hash": "1dbee17455fa2625350a0e25f0467e7db9ab16c4",
+      "title": "Doom Breaker Action Fantasy Webtoon Adaptation Announced for 2027 Anime Release",
+      "category": "anime",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2070371/light-rain-and-snowfall-likely-in-high-mountainous-areas-fog-in-terai-and-valley",
+      "title_hash": "06a6e44afff92da2209a29b69fe4d0524a203a11",
+      "title": "Department of Hydrology and Meteorology Forecasts Light Rain and Fog Across Regions",
+      "category": "nepal",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/04/577923",
+      "title_hash": "b9931133886ce274fc1c11f763a0106bbf59cff9",
+      "title": "Nepal Rastra Bank Announces Official Foreign Currency Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/04/577915",
+      "title_hash": "71623024dea304e2dd00e5ae93a71b23f9a74aa3",
+      "title": "ICC Cricket World Cup Qualifier Playoff Commences in Nepal",
+      "category": "nepal",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/balen-paudel-aryal-ordinance.html",
+      "title_hash": "08f488a86949738add5fdac71db4caee05f32587",
+      "title": "President Paudel Withholds Two Government-Recommended Ordinances for Study",
+      "category": "nepal",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "title_hash": "cd67f84a796664e253ce79719a99b93d75e94ef4",
+      "title": "Woolworths Found Misleading Australian Shoppers Over Promotional Grocery Discounts",
+      "category": "world_major",
+      "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+      "title_hash": "7bfe2d94aff08f0ff5cebc8de6c0972dbf7ebd6f",
+      "title": "Devolver Digital Showcase Reveals North Shore Ice Skating Adventure Game",
+      "category": "gaming",
+      "date_sent": "2026-12-04"
     }
   ]
 }
