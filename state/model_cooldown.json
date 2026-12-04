@@ -1,11 +1,5 @@
 {
   "models": {
-    "gemini/gemini-3.5-flash-lite": {
-      "hits": 1,
-      "last_hit": "2026-12-04T01:37:03.651752+00:00",
-      "reason": "quota_exhausted",
-      "until": "2026-12-04T07:37:03.651752+00:00"
-    },
     "opencode/mimo-v2.5-free": {
       "hits": 1,
       "last_hit": "2026-12-03T16:38:29.166400+00:00",
