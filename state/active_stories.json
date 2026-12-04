@@ -24527,6 +24527,37 @@
       "deadline": null,
       "effective_date": "2027",
       "updated_at": "2026-12-04T07:22:14+05:45"
+    },
+    {
+      "event_id": "evt-82d7795a5592",
+      "event_key": null,
+      "canonical_title": "Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared dead in Nepal flood disaster - Malay Mail",
+      "category": "local_city",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmigwjbvv95cuxqwkz0bg1wv3uwstzjb3diuhbjcjvcbdf3es1zmfzflwjsbmvnufk4sfngdurfuvnxvtzgweniwtjrbwngszvqm0w2otiysc11tmnovlntdfu4dzdwzi1smtrhcfrea25esehauvhlsmpdmkkxmnvvbdrfbnvwau1vq2hlqmzvtfbqrwvqmgrhzzbklwhjruozcuhix1rmv01hugtzelfszun0skzynzhwexrnq1zpalzkv1rqnmljm0plbk55rk1mwkmzt3jdmznylwjcqza4quyxtkvlejluwnpnegwymm95eg1uwtl0t2pmognyeejfrvdfbvkxwfdccg9b0ggiakfvx3lxte9xvvduee5rwjvite01v0febdvyetzlzxdaqwjznfg1t3hqymt0mggyx2jmx2oytwromgfouvr0ql8tzxjtdny3udfkc05nvvc4zmtjswrmvjlvbe4ty1rawe4yotbivgy0q0k5y1d1s3hpbghivmlwrg83amj4oxlpx21jthpobwv4wuhysfhmtjnxc0hkwdm5vtbqr0nhskvlmktpaum4v1pizmd6q1z0rs1ab1g5v2rjykdrbhftqkn0dkdptfr5mujfywjwy0rtvfd6vxdiwepmzwzmntd1effylviyx3rzaeixuvm1uuljznjbouriujdhcgzms0rmvkniymrtdg"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-04T15:00:51+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-04T15:00:51+05:45",
+      "alert_anchor": "Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared dead in Nepal flood disaster - Malay Mail",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
