@@ -13021,7 +13021,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -13031,7 +13031,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-05T07:25:18+05:45"
+      "updated_at": "2026-12-05T18:41:33+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -14365,7 +14365,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -14375,7 +14375,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-05T07:25:18+05:45"
+      "updated_at": "2026-12-05T18:41:33+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -15821,7 +15821,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -15831,7 +15831,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-05T07:25:18+05:45"
+      "updated_at": "2026-12-05T18:41:33+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -25065,31 +25065,31 @@
     },
     {
       "event_id": "evt-82f22b1c2e54",
-      "event_key": null,
+      "event_key": "kemono-jihen-manga-ending-two-chapters",
       "canonical_title": "Manga 'Kemono Jihen' Ends in Two Chapters",
-      "category": "manga_manhwa_manhua",
+      "category": "anime",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "first_reported": null,
-      "last_reported": null,
+      "first_reported": "2026-12-05",
+      "last_reported": "2026-12-05",
       "importance": 0,
-      "personal_relevance": 0,
+      "personal_relevance": 7,
       "sources": [
         "myanimelist.net/news/75017387"
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "NEW",
-      "known_facts": "Author Shou Aimoto revealed on Friday that this supernatural action series will conclude after a decade-long run.",
-      "latest_development": "Author Shou Aimoto revealed on Friday that this supernatural action series will conclude after a decade-long run.",
+      "status": "DEVELOPING",
+      "known_facts": "Reported: Shou Aimoto's official X account announced that the Kemono Jihen manga series will conclude its serialization in two upcoming chapters.",
+      "latest_development": "Reported: Shou Aimoto's official X account announced that the Kemono Jihen manga series will conclude its serialization in two upcoming chapters.",
       "alerted": false,
       "alert_count": 0,
       "last_alerted": null,
       "in_morning": null,
-      "in_evening": null,
+      "in_evening": "2026-12-05",
       "deadline": null,
       "effective_date": null,
-      "updated_at": "2026-12-05T07:25:18+05:45"
+      "updated_at": "2026-12-05T18:41:33+05:45"
     },
     {
       "event_id": "evt-e15aaa020524",
@@ -25146,6 +25146,90 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-05T07:25:18+05:45"
+    },
+    {
+      "event_id": "evt-a922e29d6f59",
+      "event_key": "tu-bit-vi-semester-exam-center-notice",
+      "canonical_title": "Tribhuvan University Issues BIT VI Semester Exam Center Notice",
+      "category": "education_tu",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_reported": "2026-12-05",
+      "last_reported": "2026-12-05",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "iost.tu.edu.np/notices/16539"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Tribhuvan University Institute of Science and Technology released notice number 16539 detailing examination centers for BIT VI Semester 2080 students.",
+      "latest_development": "Confirmed: Tribhuvan University Institute of Science and Technology released notice number 16539 detailing examination centers for BIT VI Semester 2080 students.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-05",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-05T18:41:33+05:45"
+    },
+    {
+      "event_id": "evt-314048dee437",
+      "event_key": "malaysian-embassy-bms-fee-clarification",
+      "canonical_title": "Malaysian Embassy Clarifies Stand on Biometric System Fees for Workers",
+      "category": "nepal",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_reported": "2026-12-05",
+      "last_reported": "2026-12-05",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/12/2071093/malaysian-embassy-says-we-are-not-involved-in-illegal-extortion-of-money-from-nepali-workers"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Embassy of Malaysia in Kathmandu issued a formal statement addressing charges related to the Biomedical System (BMS), stating it is not involved in unauthorized fee extraction from departing workers.",
+      "latest_development": "Confirmed: The Embassy of Malaysia in Kathmandu issued a formal statement addressing charges related to the Biomedical System (BMS), stating it is not involved in unauthorized fee extraction from departing workers.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-05",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-05T18:41:33+05:45"
+    },
+    {
+      "event_id": "evt-1427f6844c09",
+      "event_key": "crusader-kings-3-ai-writing-admission",
+      "canonical_title": "Crusader Kings III Director Discusses AI Writing Integration Issues in DLC",
+      "category": "gaming",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "first_reported": "2026-12-05",
+      "last_reported": "2026-12-05",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: Game director acknowledged using AI tooling for writing events in a recent Crusader Kings III downloadable content package, admitting that review gaps resulted in output below internal standards.",
+      "latest_development": "Reported: Game director acknowledged using AI tooling for writing events in a recent Crusader Kings III downloadable content package, admitting that review gaps resulted in output below internal standards.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-05",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-05T18:41:33+05:45"
     }
   ],
   "archived": [
