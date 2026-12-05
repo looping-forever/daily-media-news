@@ -1,0 +1,12 @@
+{
+  "models": {
+    "gemini/gemini-3.5-flash-lite": {
+      "hits": 1,
+      "last_hit": "2026-12-05T13:36:27.196879+00:00",
+      "reason": "quota_exhausted",
+      "until": "2026-12-05T19:36:27.196879+00:00"
+    }
+  },
+  "pool": {},
+  "schema_version": 1
+}
