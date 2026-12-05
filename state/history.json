@@ -1,90 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/27/577204",
-      "title_hash": "ca0d20a61f0afa024b5467e2731b7f355cd13668",
-      "title": "Nepal Rastra Bank Announces Foreign Currency Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74984559",
-      "title_hash": "a71d22faaca06d35865b57b7911bf2b2d6311b70",
-      "title": "Killer Shark in Another World Manga Gets Anime Adaptation",
-      "category": "anime",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2066051/rahughat-hydropower-project-in-production-phase-after-a-decade-and-a-half-of-construction",
-      "title_hash": "12f53948979bc2364af50d13645c75bbac8ba9e7",
-      "title": "Rahughat Hydropower Project Enters Production Phase",
-      "category": "nepal",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2066049/the-weather-across-the-country-will-remain-mainly-clear-today",
-      "title_hash": "6c85f7b71555b67c3e01a54f94ef4a643eb9f3de",
-      "title": "Weather Forecast: Generally Clear Skies",
-      "category": "local_city",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2066570/meter-badge-law-in-the-making-5-years-imprisonment-for-making-affixed-on-blank-paper",
-      "title_hash": "8e5e1a8782b333a63f813819c957d0fe36649bd2",
-      "title": "Government Drafts Bill to Control Unfair Meter-Loan Practices",
-      "category": "nepal",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2066564/national-human-rights-commission-to-inquire-into-the-condition-of-inam-sapkota",
-      "title_hash": "778022bbf411ecb7299b6732c7a7dbb048708279",
-      "title": "NHRC to Investigate Alleged Human Rights Violation of Inam Sapkota",
-      "category": "nepal",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-      "title_hash": "e797654a5724c52e017cf3f28228f96dd0b16648",
-      "title": "Fatshark Releases Modding Tools for Vermintide 2",
-      "category": "gaming",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2066589/the-4th-bagmati-province-level-deputy-mayors-cup-open-taekwondo-will-be-held-from-november-10",
-      "title_hash": "7b70721cbfac214042b605db9226e3796507dc62",
-      "title": "Bagmati Province Taekwondo Tournament Scheduled for December 12",
-      "category": "nepal",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "eurogamer.net/world-of-warcraft-forever-summon-kicking-warlock-addon",
-      "title_hash": "79684c2f05fd856ea1dab5e87ff26da1d2d426b5",
-      "title": "Warcraft: Forever Mod Fights Back Against Summon-Kicking",
-      "category": "gaming",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "theguardian.com/media/2026/nov/26/antisemitism-adviser-to-launch-inquiry-into-hostile-work-environment-at-bbc",
-      "title_hash": "95300779022ab7dec838ce87e5ee70e3ac50d339",
-      "title": "Antisemitism Inquiry Launched at the BBC",
-      "category": "world_major",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "theguardian.com/politics/live/2026/nov/27/department-work-pensions-offline-cyber-incident-rosebank-slapps-latest-news-updates",
-      "title_hash": "c02bd86776b23058d710554b0030a3e6bfef4fe1",
-      "title": "UK Pension Services Disrupted by Cyber Incident",
-      "category": "world_major",
-      "date_sent": "2026-11-27"
-    },
-    {
-      "url_normalized": "theguardian.com/media/2026/nov/27/labour-backs-bill-lawsuits-journalists-whistleblowers-slapps",
-      "title_hash": "823d60dcfd6b64ed6259bb625d2dd164e8aa5dcc",
-      "title": "UK Government Backs Bill to Address SLAPP Lawsuits",
-      "category": "world_major",
-      "date_sent": "2026-11-27"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/11/2066684/narayangadh-mugling-road-to-be-closed-for-5-hours-daily-from-sunday",
       "title_hash": "cf8c30cb03c21d25e5c09628534777249cd89f82",
       "title": "Narayangadh-Mugling Road Closure Starting Sunday",
@@ -1105,6 +1021,48 @@
       "title": "Supreme Court Issues Order on Bangladeshi Patient Kidney Transplant",
       "category": "nepal",
       "date_sent": "2026-12-04"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+      "title_hash": "72ebb098fa7552607640b9ecda411b5fbe1b2d01",
+      "title": "Houthi rebels target Riyadh",
+      "category": "world_major",
+      "date_sent": "2026-12-05"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/05/578035",
+      "title_hash": "7c2cb335163e77dd2bcf5a06692a489e18a6593f",
+      "title": "Nepal Rastra Bank Foreign Exchange Rates - Dec 5",
+      "category": "bank_local",
+      "date_sent": "2026-12-05"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "title_hash": "ac40a43b094f44f22515e31c0931e32e8fdd4d8f",
+      "title": "US F-16 crashes near Strait of Hormuz",
+      "category": "world_major",
+      "date_sent": "2026-12-05"
+    },
+    {
+      "url_normalized": "arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "title_hash": "c4aaf88bc2adbe4ca125a5c438948388c41d8aab",
+      "title": "California mandates human agent access for customer service by 2027",
+      "category": "tech_career",
+      "date_sent": "2026-12-05"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/05/578037",
+      "title_hash": "e347d0d24f1403f13678aafddb469c467996fcbf",
+      "title": "Namobuddha heritage listing process moves forward",
+      "category": "nepal",
+      "date_sent": "2026-12-05"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/05/578032",
+      "title_hash": "dee640020bb3c9ea983a84168d6b732e4650a1db",
+      "title": "Truck driver arrested with 1,438 kg of marijuana in Khotang",
+      "category": "nepal",
+      "date_sent": "2026-12-05"
     }
   ]
 }
