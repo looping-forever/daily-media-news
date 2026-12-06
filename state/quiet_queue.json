@@ -1,20 +1,7 @@
 {
   "dropped": 0,
   "dropped_titles": [],
-  "items": [
-    {
-      "body": "msg",
-      "condition": "canary.live_parser",
-      "kind": "canary",
-      "priority": 5,
-      "raised_at": "2026-12-06T19:01:13Z",
-      "raised_npt": "2026-12-07 00:46",
-      "tags": [
-        "canary"
-      ],
-      "title": "CANARY DEAD"
-    }
-  ],
+  "items": [],
   "schema_version": 1,
   "superseded": 0
 }
