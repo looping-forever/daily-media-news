@@ -1,13 +1,14 @@
 {
   "exit_code": 0,
-  "checked_at": "2026-12-05T13:23:12Z",
-  "last_poll_time": "2026-12-05",
+  "checked_at": "2026-12-06T13:32:23Z",
+  "last_poll_time": "2026-12-06",
   "hosts_down": {},
   "pending_overflow": false,
   "schema_version": 2,
   "last_examined_notice_id": 16540,
   "deferred": [
     "15808",
-    "15905"
+    "15905",
+    "16547"
   ]
 }

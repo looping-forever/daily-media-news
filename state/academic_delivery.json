@@ -1,15 +1,18 @@
 {
   "schema_version": 1,
-  "at_npt": "2026-12-05T19:08:12+0545",
-  "emitted": 0,
-  "deliveries_owed": 0,
-  "ntfy_delivered": 0,
-  "page_ok": false,
+  "at_npt": "2026-12-06T19:17:24+0545",
+  "emitted": 2,
+  "deliveries_owed": 2,
+  "ntfy_delivered": 2,
+  "page_ok": true,
   "dry_run": false,
   "ok": true,
-  "reason": "nothing_emitted",
+  "reason": "delivered",
   "degraded": false,
   "monitor_exit_code": "0",
   "degraded_payload_count": -1,
-  "payload_titles": []
+  "payload_titles": [
+    "🎓 CSIT exam notice: semester 8",
+    "🎓 CSIT exam notice: semester 1"
+  ]
 }
