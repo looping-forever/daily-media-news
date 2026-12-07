@@ -24584,6 +24584,37 @@
       "deadline": "2027-01-08",
       "effective_date": "2027-01-08",
       "updated_at": "2026-12-06T19:21:22+05:45"
+    },
+    {
+      "event_id": "evt-0a161f2335f5",
+      "event_key": null,
+      "canonical_title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News",
+      "category": "local_city",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmipwfbvv95cuxnru1kddhkc2liquq1cfjhrudlrfraddj3cunjqw9asg9omzftuuzjwnfzlwnnyjg1dtf3rxzeyknrs3cwynb0aupjagxtcms1wm1muxe1rdhiz1ztzzl1oufuqlk2wxprdfjat1a0cxbpnwduawkyvkzruznen1fva3h4wdlqcgvomkwyn2xxtu5nynniwe9xchrqsdh1udduy1dvben4sq"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-07T06:00:52+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-07T06:00:52+05:45",
+      "alert_anchor": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [

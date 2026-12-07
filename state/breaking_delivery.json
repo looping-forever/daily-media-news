@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-04T09:15:51Z",
+    "at": "2026-12-07T00:15:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared de — check this now",
+    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-04T09:15:51Z",
+    "at": "2026-12-07T00:15:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared de — check this now",
+    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-07T00:15:52Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-04T09:15:51Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: At least 14 dead in passenger EV accident in Central Nepal - ANI News — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-11-12T12:12:58Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Death toll rises to 14 in Makwanpur microbus crash; six from same family killed - Nepalnew — check this now",
       "label": "CRITICAL"
     }
   ]
