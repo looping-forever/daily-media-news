@@ -24783,6 +24783,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-07T19:31:36+05:45"
+    },
+    {
+      "event_id": "evt-d7eeaf636beb",
+      "event_key": "nepal-floods-missing-declared-dead",
+      "canonical_title": "Nearly 4,000 missing in Nepal floods declared dead",
+      "category": "nepal",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmiwgfbvv95cuxnxzvxy2lty2f1skjiz09rb2tnow8ychowm2pfsvv5el9yv2w2zlboduqzafhgwgpdaghrx3rnylj6tlvanvjdqxztsenus0xpqk0wyxj4etn0zwpqr0rrnl9xrg1vewrucndfrm80zkxqrgdhaww3uvfbbjfhwjv3os1fcfvkb2farmnxbgnidkfynkjqavfuuw1rv3rhzjh0cg8yumttmtr0x09qzuxav1zez3y2ew5jegxmrzrgnkdduq"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Developing: Nearly 4,000 individuals missing following severe Nepal floods have been officially declared dead, including approximately 70 American citizens. The Washington Post reported the update based on recent official declarations.",
+      "latest_development": "Developing: Nearly 4,000 individuals missing following severe Nepal floods have been officially declared dead, including approximately 70 American citizens. The Washington Post reported the update based on recent official declarations.",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-08T03:25:08+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-08T03:25:08+05:45",
+      "alert_anchor": "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans - The Washington Post",
+      "last_confidence": "LOW",
+      "detection_source": "google-news"
     }
   ],
   "archived": [

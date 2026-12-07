@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-07T00:15:52Z",
+    "at": "2026-12-07T21:40:08Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
-    "label": "CRITICAL"
+    "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
+    "label": ""
   },
   "last_attempt": {
-    "at": "2026-12-07T00:15:52Z",
+    "at": "2026-12-07T21:40:08Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
-    "label": "CRITICAL"
+    "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
+    "label": ""
   },
   "history": [
+    {
+      "at": "2026-12-07T21:40:08Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
+      "label": ""
+    },
     {
       "at": "2026-12-07T00:15:52Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: 14 killed as microbus plunges off hilly road in central Nepal - Daily Excelsior — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-11-12T13:54:53Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: At least 14 dead in passenger EV accident in Central Nepal - ANI News — check this now",
       "label": "CRITICAL"
     }
   ]
