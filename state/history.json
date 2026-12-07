@@ -1147,6 +1147,41 @@
       "title": "Bala Chaturdashi Celebrations in Pashupati",
       "category": "nepal",
       "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-in-koshi-bagmati-and-gandaki-provinces",
+      "title_hash": "d29e97ac11f8479956334bc81c638fce3c2a2b22",
+      "title": "Light Rain and Snowfall Forecasted for High-Altitude Areas",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "title_hash": "d4076d4c4c3cda7af2d0153975a7e97dbfe04c49",
+      "title": "Houthis Strike Riyadh’s Al Faisaliah Tower",
+      "category": "world_major",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
+      "title_hash": "e87216df8a8f5c9707910bdaee5756cfbdbe08a8",
+      "title": "Hirayasumi Anime Series Premieres January 9",
+      "category": "anime",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-monday-4",
+      "title_hash": "ba912d8776c956c7add3b653e8bb72120bae32a5",
+      "title": "Nepal Rastra Bank Publishes Foreign Exchange Rates",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/07/578277",
+      "title_hash": "9db7af2963cfcc9060a6917e9bcc46a60b28d808",
+      "title": "10th National Games: 11 Sports Events Scheduled Today",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
     }
   ]
 }
