@@ -1,132 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/11/2067067/narayangadh-muglin-road-to-be-closed-for-5-hours-daily-from-today",
-      "title_hash": "013cb5b2b29bf65019a189c503358c48b79d8884",
-      "title": "Narayangadh-Mugling Road to Be Closed for 5 Hours Daily Starting Today",
-      "category": "action",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/29/577405",
-      "title_hash": "ed141507a966ff8580e84b5fe3da8b0a38c67450",
-      "title": "Government Approves One-Year Extension for US-Funded MCC Projects in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.244079",
-      "title_hash": "3c8f3430320b54f2435abde29350b2c08e699f0c",
-      "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga Series",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo",
-      "title_hash": "a564868e2de763035f0cfe7eba2c4f77c03769e1",
-      "title": "Game of Thrones Prequel A Knight of the Seven Kingdoms Season 2 Confirmed for 2027",
-      "category": "gaming",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-      "title_hash": "f4b2a82355b4eb68f098bd0bf7ef81b92dbecdf6",
-      "title": "Subnautica 2 First Major Update Scheduled for Next Week with New Mech Suit and Leviathan",
-      "category": "gaming",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/29/577422",
-      "title_hash": "bdf8ddca7632c2ff290fca419577adc01d5ff9a4",
-      "title": "Nepal Rastra Bank Fixes Foreign Currency Exchange Rates",
-      "category": "bank_local",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-      "title_hash": "6ff1b262892aa46451dd2a84395f5e5e174228bc",
-      "title": "Oil Tanker Catches Fire Near Strait of Hormuz Following Naval Mine Detonation",
-      "category": "world_major",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "title_hash": "e3e3e83fdfda0d4a05bbeebcf2785702ec01de17",
-      "title": "Magnitude 5 Earthquake Strikes Los Angeles Area Triggering Over 40 Aftershocks",
-      "category": "world_major",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "polygon.com/netflix-persona-tv-show-live-action",
-      "title_hash": "b2af080a824504eca66fa1e5aef6813311b4b99c",
-      "title": "Netflix Announces Live-Action Adaptation for Atlus Persona Franchise",
-      "category": "gaming",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/29/577424",
-      "title_hash": "7112a57bc2a7be365f0ad7041812d81f9951416d",
-      "title": "Energy Minister Inspects Flood-Damaged Infrastructure in Myagdi and Parbat",
-      "category": "nepal",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "title_hash": "87033d995e84ecc3cb8dd7040b21f02cb9679b4f",
-      "title": "Victorian Coalition Wins Majority Government in Australian State Election",
-      "category": "world_major",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
-      "title_hash": "d55e94920541da2677f510aa9ae524145529e914",
-      "title": "Dengeki Daisy Anime Adaptation Unveils Second Trailer and January 9 Debut Date",
-      "category": "anime",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
-      "title_hash": "a55368feac439542dbc287a450fd8757879ea119",
-      "title": "Oblivion Battery Second Season Anime Sets April 2027 Premiere Date and Cast Additions",
-      "category": "anime",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
-      "title_hash": "d86b80e057b456b00710bfdab8b8bea761063e3f",
-      "title": "Umineko When They Cry Visual Novel Adaptation Announced to Receive New Anime Project",
-      "category": "anime",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/crime-news/two-foreigners-arrested-in-kathmandu-with-3kg-of-cocaine",
-      "title_hash": "ca2e2bdb20273820beec97e1fbd8d0c402c95c15",
-      "title": "Two Foreign Nationals Arrested in Kathmandu Thamel Hotel with 3kg of Cocaine",
-      "category": "nepal",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-new-region-thats-home-to-survival-sims-scariest-creature",
-      "title_hash": "7ec11e7cd09a13f5d255c1f9f41e8a7cf3fa3550",
-      "title": "Subnautica 2 First Major Update Tar Trek Surfaces Next Week",
-      "category": "gaming",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2067509/richard-tamang-wins-silver-medal-in-bodybuilding-at-10th-national-games",
-      "title_hash": "0df74a84698abceb7549e743b31f24f7bac6c1d4",
-      "title": "Richard Tamang Wins Silver Medal in Bodybuilding at 10th National Games",
-      "category": "nepal",
-      "date_sent": "2026-11-29"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2067499/14-people-arrested-from-spa-and-massage-center-on-charges-of-engaging-in-indecent-activities",
-      "title_hash": "fcac6bd777b8c47e28124a321101765794b98b23",
-      "title": "Fourteen Individuals Arrested from Kathmandu Spas and Massage Centers for Indecent Activities",
-      "category": "nepal",
-      "date_sent": "2026-11-29"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/11/2067608/us-dollar-rises-euro-and-pound-fall-2",
       "title_hash": "01cc1ea553d107b5555e5c8913a516fca393b264",
       "title": "US Dollar Exchange Rate Increases in Nepal",
@@ -1203,6 +1077,76 @@
       "title": "The Fledgling Demon Lord's Starter Shop Anime Confirms January 4 Debut",
       "category": "anime",
       "date_sent": "2026-12-06"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16549",
+      "title_hash": "d18e9ead4e2d4380bc8b4563fa2b246812b468ae",
+      "title": "Tribhuvan University Exam Schedule Amendment",
+      "category": "education_tu",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cje39dnq1lplo",
+      "title_hash": "3fb3b87d5b960f75f297e7b076b021cfcb177ac1",
+      "title": "US Fighter Jet Downed in 'Friendly Fire' Incident",
+      "category": "world_major",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "title_hash": "f361985b6a69abdc65efdffbad795e6f6514ffb1",
+      "title": "Possible Ebola Case Transported to Australian Biocontainment Facility",
+      "category": "world_major",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+      "title_hash": "2c75fa1098f67c5dec0c3a754d9a2a82c767ce78",
+      "title": "Spy×Family Anime Season 4 Teaser Released",
+      "category": "anime",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2071841/what-is-the-exchange-rate-of-which-currency-today",
+      "title_hash": "86c01911a1333994787ac06987d311b4f3114852",
+      "title": "Nepal Rastra Bank Daily Exchange Rates",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2071846/impact-of-western-low-pressure-system-possibility-of-light-rain-and-snowfall-in-the-himalayan-and-hilly-areas",
+      "title_hash": "e5e467ced5614924a4411a79c6502b133d8cb1db",
+      "title": "Weather Forecast: Cloudy Conditions and Possible Snowfall",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
+      "title_hash": "ba41edcc7de16bc05ab56320d7c6ee6c7ef100d5",
+      "title": "Undead Unluck Season 2 Scheduled for 2028",
+      "category": "anime",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cklyew7pg22go",
+      "title_hash": "e55ebb5d3f75a5faed352852fb729c52ff1a2afc",
+      "title": "Airlines Facing Bankruptcies and Rising Costs",
+      "category": "world_major",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
+      "title_hash": "eac09540050ef204b7e4cff4ab4c3e9550082649",
+      "title": "Super Psychic Policeman Chojo Anime Casting",
+      "category": "anime",
+      "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2071843/today-is-bala-chaturdashi-a-day-of-lighting-lamps-and-scattering-shatabeej-in-memory-of-ancestors-at-pashupati-area",
+      "title_hash": "4274e26a31f3af95abcab4f73de832c67aa8b098",
+      "title": "Bala Chaturdashi Celebrations in Pashupati",
+      "category": "nepal",
+      "date_sent": "2026-12-07"
     }
   ]
 }
