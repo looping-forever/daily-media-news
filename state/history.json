@@ -1,97 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/11/2067608/us-dollar-rises-euro-and-pound-fall-2",
-      "title_hash": "01cc1ea553d107b5555e5c8913a516fca393b264",
-      "title": "US Dollar Exchange Rate Increases in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date",
-      "title_hash": "6d149bb2db9265815f3345e106fd995f4a6d1ae4",
-      "title": "Super Mario Galaxy Movie Moves to Netflix",
-      "category": "gaming",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
-      "title_hash": "5a15952577b0cb2a2c70dfbd48df94dd23601c11",
-      "title": "Pakistani Astronaut Completes Landmark Mission to Chinese Space Station",
-      "category": "world_major",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
-      "title_hash": "23f6c4dc58557133381f2fea1b7c0ca2324fbc6b",
-      "title": "India’s Astrobase Secures $75M for Reusable Rocket Development",
-      "category": "tech_career",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2067648/chepang-road-a-priority-for-the-government-to-be-completed-within-three-years",
-      "title_hash": "b0a1b0c37b21409b27d1d5bd218e90754c86b4e1",
-      "title": "Government Prioritizes Chepang Road Infrastructure Development",
-      "category": "nepal",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "title_hash": "cb465fbbe827cb8243e2dad9d529cbb0d1e3f23d",
-      "title": "Spain's Conservative Leader Alberto Núñez Feijóo Favored for Government",
-      "category": "world_major",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day",
-      "title_hash": "10e222730a5e1ed5523edb15976cd1611e5476c4",
-      "title": "Todd Howard Confirms Ongoing Development of The Elder Scrolls VI",
-      "category": "gaming",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/74996933",
-      "title_hash": "65d33a8e1f608ac3649b6e80bc645162f343e27d",
-      "title": "2027 Kono Light Novel ga Sugoi! Rankings Revealed",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16457",
-      "title_hash": "a15042817b6c6963edb50440c39751bf055ee00c",
-      "title": "Tribhuvan University B.Sc. CSIT 8th Semester Exam Schedule Published",
-      "category": "education_tu",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16456",
-      "title_hash": "4501689b4519e0cf85c1ff2a28d46b9f9216445b",
-      "title": "B.Sc. CSIT 7th Semester Exam Results Released",
-      "category": "education_tu",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2068193/microfinance-must-wait-another-6-months-to-auction-borrowers-collateral",
-      "title_hash": "5bdace7bd71a832578f876088ded4464580f78c3",
-      "title": "New Government Directive Delays Microfinance Loan Auctions",
-      "category": "bank_local",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/11/2068186/nepal-and-norway-sign-grant-agreement-worth-rs-835-million",
-      "title_hash": "0ae2393f6d0d91b1d89a00d5208ba3a88325e598",
-      "title": "Norway Provides Grant Assistance to Nepal",
-      "category": "nepal",
-      "date_sent": "2026-11-30"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/society/eight-dead-in-separate-accidents",
-      "title_hash": "138f9a59b8df407d23e50a2338eb1d4f98c7472f",
-      "title": "Eight Fatalities Reported in Separate Accidents Nationwide",
-      "category": "nepal",
-      "date_sent": "2026-11-30"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/12/2068309/the-dollar-euro-pound-and-swiss-franc-fell-in-value-2",
       "title_hash": "19005e710d800bf98e02a3120fa79bbfa884d249",
       "title": "Foreign Currency Exchange Rates Adjusted",
@@ -1266,6 +1175,41 @@
       "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
       "category": "gaming",
       "date_sent": "2026-12-07"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16572",
+      "title_hash": "c9ab3fcf64f3501259896fd265269b1e1770fe48",
+      "title": "M.Sc. II Semester-2082 Exam Center Notice",
+      "category": "education_tu",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16569",
+      "title_hash": "2e1eba928fc7d4a1f02814bf37fba2dc445838bd",
+      "title": "M.Sc.CSIT I Semester-2082 Exam Result Published",
+      "category": "education_tu",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/08/578388",
+      "title_hash": "6e34cb8dfc714e6bcec79ee4a182f905ebdef2ff",
+      "title": "Cloudy conditions expected in hilly and Himalayan regions",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/08/578391",
+      "title_hash": "24b751472003f1a93cbade43a94798816045120e",
+      "title": "Nepal Rastra Bank foreign exchange rates for December 8",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/08/578356",
+      "title_hash": "3c7b892a1964b6a05b644ef08a931027f1e748ab",
+      "title": "All-party meeting called by Rastriya Swatantra Party president",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
     }
   ]
 }
