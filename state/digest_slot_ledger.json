@@ -1,42 +1,6 @@
 {
-  "as_of": "2026-12-07T00:56:58Z",
+  "as_of": "2026-12-08T00:57:30Z",
   "days": {
-    "2026-12-01": {
-      "evening": {
-        "attempts": 1,
-        "build": "723ebbf",
-        "edition": "partial",
-        "edition_kind": "full",
-        "first_ntfy_sent_at": "2026-12-01T13:35:25Z",
-        "http_status": 200,
-        "is_partial": true,
-        "kind": "partial",
-        "ntfy_failed": false,
-        "ntfy_sent_at": "2026-12-01T13:35:25Z",
-        "pending_at": "2026-12-01T13:35:25Z",
-        "scheduled_instant": "2026-12-01T13:35:00Z",
-        "sequence_id": "dmn-2026-12-01-evening",
-        "state": "sent"
-      },
-      "morning": {
-        "actions_dispatch_at": "2026-12-01T01:35:58Z",
-        "actions_dispatch_reason": null,
-        "attempts": 3,
-        "build": "723ebbf",
-        "deduped_via": "sequence_id read-back",
-        "edition": "partial",
-        "first_ntfy_sent_at": "2026-12-01T01:40:04Z",
-        "http_status": 0,
-        "kind": "partial",
-        "ntfy_failed": false,
-        "ntfy_quota_exhausted": false,
-        "ntfy_sent_at": "2026-12-01T01:40:04Z",
-        "pending_at": "2026-12-01T01:40:25Z",
-        "scheduled_instant": "2026-12-01T01:35:00Z",
-        "sequence_id": "dmn-2026-12-01-morning",
-        "state": "sent"
-      }
-    },
     "2026-12-02": {
       "evening": {
         "attempts": 1,
@@ -208,8 +172,48 @@
       }
     },
     "2026-12-07": {
+      "evening": {
+        "actions_dispatch_at": "2026-12-07T13:35:25Z",
+        "actions_dispatch_cause": "already_dispatched",
+        "actions_dispatch_http_status": 0,
+        "actions_dispatch_reason": "already dispatched this slot",
+        "attempts": 1,
+        "build": "723ebbf",
+        "dispatch_failure_class": null,
+        "edition": "fresh",
+        "first_ntfy_sent_at": null,
+        "kind": "delivered",
+        "last_good_shown": null,
+        "late_build_dispatched": true,
+        "ntfy_sent_at": "2026-12-07T13:47:54Z",
+        "pending_at": "2026-12-07T13:45:25Z",
+        "reject_plain": "no digest was built for evening 2026-12-07.",
+        "reject_reason": "absent | a build for this slot was dispatched at 2026-12-07T13:35:25Z, and nothing was dispatched by this pass",
+        "scheduled_instant": "2026-12-07T13:35:00Z",
+        "sequence_id": "dmn-2026-12-07-evening",
+        "state": "sent",
+        "trigger_source": "worker"
+      },
       "morning": {
-        "built_at": "2026-12-07T00:56:52Z",
+        "actions_dispatch_at": "2026-12-07T01:35:33Z",
+        "actions_dispatch_reason": null,
+        "attempts": 1,
+        "build": "723ebbf",
+        "deduped_via": null,
+        "edition": "fresh",
+        "first_ntfy_sent_at": "2026-12-07T01:39:29Z",
+        "kind": "delivered",
+        "ntfy_sent_at": "2026-12-07T01:39:29Z",
+        "pending_at": "2026-12-07T01:35:25Z",
+        "scheduled_instant": "2026-12-07T01:35:00Z",
+        "sequence_id": "dmn-2026-12-07-morning",
+        "state": "sent",
+        "trigger_source": "worker"
+      }
+    },
+    "2026-12-08": {
+      "morning": {
+        "built_at": "2026-12-08T00:57:15Z",
         "source_health_state": "ok",
         "story_count": 5
       }
