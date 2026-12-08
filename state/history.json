@@ -1210,6 +1210,76 @@
       "title": "All-party meeting called by Rastriya Swatantra Party president",
       "category": "nepal",
       "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cj5y177legd0o",
+      "title_hash": "aed082517178ebd7c1a0d5798d207c734ae27422",
+      "title": "Far-Right Party Secures State Government Control in Saxony-Anhalt",
+      "category": "world_major",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up",
+      "title_hash": "3e8ad34911b027795230ab0aaa876eff4a4eb6e9",
+      "title": "Linux Kernel Wi-Fi Driver Fix Issued by Linus Torvalds",
+      "category": "tech_career",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16570",
+      "title_hash": "32855d1d7d9aca94632a08741fd5141de9c37469",
+      "title": "Tribhuvan University IOST Releases M.Sc. Hydrology and Meteorology Results",
+      "category": "education_tu",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+      "title_hash": "5906db08d0c6454a908232a2918bf3597439d3af",
+      "title": "Portal 2 Co-op Matchmaking Disabled Due to Remote Code Execution Exploit",
+      "category": "gaming",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
+      "title_hash": "2ec460665f503de32534e1ac383cffc04b01e468",
+      "title": "Shangri-La Frontier Season 3 Main Promo Video Unveils Theme Songs",
+      "category": "anime",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+      "title_hash": "2780b90477e7b5a38e17050ebaf39b54c786e757",
+      "title": "Alpine Linux Updates Contribution Policy Regarding Chatbot Code",
+      "category": "tech_career",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/politics/president-paudel-issues-five-different-ordinances",
+      "title_hash": "9c842da054ffcba57d7bdc2fe28bca8f9e7cbc89",
+      "title": "President Ramchandra Paudel Issues Five Ordinances",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-08/spirit-circle-tv-anime-2nd-trailer-reveals-more-cast-and-staff-december-27-debut/.244585",
+      "title_hash": "b2fa75c85b20ea26f2ad9786ccdd36c0c2da0ea1",
+      "title": "Spirit Circle TV Anime Second Trailer Reveals December 27 Debut",
+      "category": "anime",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16571",
+      "title_hash": "3cf7b36103c633000c18998e4623891b0d66cb3f",
+      "title": "Tribhuvan University IOST Publishes Botany Re-totaling Results",
+      "category": "education_tu",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
+      "title_hash": "8bbbbf896a949516a6f4650115faadf7f8f6ac88",
+      "title": "SAP Users Prepare for 2027 Support Deadline Transition",
+      "category": "tech_career",
+      "date_sent": "2026-12-08"
     }
   ]
 }
