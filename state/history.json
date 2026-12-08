@@ -1280,6 +1280,48 @@
       "title": "SAP Users Prepare for 2027 Support Deadline Transition",
       "category": "tech_career",
       "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title_hash": "f1dd6004903ef9400505e29e73f0c8f8a31c6e2b",
+      "title": "HashiCorp Discloses CI Systems Security Breach",
+      "category": "tech_career",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "title_hash": "0a99c3f068f2cbdc8ca83c25fed501ce1add9b6a",
+      "title": "Far-Right AfD Party Secures Government Control in German State of Saxony-Anhalt",
+      "category": "world_major",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
+      "title_hash": "b8ec8222b8f67b9467941caade916abf3945f7b3",
+      "title": "Pokémon: Wild Card Anime Film Confirms Real World Setting and Summer 2027 Premiere",
+      "category": "anime",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "title_hash": "2f172775cb0a1b11a3337b25ac10dd5c197cad89",
+      "title": "Persona 4 Revival Nintendo Switch 2 Port Delayed by Three Months Due to Unreal Engine Features",
+      "category": "gaming",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2073200/cremation-machine-corruption-case-all-accused-including-milan-thapa-acquitted",
+      "title_hash": "0f984d4bf96bad0691732534c13ff57e9f28d0f8",
+      "title": "Pashupati Area Cremation Machine Corruption Case Results in Acquittal for All Accused",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/sports/10th-national-games-tribhuvan-army-club-secures-second-straight-win-in-womens-football",
+      "title_hash": "4c6134c72ba93fcb6f315c5c94e9c4c56c0a1bec",
+      "title": "10th National Games Women's Football Sees Tribhuvan Army Club Secure Victory",
+      "category": "nepal",
+      "date_sent": "2026-12-08"
     }
   ]
 }
