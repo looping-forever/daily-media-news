@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T01:02:23Z",
+  "as_of": "2026-12-09T12:57:40Z",
   "days": {
     "2026-12-03": {
       "evening": {
@@ -212,10 +212,26 @@
       }
     },
     "2026-12-09": {
+      "evening": {
+        "built_at": "2026-12-09T12:57:31Z",
+        "source_health_state": "partial",
+        "story_count": 5
+      },
       "morning": {
-        "built_at": "2026-12-09T01:02:16Z",
-        "source_health_state": "ok",
-        "story_count": 7
+        "actions_dispatch_at": "2026-12-09T01:35:33Z",
+        "actions_dispatch_reason": null,
+        "attempts": 1,
+        "build": "723ebbf",
+        "deduped_via": null,
+        "edition": "fresh",
+        "first_ntfy_sent_at": "2026-12-09T01:39:07Z",
+        "kind": "delivered",
+        "ntfy_sent_at": "2026-12-09T01:39:07Z",
+        "pending_at": "2026-12-09T01:35:25Z",
+        "scheduled_instant": "2026-12-09T01:35:00Z",
+        "sequence_id": "dmn-2026-12-09-morning",
+        "state": "sent",
+        "trigger_source": "worker"
       }
     }
   },
