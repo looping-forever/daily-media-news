@@ -1,40 +1,6 @@
 {
-  "as_of": "2026-12-08T13:05:08Z",
+  "as_of": "2026-12-09T01:02:23Z",
   "days": {
-    "2026-12-02": {
-      "evening": {
-        "attempts": 1,
-        "build": "723ebbf",
-        "edition": "fresh",
-        "edition_kind": "full",
-        "first_ntfy_sent_at": "2026-12-02T13:35:25Z",
-        "http_status": 200,
-        "is_partial": false,
-        "kind": "delivered",
-        "ntfy_failed": false,
-        "ntfy_sent_at": "2026-12-02T13:35:25Z",
-        "pending_at": "2026-12-02T13:35:25Z",
-        "scheduled_instant": "2026-12-02T13:35:00Z",
-        "sequence_id": "dmn-2026-12-02-evening",
-        "state": "sent"
-      },
-      "morning": {
-        "actions_dispatch_at": "2026-12-02T01:35:25Z",
-        "actions_dispatch_reason": null,
-        "attempts": 1,
-        "build": "723ebbf",
-        "deduped_via": null,
-        "edition": "partial",
-        "first_ntfy_sent_at": "2026-12-02T01:42:55Z",
-        "kind": "partial",
-        "ntfy_sent_at": "2026-12-02T01:42:55Z",
-        "pending_at": "2026-12-02T01:35:25Z",
-        "scheduled_instant": "2026-12-02T01:35:00Z",
-        "sequence_id": "dmn-2026-12-02-morning",
-        "state": "sent",
-        "trigger_source": "worker"
-      }
-    },
     "2026-12-03": {
       "evening": {
         "attempts": 1,
@@ -213,9 +179,20 @@
     },
     "2026-12-08": {
       "evening": {
-        "built_at": "2026-12-08T13:05:04Z",
-        "source_health_state": "ok",
-        "story_count": 6
+        "actions_dispatch_at": "2026-12-08T13:35:26Z",
+        "actions_dispatch_reason": null,
+        "attempts": 1,
+        "build": "723ebbf",
+        "deduped_via": null,
+        "edition": "fresh",
+        "first_ntfy_sent_at": "2026-12-08T13:37:21Z",
+        "kind": "delivered",
+        "ntfy_sent_at": "2026-12-08T13:37:21Z",
+        "pending_at": "2026-12-08T13:35:25Z",
+        "scheduled_instant": "2026-12-08T13:35:00Z",
+        "sequence_id": "dmn-2026-12-08-evening",
+        "state": "sent",
+        "trigger_source": "worker"
       },
       "morning": {
         "attempts": 1,
@@ -232,6 +209,13 @@
         "scheduled_instant": "2026-12-08T01:35:00Z",
         "sequence_id": "dmn-2026-12-08-morning",
         "state": "sent"
+      }
+    },
+    "2026-12-09": {
+      "morning": {
+        "built_at": "2026-12-09T01:02:16Z",
+        "source_health_state": "ok",
+        "story_count": 15
       }
     }
   },
