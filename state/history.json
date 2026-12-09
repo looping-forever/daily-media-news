@@ -1,209 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2068309/the-dollar-euro-pound-and-swiss-franc-fell-in-value-2",
-      "title_hash": "19005e710d800bf98e02a3120fa79bbfa884d249",
-      "title": "Foreign Currency Exchange Rates Adjusted",
-      "category": "bank_local",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html",
-      "title_hash": "997355213ced0fe8c2e96859da01501f9de286bd",
-      "title": "Student Organizations Demand Suspension of New Academic Programmes",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
-      "title_hash": "aacf6de60b02fa6189e8a557fe033f5df0405818",
-      "title": "ChatGPT Model Performance Under Investigation",
-      "category": "tech_career",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
-      "title_hash": "9981350643a7d91f7d79874d58fbf8fa7f418599",
-      "title": "EU Opposes Proposed US Chip Export Restrictions",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/01/577556",
-      "title_hash": "4ea5350b54315d4d661630256ed21546d4d1d56c",
-      "title": "Residents of Chumnubri Relocation Approved",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "title_hash": "f8e1e2f99706b8eceb33396d24e0c90c3633e3f9",
-      "title": "North Korea–China Bilateral Summit Held",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2068325/light-rain-and-snowfall-likely-in-the-mountainous-regions-of-koshi-and-gandaki-2",
-      "title_hash": "17bf624231fe0f7e93f4d5b071ea9d9f216e1dca",
-      "title": "Weather Forecast: Generally Clear Skies Expected",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
-      "title_hash": "f1dc897a1d99c7f0c433909ce98edaed06cf96be",
-      "title": "Cloud Services Disruption Continues for Allstate",
-      "category": "tech_career",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria",
-      "title_hash": "c2ec61ff868a68c060cdd2c68dc732b1f6e109a7",
-      "title": "Telerobotic Surgery Developments in Nigeria",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister",
-      "title_hash": "000ab88ac35f12e2c58c5b363a3e1cc10641b28f",
-      "title": "Chilean Parliament Rejects Impeachment of Justice Minister",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75002000",
-      "title_hash": "10c77345b20456162455b13329423f46565a9f07",
-      "title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "polygon.com/new-xbox-games-december-2026",
-      "title_hash": "a1e5e53b0d6e28bf79720872b83bb03889bda929",
-      "title": "5 Xbox Games Launching in December That Deserve a Spot on Your Wishlist",
-      "category": "gaming",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "adventofpuzzles.io",
-      "title_hash": "2578fc7ffe3e3e7d96fca1e539a2ac414e9c5d23",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "category": "tech_career",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-9/.244292",
-      "title_hash": "5750b74a44284ff9f03b3cd9263de5986b7dc1f9",
-      "title": "FX Fighter Kurumi-chan ‒ Episode 9",
-      "category": "anime",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna",
-      "title_hash": "bd7bf65b10bc79af96b3c43b9b3c0e285347d79d",
-      "title": "GTA 6 This Is a Free Call From… walkthrough: How to pick up Shayna",
-      "category": "gaming",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episodes-8-9/.244337",
-      "title_hash": "66059a1814931903d66ef9bd1171e1816aae017d",
-      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episodes 8-9",
-      "category": "anime",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location",
-      "title_hash": "d372763c4ebebe58d9625ac03a68d911ed329fe6",
-      "title": "How to get the Buckingham Jubilee in GTA 6",
-      "category": "gaming",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/01/577567",
-      "title_hash": "af15ea268f32c94d56297f64ce8c2f3427bca1e5",
-      "title": "Kathmandu Valley records another drop in minimum temperature",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/landslide-affected-residents-of-chumnubri-to-be-relocated",
-      "title_hash": "efcdf60b094b63abeb761652bb449d3993a6b11a",
-      "title": "Landslide-affected residents of Chumnubri to be relocated",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/c6zjrp3lk84zo",
-      "title_hash": "edfc8dfa9588f2ecc7b8a2b9656f4c0e60477de0",
-      "title": "North Korea's Kim Jong Un heads to China for state visit",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
-      "title_hash": "3ced949bb5d2b994b0a3331b3a8e673d85300144",
-      "title": "Race to save chainsawed King Jarrah south of Perth could involve transplanting sapwood from another tree",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-23/.244291",
-      "title_hash": "34fcb75b9b6f8533a5be4af08430151c99f69ce6",
-      "title": "The Ramparts of Ice Season 2 ‒ Episode 23",
-      "category": "anime",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent",
-      "title_hash": "4b04f21e3af62bd30eda9034a342317c96353bd1",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "category": "tech_career",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-      "title_hash": "47ce7bfc94ea37963b7163ee2cb82a36931a901c",
-      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
-      "category": "world_major",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/01/577570",
-      "title_hash": "abadd21bc730370a5bf0ce0eed9be5b44c598ee8",
-      "title": "Westerly winds bring cloudy conditions to parts of Nepal",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16465",
-      "title_hash": "213b5f72fb7477ac3599ca98c62c4808511f4428",
-      "title": "Tribhuvan University IOST issues notice regarding BIT merit-based scholarships",
-      "category": "education_tu",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
-      "title_hash": "a47de11ddf5b55531503b8ad5b0dcafe37dfe446",
-      "title": "One-Punch Man Season 3 Part 2 announces January 9 debut",
-      "category": "anime",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2068894/investigation-into-former-chief-secretary-aryal-extended-by-4-days",
-      "title_hash": "02ac93f2dd835abf28dc6521931043f997783dd8",
-      "title": "Investigation into former Chief Secretary Aryal extended by four days",
-      "category": "nepal",
-      "date_sent": "2026-12-01"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75005357",
-      "title_hash": "74640b1c4773f3663263e73c0d7536b7721b2818",
-      "title": "New television anime adaptation announced for 'Make It an Eternity' manga",
-      "category": "anime",
-      "date_sent": "2026-12-01"
-    },
-    {
       "url_normalized": "tu.edu.np/notices/16469",
       "title_hash": "b9fee91a92d7fa54bb57bb0d76526679a7e6853b",
       "title": "Tribhuvan University Notice Regarding Appointment Letters",
@@ -1322,6 +1119,111 @@
       "title": "10th National Games Women's Football Sees Tribhuvan Army Club Secure Victory",
       "category": "nepal",
       "date_sent": "2026-12-08"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/09/578516",
+      "title_hash": "e4f5675921aab89e5bf634dd5c8ed8502e5e8e1c",
+      "title": "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
+      "category": "nepal",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+      "title_hash": "b8310480c7da7b073c0ed4cd6aee67c2e2e86d64",
+      "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+      "category": "world_major",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "title_hash": "0966256b3113ddd23bf24fb45095ace0830a0768",
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "category": "world_major",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "ipinfo.io/blog/state-of-the-internet-2026",
+      "title_hash": "417914fe7814f6b541d0ba3aa2a5b70641bb6645",
+      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "category": "tech_career",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+      "title_hash": "00768d39261bc27234af73aae0ba9ff97cbb8378",
+      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+      "category": "world_major",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title_hash": "706dcc6f93055218feb9527d501f981d290106f8",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "category": "tech_career",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/09/578522",
+      "title_hash": "72a1f72287cdbf9c6d4ef5e31aa8dd7080c383d2",
+      "title": "Foreign currency exchange rates fixed for today",
+      "category": "nepal",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming",
+      "title_hash": "e17822ff3fbd67b276eeffbc35b33abad93fd826",
+      "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+      "category": "gaming",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "investor.gamestop.com/news-releases/news-details/2026/gamestop-discloses-third-quarter-2026-results/default.aspx",
+      "title_hash": "eb9f0afca933202af922d06375ee04f4f7e0bf93",
+      "title": "GameStop sells Bitcoin stake for over $300M loss",
+      "category": "tech_career",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo",
+      "title_hash": "06823ea98f03e726c397566f6ca370594a967ae0",
+      "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+      "category": "gaming",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602",
+      "title_hash": "3c93194d5b3e18e5b835c531fb391f6b3b0b34e2",
+      "title": "Puzzle & Dragons Franchise Gets First PC Spinoff Game Task Bar & Dragons",
+      "category": "anime",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+      "title_hash": "e0fb2ac08d1561d036a7980b9ff596ea05260212",
+      "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
+      "category": "gaming",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579",
+      "title_hash": "54422698d5b378dfc77a086a24b6eb798ca13fd6",
+      "title": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
+      "category": "anime",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/09/578518",
+      "title_hash": "1711774b9f727613263db45c36816987bce5c0ed",
+      "title": "Western low-pressure system brings cloudy weather",
+      "category": "nepal",
+      "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75033653",
+      "title_hash": "bdc764d0b7e5836e388fbae1e736a18ed3f0e33c",
+      "title": "'Spirit Circle' Reveals Additional Cast, Staff, Opening Theme, Second Promo",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-09"
     }
   ]
 }
