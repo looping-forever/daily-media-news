@@ -24590,6 +24590,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-09T07:23:40+05:45"
+    },
+    {
+      "event_id": "evt-ad5df042b54a",
+      "event_key": null,
+      "canonical_title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - Bluefield Daily Telegraph",
+      "category": "local_city",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmi_wfbvv95cuxnmhnft3pstxvlr1e5wlo0bevwb2viqxd2uxlpz0xmvtv4etjzcem0z2o5zulgswtydehznwprwmtibjbbsm52wv9sdf81twgytnvqy1lum1ldwdgtzl9xmty5vuq0ak9dewx4vdaxzjrqwvvpt3c1sw5ys0ewb2j2ru9zcnn6m3d6mgvueuv2dk5hekthnujssun0y3lmcgffuk5rstv2wtdwz2p4qnnhyzlhn1piendrovjqt29dblv1n3vxsgzkbzvpofyzaepyuug2q196x1qzbhzrcxo3ulfyuu11u29la2g0ywleenlrvle5duq2culqzhltwhc"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-09T14:19:00+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-09T14:19:00+05:45",
+      "alert_anchor": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - Bluefield Daily Telegraph",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [

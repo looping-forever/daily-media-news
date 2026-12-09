@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-07T21:40:08Z",
+    "at": "2026-12-09T08:34:00Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
-    "label": ""
+    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - Bluefield Daily — check this now",
+    "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-07T21:40:08Z",
+    "at": "2026-12-09T08:34:00Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
-    "label": ""
+    "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - Bluefield Daily — check this now",
+    "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-09T08:34:00Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - Bluefield Daily — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-07T21:40:08Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: Minibus accident in Nepal results in 14 fatalities — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-11-13T00:22:11Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: 14 killed as microbus plunges off hilly road in central Nepal - Daily Excelsior — check this now",
       "label": "CRITICAL"
     }
   ]
