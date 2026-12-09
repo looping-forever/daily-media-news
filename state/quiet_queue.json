@@ -1,18 +1,7 @@
 {
   "dropped": 0,
   "dropped_titles": [],
-  "items": [
-    {
-      "body": "A TU result notice could go out with nobody watching — the academic result monitor is not healthy (1 problem(s)).\n\nDetail: the result monitor has not completed a run for ~26h (last checked_at 2026-12-08T15:32:10Z) - a result can be published with nobody watching",
-      "condition": "digest_watchdog.academic_health",
-      "kind": "digest_watchdog",
-      "priority": 5,
-      "raised_at": "2026-12-09T17:42:28Z",
-      "raised_npt": "2026-12-09 23:27",
-      "tags": [],
-      "title": "A TU result could go out with nobody watching"
-    }
-  ],
+  "items": [],
   "schema_version": 1,
   "superseded": 0
 }
