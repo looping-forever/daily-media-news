@@ -1,230 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "tu.edu.np/notices/16469",
-      "title_hash": "b9fee91a92d7fa54bb57bb0d76526679a7e6853b",
-      "title": "Tribhuvan University Notice Regarding Appointment Letters",
-      "category": "education_tu",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75006571",
-      "title_hash": "717d354a7007d7f91dd4c9631cb0698b7a08af03",
-      "title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "polygon.com/the-dog-stars-streaming-hulu-disney-plus",
-      "title_hash": "5bff97347a8dc399e8dca495b518c8bd48e5269e",
-      "title": "Ridley Scott's 'The Dog Stars' Streaming Release",
-      "category": "gaming",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-9/.244371",
-      "title_hash": "acab06bc96bbb8950cdd4bc0a6b03f0bbc8feb67",
-      "title": "Nia Liston: The Merciless Maiden - Episode 9",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368",
-      "title_hash": "7d5c8b52346f0605aab3d8ba03a08929f002e745",
-      "title": "Marriage Toxin Season 2 anime premieres January 5",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75005332",
-      "title_hash": "5b39b375cb8b9d262b572d48c5fe9bb53c40c47d",
-      "title": "One-Punch Man Season 3 Part 2 reveals new details",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75008258",
-      "title_hash": "4bc2ca985ade4c46520df58da087a2b5a92ef079",
-      "title": "Frieren: Beyond Journey's End manga serialization update",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/02/577686",
-      "title_hash": "8bbfa5117c3fb33a224a553c3d1dec19cc8fdbb6",
-      "title": "US dollar exchange rates for 2026-12-02",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
-      "title_hash": "b6d16064845ef0faab549744da0bb1d2e5073705",
-      "title": "US House approves sweeping reform of federal energy permitting rules",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2068992/partial-influence-of-westerly-winds-possibility-of-light-rain-and-snowfall-in-the-mountainous-terrain",
-      "title_hash": "4d825f20aa3c780d768dce79c3eff1bde6f57811",
-      "title": "Partial influence of westerly winds over Nepal today",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2068994/three-parliamentary-committees-are-meeting-today-4",
-      "title_hash": "c7a20afaf50cf0cb285ceb2863eff5ca2f26ad17",
-      "title": "Parliamentary committee meetings scheduled for today",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75006385",
-      "title_hash": "ab4a560d7b39bdaa9ed97d834dff5c9e67f2e406",
-      "title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "polygon.com/10-cozy-games-nintendo-ds-era",
-      "title_hash": "4b0fb5696c9034047984cd41dc1b17293e49018c",
-      "title": "10 Cozy Games for People Who Miss the Nintendo DS Era",
-      "category": "gaming",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373",
-      "title_hash": "1621846753f30504b0b1277852a92f14bc82dee3",
-      "title": "30th Detective Conan Film Reveals Title, April 16 Opening",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "polygon.com/path-exile-2-diablo-4-replacement-release",
-      "title_hash": "24dd35831df9bf072b4b313b50659bb276e5c9d6",
-      "title": "Diablo 4’s Best Replacement Is Officially Out in 2 Weeks",
-      "category": "gaming",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/02/577697",
-      "title_hash": "6b1ba346b5ccecf7dbe7152d7afc54b5701f8edc",
-      "title": "Doctors’ OPD consultation fees revised, new rates effective from Dec 16",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
-      "title_hash": "d52a556685d8f100e6afac75deff6e4901d4e08f",
-      "title": "Economic growth slows as Australians tighten their belts amid higher interest rates and oil prices",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck",
-      "title_hash": "bd01c15c46790a7b1c6b866e63c278ff4b010b32",
-      "title": "GTA 6 Legendary Animals: How to find the unique buck",
-      "category": "gaming",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "langium.org",
-      "title_hash": "1214715c203f267fe70256a7c3d55ca927fc9bcd",
-      "title": "Langium is an open source language engineering tool with first-class support for the Language Server Protocol",
-      "category": "tech_career",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-01/live-action-voltron-film-teaser-announces-may-5-debut/.244376",
-      "title_hash": "571656d9dd1edae8e32d0ec0e05dd3d9cd11b70b",
-      "title": "Live-Action Voltron Film's Teaser Announces May 5 Debut",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/police-proposes-special-riot-control-unit.html",
-      "title_hash": "66f7aa7456fcd4b63d1010360ea22fcfcc34a614",
-      "title": "Nepal Police proposes special riot-control unit with 1,678 personnel",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/travel-tourism/nepal-welcomes-over124000-foreign-tourists-in-november",
-      "title_hash": "7e4075cf740bf4c09d353beb749ef9cab7fb10bf",
-      "title": "Nepal welcomes over124,000 foreign tourists in November",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-      "title_hash": "e4a9fd75f845ff5e296fbd593096baaf9a01fb1b",
-      "title": "One person missing and many others rescued as powerful storm hits southern California",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "fzakaria.com/2026/11/27/programming-languages-are-for-humans",
-      "title_hash": "07c8df1f348ec9a64f29ff9791594cdf71adf6b1",
-      "title": "Programming languages are for humans",
-      "category": "tech_career",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "title_hash": "af2ce2fc647ace5fe3859b80a30a98b996a0d099",
-      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "history-of-webhosting.exe.xyz",
-      "title_hash": "bb15f26e994ea5de52ab4cecdb14cec0d70b8066",
-      "title": "The History of Hosting — an archival history of web hosting",
-      "category": "tech_career",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-      "title_hash": "dc3b40eed19336bda636470867132c44bce2f628",
-      "title": "Global Average Temperatures Exceed 2 Degrees Celsius Above Preindustrial Levels",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2069517/government-to-bear-treatment-expenses-of-those-injured-in-crowd-at-10th-national-games-opening",
-      "title_hash": "8f00025bdbd9cbbdb56c18271a9e2b916d0af79d",
-      "title": "Government to Bear Treatment Expenses for Injured at 10th National Games Opening",
-      "category": "nepal",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957",
-      "title_hash": "0b8db1fa85f0ee0ac3ddc224d0cb550e4fd94371",
-      "title": "BreachForums Exposed in Rival Hacker Data Dump Affecting 711,000 Users",
-      "category": "tech_career",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-      "title_hash": "a1601e23016b1428d0484c6e60fbf44a63fa07ed",
-      "title": "UK Universal Credit Online Platform Restored Following AI Cyber Attack",
-      "category": "world_major",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-02/new-spice-and-wolf-season-2-latest-video-reveals-more-cast-theme-song-artists-january-13-debut/.244400",
-      "title_hash": "58763d49a6100a8b7d054bbe9f011d674e213552",
-      "title": "New Spice and Wolf Season 2 Anime Scheduled for January 13 Debut",
-      "category": "anime",
-      "date_sent": "2026-12-02"
-    },
-    {
-      "url_normalized": "theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924",
-      "title_hash": "1ad57fabcc19a1f3438bb63762ed652b0f6cc046",
-      "title": "Windows Updates Trigger False Firewall Alarms and Autodesk Download Issues",
-      "category": "tech_career",
-      "date_sent": "2026-12-02"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/03/577819",
       "title_hash": "9396dc0f0ccf298f5dadaa9ee5688ebcd166f85c",
       "title": "Nepal Rastra Bank Foreign Exchange Rates",
@@ -1308,6 +1084,62 @@
       "title": "Documentary 'Road to Everest' awarded in Mumbai",
       "category": "nepal",
       "date_sent": "2026-12-09"
+    },
+    {
+      "url_normalized": "sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw",
+      "title_hash": "57752b645e549954b4cac82e0d926974b1769a7f",
+      "title": "Cisco Secure Email Gateway Vulnerability Under Active Exploitation",
+      "category": "tech_career",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2074050/cloudy-conditions-in-the-mountainous-and-hilly-areas-during-the-afternoon-and-night-with-a-possibility-of-snowfall-in-some-places",
+      "title_hash": "72361f937c7b1cd9cacfeca17e7450ca0d4a147b",
+      "title": "Department of Hydrology and Meteorology Forecasts Mountain Snowfall and Fog",
+      "category": "local_city",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2074047/what-is-the-exchange-rate-of-which-foreign-currency-today-31",
+      "title_hash": "f98756e2cdaa9ec736c810763fefb3c6a55e86dd",
+      "title": "Nepal Rastra Bank Publishes Foreign Currency Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75039391",
+      "title_hash": "9b7c6235caf39ad4efa4d95f63c494da17c97260",
+      "title": "Manga 'Ogami Tsumiki to Kinichijou' Receives TV Anime Adaptation in 2027",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75038780",
+      "title_hash": "a62d975a28ae43fc0bb623183fd8a1ddcdc7cb0c",
+      "title": "Manga 'Yancha Gal no Anjou-san' Adaptation Announced",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "polygon.com/inscryption-sequel-pony-island-2-release-date-2027",
+      "title_hash": "64f66a723831f4b734692da50eb694208a8a807e",
+      "title": "Inscryption Creator Reveals Pony Island 2 Steam Release Date for April 2027",
+      "category": "gaming",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2074054/fast-track-project-supreme-court-orders-to-resolve-khokana-bungmati-dispute-through-talks",
+      "title_hash": "3af5154f80cafd020fe02f814a3fc23cee247eea",
+      "title": "Supreme Court Orders Talks to Resolve Khokana-Bungmati Dispute on Fast Track Project",
+      "category": "nepal",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+      "title_hash": "4a2770c057dfb3b0d1c06d7a06eab8409b243f2e",
+      "title": "US House Approves Stopgap Funding Measure to Avert Government Shutdown",
+      "category": "world_major",
+      "date_sent": "2026-12-10"
     }
   ]
 }
