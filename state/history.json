@@ -1140,6 +1140,34 @@
       "title": "US House Approves Stopgap Funding Measure to Avert Government Shutdown",
       "category": "world_major",
       "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2074063/infrastructure-conference-investment-agreements-on-various-projects-to-be-signed-today",
+      "title_hash": "41844f8a83768dc39e16e5722e0ba9245d514acd",
+      "title": "Infrastructure Conference Features Project Investment Agreements in Nepal",
+      "category": "nepal",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "title_hash": "c5a2dab12a706a00ba7a456ea74dd4347b59e1cd",
+      "title": "Nvidia Discloses Business Risks and Export Compliance Issues in SEC Filing",
+      "category": "tech_career",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission",
+      "title_hash": "fdf926a93dd0df4e35773f61eae478fd402e369e",
+      "title": "NASA Mars Odyssey Orbiter Concludes 25-Year Mission After Fuel Depletion",
+      "category": "tech_career",
+      "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
+      "title_hash": "22e0e4ee21ee0a85e737f5f0d50ffbadef5508e3",
+      "title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Receives 2027 TV Anime Adaptation",
+      "category": "anime",
+      "date_sent": "2026-12-10"
     }
   ]
 }

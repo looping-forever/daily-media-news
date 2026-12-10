@@ -8201,7 +8201,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -8211,7 +8211,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-10T06:41:23+05:45"
+      "updated_at": "2026-12-10T07:21:21+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -9545,7 +9545,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -9555,7 +9555,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-10T06:41:23+05:45"
+      "updated_at": "2026-12-10T07:21:21+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -11001,7 +11001,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -11011,7 +11011,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-10T06:41:23+05:45"
+      "updated_at": "2026-12-10T07:21:21+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -24059,6 +24059,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-10T06:41:23+05:45"
+    },
+    {
+      "event_id": "evt-3727e54480fd",
+      "event_key": "nvidia-sec-filing-business-risks",
+      "canonical_title": "Nvidia Discloses Business Risks and Export Compliance Issues in SEC Filing",
+      "category": "tech_career",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "first_reported": "2026-12-10",
+      "last_reported": "2026-12-10",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Nvidia has detailed multiple operational headwinds in its latest official SEC filing, highlighting growing concerns regarding export compliance, China market sales, and neocloud infrastructure challenges.",
+      "latest_development": "Reported: Nvidia has detailed multiple operational headwinds in its latest official SEC filing, highlighting growing concerns regarding export compliance, China market sales, and neocloud infrastructure challenges.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-10",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-10T07:21:21+05:45"
+    },
+    {
+      "event_id": "evt-7eba152f3034",
+      "event_key": "nasa-mars-odyssey-ends-mission",
+      "canonical_title": "NASA Mars Odyssey Orbiter Concludes 25-Year Mission After Fuel Depletion",
+      "category": "tech_career",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "first_reported": "2026-12-10",
+      "last_reported": "2026-12-10",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: NASA announced that its Mars Odyssey orbiter has officially run out of propellants after operating for 25 record-breaking years around the Martian planet.",
+      "latest_development": "Confirmed: NASA announced that its Mars Odyssey orbiter has officially run out of propellants after operating for 25 record-breaking years around the Martian planet.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-10",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-10T07:21:21+05:45"
+    },
+    {
+      "event_id": "evt-604fd2815335",
+      "event_key": "tsumiki-ogami-anime-adaptation-2027",
+      "canonical_title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Receives 2027 TV Anime Adaptation",
+      "category": "anime",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "first_reported": "2026-12-10",
+      "last_reported": "2026-12-10",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Production company Aniplex has officially opened a website announcing a television anime adaptation of Miyu Morishita's manga series Tsumiki Ogami's Not-So-Ordinary Life, produced by A-1 Pictures for a 2027 premiere.",
+      "latest_development": "Confirmed: Production company Aniplex has officially opened a website announcing a television anime adaptation of Miyu Morishita's manga series Tsumiki Ogami's Not-So-Ordinary Life, produced by A-1 Pictures for a 2027 premiere.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-10",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": "2027-01-01",
+      "updated_at": "2026-12-10T07:21:21+05:45"
+    },
+    {
+      "event_id": "evt-6d3f909e4ff8",
+      "event_key": "nepal-infrastructure-conference-investment-2026",
+      "canonical_title": "Infrastructure Conference Features Project Investment Agreements in Nepal",
+      "category": "nepal",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "first_reported": "2026-12-10",
+      "last_reported": "2026-12-10",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "onlinekhabar.com/2026/12/2074063/infrastructure-conference-investment-agreements-on-various-projects-to-be-signed-today"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Confederation of Nepalese Industries (CNI) stated that investment agreements and letters of intent for various showcased projects will be signed today during the ongoing infrastructure conference.",
+      "latest_development": "Reported: The Confederation of Nepalese Industries (CNI) stated that investment agreements and letters of intent for various showcased projects will be signed today during the ongoing infrastructure conference.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-10",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-10T07:21:21+05:45"
     }
   ],
   "archived": [
