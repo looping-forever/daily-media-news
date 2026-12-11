@@ -1224,6 +1224,62 @@
       "title": "The Witcher 4 Slated for 2028 Release",
       "category": "gaming",
       "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cm782y0v445do",
+      "title_hash": "fa5ecd8c7d41f82f0dc784b96875bda6e964fc9c",
+      "title": "Ukrainian General Killed in Kyiv Car Bombing",
+      "category": "world_major",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "servo.org/blog/2026/12/11/servo-0.9.0-release",
+      "title_hash": "ed50bee452b36031d50b6cfde8652c5be7753678",
+      "title": "Servo 0.9.0 Released",
+      "category": "tech_career",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2075359/rice-prices-soar-in-season-cumin-seeds-are-cheap-in-india",
+      "title_hash": "b4af8d721414a5425a695c377eb42b6fe2c47e72",
+      "title": "Rising Rice Prices Amidst Seasonal Supply Challenges",
+      "category": "nepal",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040",
+      "title_hash": "6122b8d5341708325fdf5c5595bfb068783dc885",
+      "title": "Microsoft Acknowledges Bluetooth Calling Issues After Update",
+      "category": "tech_career",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/11/578913",
+      "title_hash": "748d896857938df38647615f934919fff604262f",
+      "title": "NEPSE Index Declines at Week's End",
+      "category": "nepal",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "title_hash": "cbbcc089d10ae9790403df8b23e868ae2ff668ff",
+      "title": "Eisenkot Assumes Prime Minister Role in Israel",
+      "category": "world_major",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "title_hash": "056b4c61fe57c8c8842cf0ad18b874a11e58a057",
+      "title": "Anime Adaptation Announced for 'Black Night Parade'",
+      "category": "anime",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list",
+      "title_hash": "93bc5cee7d5c63cccd47d584898b7508807655b2",
+      "title": "Deadlock's Christmas Update Introduces Rewards and Restrictions",
+      "category": "gaming",
+      "date_sent": "2026-12-11"
     }
   ]
 }
