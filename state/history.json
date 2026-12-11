@@ -1,111 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/03/577819",
-      "title_hash": "9396dc0f0ccf298f5dadaa9ee5688ebcd166f85c",
-      "title": "Nepal Rastra Bank Foreign Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
-      "title_hash": "91d0e2b4c6d61b46e0ecf2fc264a0e91cfdc4fe0",
-      "title": "NSA Pushes Post-Quantum Cryptography Standards",
-      "category": "tech_career",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
-      "title_hash": "6d7e43bbbaf97ccabb8eb7f9f76d9c9cfa18d98e",
-      "title": "One Piece Anime Remake Global Debut Set for February 4",
-      "category": "anime",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development",
-      "title_hash": "64ba7e5246db9654ef9a03bc4558bdc9a0bde127",
-      "title": "Dan Houser’s New Game in Development",
-      "category": "gaming",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2069668/impact-of-westerly-winds-possibility-of-light-rain-and-snowfall-in-the-himalayan-region",
-      "title_hash": "ac8869cc7d58e4edee12cadde989dcbcb920e550",
-      "title": "Partial Impact of Westerly Winds in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2069664/new-variant-of-corona-spreads-to-18-countries-risk-of-immediate-large-wave-reduced",
-      "title_hash": "24b2aa560704bfeea51a51fe284b040315840144",
-      "title": "New Coronavirus Variant PJ.2.1 Detected in 18 Countries",
-      "category": "nepal",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "blog.cloudflare.com/project-quantum-leap",
-      "title_hash": "85654dfaadd3e45c0d013e4eb68281970bd6d37a",
-      "title": "Cloudflare commits to post-quantum readiness by 2027",
-      "category": "tech_career",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-      "title_hash": "ecbd5fa3890c51974d67252f38685b9c6a866004",
-      "title": "Nvidia CEO Jensen Huang to testify before US Senate",
-      "category": "world_major",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-03/tsugumi-project-anime-reveals-more-cast-main-staff-january-7-debut-in-video/.244439",
-      "title_hash": "e18867b8ed3cbd29f4e28e81a249da3cc552bd5c",
-      "title": "Tsugumi Project Anime debut set for January 7",
-      "category": "anime",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-03/fujiko-f-fujio-esper-mami-manga-gets-new-tv-anime-in-fall-2027/.244436",
-      "title_hash": "bf13d5099668374abdcc1331e36f61c03845c6b9",
-      "title": "Fujiko F. Fujio's ESPer Mami gets new anime adaptation",
-      "category": "anime",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
-      "title_hash": "0f34cd0e96ba3fecac418afa08d7ace42e0255e0",
-      "title": "State of Decay 3 moves to new publisher with early access date",
-      "category": "gaming",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2070241/benchmark-index-to-be-introduced-in-stock-market-by-november-based-on-free-float-shares",
-      "title_hash": "148afcb5ba35c587ac720aa9655f3759aff8e1e1",
-      "title": "NEPSE to introduce new benchmark index by November 2083",
-      "category": "nepal",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks",
-      "title_hash": "52c88b10e283b452445c609cfa12a7d8c82bd23e",
-      "title": "Sony continues PS5 security updates",
-      "category": "gaming",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants",
-      "title_hash": "7e156c418d1234948812cdf06c53dbd318aab6b2",
-      "title": "AMD releases new Ryzen 8000 variants",
-      "category": "tech_career",
-      "date_sent": "2026-12-03"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2070236/4200-delegates-to-participate-in-rpps-general-convention",
-      "title_hash": "6d2e896013f1670c552d92c3e64b55af7f7645f9",
-      "title": "RPP to hold 8th General Convention in Kathmandu",
-      "category": "nepal",
-      "date_sent": "2026-12-03"
-    },
-    {
       "url_normalized": "animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
       "title_hash": "1dbee17455fa2625350a0e25f0467e7db9ab16c4",
       "title": "Doom Breaker Action Fantasy Webtoon Adaptation Announced for 2027 Anime Release",
@@ -1259,6 +1154,41 @@
       "title": "Though I Am an Inept Villainess Anime Part 2 Debuts January 10",
       "category": "anime",
       "date_sent": "2026-12-10"
+    },
+    {
+      "url_normalized": "tu.edu.np/notices/16469",
+      "title_hash": "c0f2330ea0397190c6f7a3c05056ce0e5c2cf731",
+      "title": "Tribhuvan University Notice Regarding Appointment Letter Collection",
+      "category": "education_tu",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "title_hash": "94474e5f4a285d28a09e9ac00e839a4c67bb323a",
+      "title": "Gadi Eisenkot Becomes Israel's New Prime Minister",
+      "category": "world_major",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "title_hash": "259417227d57e401d32391f822ee7191baefa5a4",
+      "title": "Nvidia Stock Sees Sharp Decline After Recent Gains",
+      "category": "tech_career",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75040837",
+      "title_hash": "92e176c5b091515dd613d84c26b8b979c4a1bb10",
+      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Part 2 Production Updates",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/feature/2026-12-10/spirit-circle-anime-promises-redemption-for-fans-of-lucifer-and-the-biscuit-hammer/.244664",
+      "title_hash": "b1a54a0f9d6a55156c95af2b9b9ba30967dd4658",
+      "title": "Spirit Circle Anime Production News",
+      "category": "anime",
+      "date_sent": "2026-12-11"
     }
   ]
 }
