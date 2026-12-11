@@ -7921,7 +7921,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -7931,7 +7931,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-11T18:41:55+05:45"
+      "updated_at": "2026-12-11T19:21:26+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -9265,7 +9265,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -9275,7 +9275,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-11T18:41:55+05:45"
+      "updated_at": "2026-12-11T19:21:26+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -10721,7 +10721,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -10731,7 +10731,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-11T18:41:55+05:45"
+      "updated_at": "2026-12-11T19:21:26+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -14983,7 +14983,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -14993,7 +14993,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-11T18:41:55+05:45"
+      "updated_at": "2026-12-11T19:21:26+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -25039,6 +25039,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-11T18:41:55+05:45"
+    },
+    {
+      "event_id": "evt-c050c7caf268",
+      "event_key": "nepal-farmer-fraud-mp",
+      "canonical_title": "Farmer Fraud Scheme Involving Former MP Exposed",
+      "category": "nepal",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/12/2075387/farmer-fraud-case-involving-former-mp-60-million-embezzled-by-creating-fake-characters"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Central Investigation Bureau (CIB) of Nepal has arrested a former member of parliament in connection with a fraud case where approximately 60 million NPR was embezzled from farmers by creating fake profiles of ministers, secretaries, and ministry officials.",
+      "latest_development": "Reported: The Central Investigation Bureau (CIB) of Nepal has arrested a former member of parliament in connection with a fraud case where approximately 60 million NPR was embezzled from farmers by creating fake profiles of ministers, secretaries, and ministry officials.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-11",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-16196dbcb96a",
+      "event_key": "dr-kc-hunger-strike-dec-2026",
+      "canonical_title": "Developments in Dr. Govinda K.C. Hunger Strike",
+      "category": "nepal",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/12/2075403/education-minister-calls-dr-kc-wait-for-at-least-one-cabinet-meeting"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Education and Sports Minister Sasmita Pokharel has initiated phone contact with Dr. Govinda K.C., who began a hunger strike today, requesting him to wait for at least one upcoming cabinet meeting before continuing his protest.",
+      "latest_development": "Reported: Education and Sports Minister Sasmita Pokharel has initiated phone contact with Dr. Govinda K.C., who began a hunger strike today, requesting him to wait for at least one upcoming cabinet meeting before continuing his protest.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-11",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-c1df6730105d",
+      "event_key": "us-government-shutdown-dec-2026",
+      "canonical_title": "US Senate Racing to Pass Funding Bill Before Shutdown Deadline",
+      "category": "world_major",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The US Senate is working to pass a government funding bill to avoid a federal shutdown after Republican leaders abandoned plans for a broader spending package, with hopes rising for a resolution before the deadline.",
+      "latest_development": "Reported: The US Senate is working to pass a government funding bill to avoid a federal shutdown after Republican leaders abandoned plans for a broader spending package, with hopes rising for a resolution before the deadline.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-11",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-e74f6e078749",
+      "event_key": "unreal-engine-5-9-release",
+      "canonical_title": "Unreal Engine 5.9 Released with New AI Tools and Browser Support",
+      "category": "tech_career",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The latest version of Unreal Engine (5.9) is now available, featuring integrated generative AI tools and, notably, the capability for games to run directly in web browsers.",
+      "latest_development": "Confirmed: The latest version of Unreal Engine (5.9) is now available, featuring integrated generative AI tools and, notably, the capability for games to run directly in web browsers.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-11",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T19:21:26+05:45"
     }
   ],
   "archived": [

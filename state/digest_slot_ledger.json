@@ -215,7 +215,7 @@
       "evening": {
         "built_at": "2026-12-11T12:57:28Z",
         "source_health_state": "ok",
-        "story_count": 8
+        "story_count": 4
       },
       "morning": {
         "actions_dispatch_at": "2026-12-11T01:35:26Z",

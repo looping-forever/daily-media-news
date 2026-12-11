@@ -1280,6 +1280,34 @@
       "title": "Deadlock's Christmas Update Introduces Rewards and Restrictions",
       "category": "gaming",
       "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2075387/farmer-fraud-case-involving-former-mp-60-million-embezzled-by-creating-fake-characters",
+      "title_hash": "6a52baff099a14b6c3f35058e67e838e9d2b8d3b",
+      "title": "Farmer Fraud Scheme Involving Former MP Exposed",
+      "category": "nepal",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2075403/education-minister-calls-dr-kc-wait-for-at-least-one-cabinet-meeting",
+      "title_hash": "3000ac093c206dd6f7b48b02e8c18ca98602ccf0",
+      "title": "Developments in Dr. Govinda K.C. Hunger Strike",
+      "category": "nepal",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool",
+      "title_hash": "5f986b796cbc8e6a09b7da233f66a3fa2babebcb",
+      "title": "Unreal Engine 5.9 Released with New AI Tools and Browser Support",
+      "category": "tech_career",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "title_hash": "0e3b60cd534c0eafe7c91ce0f1a2b3679af03d31",
+      "title": "US Senate Racing to Pass Funding Bill Before Shutdown Deadline",
+      "category": "world_major",
+      "date_sent": "2026-12-11"
     }
   ]
 }
