@@ -7921,7 +7921,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -7931,7 +7931,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-11T06:41:38+05:45"
+      "updated_at": "2026-12-11T07:21:34+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -9265,7 +9265,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -9275,7 +9275,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-11T06:41:38+05:45"
+      "updated_at": "2026-12-11T07:21:34+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -10721,7 +10721,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -10731,7 +10731,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-11T06:41:38+05:45"
+      "updated_at": "2026-12-11T07:21:34+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -14983,7 +14983,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -14993,7 +14993,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-11T06:41:38+05:45"
+      "updated_at": "2026-12-11T07:21:34+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -24367,6 +24367,146 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-11T06:41:38+05:45"
+    },
+    {
+      "event_id": "evt-4dbdbe62be67",
+      "event_key": "australia-cyber-attack-dec11",
+      "canonical_title": "Australia Addresses Cybersecurity Incident",
+      "category": "world_major",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 4,
+      "sources": [
+        "theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Australian government is managing a significant cyberattack that has compromised personal information within the family dispute resolution register. The Prime Minister is expected to address the nation regarding the scale of the hacking crisis which has affected multiple government departments.",
+      "latest_development": "Reported: The Australian government is managing a significant cyberattack that has compromised personal information within the family dispute resolution register. The Prime Minister is expected to address the nation regarding the scale of the hacking crisis which has affected multiple government departments.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-11",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T07:21:34+05:45"
+    },
+    {
+      "event_id": "evt-d1ff3c95feda",
+      "event_key": "nvidia-china-chip-safeguards",
+      "canonical_title": "Nvidia Pledges Safeguards Against Illegal Chip Smuggling",
+      "category": "tech_career",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: Nvidia chief Jensen Huang has committed to significant supply chain overhauls to prevent advanced AI chips from being smuggled into China. The move follows pressure from lawmakers regarding the company's role in facilitating illicit technology transfers.",
+      "latest_development": "Confirmed: Nvidia chief Jensen Huang has committed to significant supply chain overhauls to prevent advanced AI chips from being smuggled into China. The move follows pressure from lawmakers regarding the company's role in facilitating illicit technology transfers.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-11",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T07:21:34+05:45"
+    },
+    {
+      "event_id": "evt-5d07744a7eb5",
+      "event_key": "bioshock-memento-mori-announcement",
+      "canonical_title": "BioShock Series Returns with Memento Mori",
+      "category": "gaming",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "polygon.com/bioshock-momento-mori-remaster-trailer-game-awards"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: A new installment in the BioShock series, titled BioShock Memento Mori, has been officially revealed by Rod Fergusson at The Game Awards. Further details regarding the plot or gameplay mechanics were not released at this time.",
+      "latest_development": "Confirmed: A new installment in the BioShock series, titled BioShock Memento Mori, has been officially revealed by Rod Fergusson at The Game Awards. Further details regarding the plot or gameplay mechanics were not released at this time.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-11",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T07:21:34+05:45"
+    },
+    {
+      "event_id": "evt-c1025b5b542f",
+      "event_key": "witcher-4-trailer-release-date",
+      "canonical_title": "The Witcher 4 Slated for 2028 Release",
+      "category": "gaming",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "polygon.com/the-witcher-4-the-game-awards-2026"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: CD Projekt Red has released a trailer for The Witcher 4, confirming that Geralt will return in the upcoming title and that Lady Gaga will star in the game. The release remains on track for 2028.",
+      "latest_development": "Confirmed: CD Projekt Red has released a trailer for The Witcher 4, confirming that Geralt will return in the upcoming title and that Lady Gaga will star in the game. The release remains on track for 2028.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-11",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T07:21:34+05:45"
+    },
+    {
+      "event_id": "evt-6aed5149d5a5",
+      "event_key": "cygames-aws-migration-security",
+      "canonical_title": "Cygames Migrating Games to AWS Following Server Breach",
+      "category": "anime",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Cygames is migrating five of its titles, including Granblue Fantasy and the Japanese version of Uma Musume Pretty Derby, to Amazon Web Services. This action follows an unauthorized access incident at its previous server provider, NHN Techorus.",
+      "latest_development": "Confirmed: Cygames is migrating five of its titles, including Granblue Fantasy and the Japanese version of Uma Musume Pretty Derby, to Amazon Web Services. This action follows an unauthorized access incident at its previous server provider, NHN Techorus.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-11",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-11T07:21:34+05:45"
     }
   ],
   "archived": [

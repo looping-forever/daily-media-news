@@ -1189,6 +1189,41 @@
       "title": "Spirit Circle Anime Production News",
       "category": "anime",
       "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
+      "title_hash": "ca67246e0ffbf88c1be10e105f53d6d50bb77034",
+      "title": "Cygames Migrating Games to AWS Following Server Breach",
+      "category": "anime",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+      "title_hash": "0b752f694e8e92e835af858805363823ea0d92f8",
+      "title": "Nvidia Pledges Safeguards Against Illegal Chip Smuggling",
+      "category": "tech_career",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "polygon.com/bioshock-momento-mori-remaster-trailer-game-awards",
+      "title_hash": "565eaaeaa4f73f6acd658bc13058dc8657e4b806",
+      "title": "BioShock Series Returns with Memento Mori",
+      "category": "gaming",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "title_hash": "2dfc1c032bd540efe8a4774140a1c4b14655f315",
+      "title": "Australia Addresses Cybersecurity Incident",
+      "category": "world_major",
+      "date_sent": "2026-12-11"
+    },
+    {
+      "url_normalized": "polygon.com/the-witcher-4-the-game-awards-2026",
+      "title_hash": "be1b32f22a7a900a8d272d7a3a73333b70eaff5b",
+      "title": "The Witcher 4 Slated for 2028 Release",
+      "category": "gaming",
+      "date_sent": "2026-12-11"
     }
   ]
 }
