@@ -1329,6 +1329,41 @@
       "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
       "category": "manga_manhwa_manhua",
       "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "title_hash": "90668c7f94d474b45fc0b5053cf4d010139ea529",
+      "title": "Serbia explosives factory explosion",
+      "category": "world_major",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+      "title_hash": "369013fb2fb2922e65b20f0ef7051117fa51438b",
+      "title": "The Cat and the Dragon Season 2 update",
+      "category": "anime",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2075899/two-youths-on-motorcycle-die-after-being-hit-by-van-in-jhapa",
+      "title_hash": "692c5ac08c1ad7483caf8872f3a717e58b460906",
+      "title": "Fatal traffic accident in Jhapa",
+      "category": "nepal",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/12/579062",
+      "title_hash": "53a27b6032f4f2c4e01c733adc00206fc486b288",
+      "title": "Tribhuvan Army Club wins Archery at 10th National Games",
+      "category": "nepal",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "title_hash": "ded5cdb61187b09f8c884155d6a648ca5b6af127",
+      "title": "Fortnite creator code video removed",
+      "category": "gaming",
+      "date_sent": "2026-12-12"
     }
   ]
 }
