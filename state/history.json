@@ -1364,6 +1364,48 @@
       "title": "Fortnite creator code video removed",
       "category": "gaming",
       "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "title_hash": "1d32b8f166735aa55525fd7e5634f8daeaa3c67b",
+      "title": "Yemeni Health Ministry Reports Dozens Killed in Strike on Prison Facility",
+      "category": "world_major",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "polygon.com/denshattack-sequel-talks-future-plans",
+      "title_hash": "806c9680fc7e834fb930dad92da49dfd3efc924d",
+      "title": "Denshattack! Director Discusses Future Content Plans for Base Game",
+      "category": "gaming",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+      "title_hash": "b8352f1a8307202e97519f310501e06b9bf91de6",
+      "title": "The Unwanted Undead Adventurer Season 2 Scheduled for April 2027 Premiere",
+      "category": "anime",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/two-youths-killed-in-road-accident-in-jhapa",
+      "title_hash": "e9fdc3553e3c92188fe4d3084add50c3f079b255",
+      "title": "Fatal Highway Collision Claims Lives of Two Youths in Jhapa",
+      "category": "nepal",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2075926/opposition-parties-begin-collecting-signatures-to-call-a-parliamentary-session",
+      "title_hash": "7b94f8bca5a269e020c78edad0f6905287469c45",
+      "title": "Opposition Parties Begin Signature Collection for Special Parliament Session",
+      "category": "nepal",
+      "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/sports/10th-national-games-tribhuvan-army-becomes-champion-in-archery",
+      "title_hash": "3764b452d88abf057c0ed16ec882e9b69c175f87",
+      "title": "Tribhuvan Army Club Claims Archery Championship at 10th National Games",
+      "category": "nepal",
+      "date_sent": "2026-12-12"
     }
   ]
 }
