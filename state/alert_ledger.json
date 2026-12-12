@@ -5,11 +5,11 @@
       "cause": "ai_fail_safe: models=opencode/nemotron-3.5-lightning-free,opencode/big-pickle source=live; opencode/nemotron-3.5-lightning-free: timed out after 150s -- OpenCode Go to keep going: https://opencode.ai/go?utm_source=",
       "first_seen": "2026-12-12T02:31:12Z",
       "healthy_streak": 0,
-      "last_seen": "2026-12-12T04:48:03Z",
-      "runs": 3,
+      "last_seen": "2026-12-12T05:30:06Z",
+      "runs": 4,
       "window_first": "2026-12-12T04:21:06Z",
-      "window_last": "2026-12-12T04:48:03Z",
-      "window_runs": 2
+      "window_last": "2026-12-12T05:30:06Z",
+      "window_runs": 3
     }
   },
   "schema_version": 1
