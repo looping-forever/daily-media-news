@@ -140,7 +140,7 @@
       "last_fail_at": 1796981611.4705567
     },
     "gemini/gemini-3.1-flash-lite": {
-      "success": 162,
+      "success": 163,
       "timeout": 15,
       "transport": 0,
       "garbage": 4,
@@ -148,7 +148,7 @@
       "consecutive_failures": 0,
       "last_failure": "timeout",
       "last_fail_at": 1796981761.548284,
-      "last_ok_at": 1797086045.3106723
+      "last_ok_at": 1797087314.0671961
     },
     "gemini-key2/gemini-3.1-flash-lite": {
       "success": 47,
