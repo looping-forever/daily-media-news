@@ -33,13 +33,13 @@
     },
     "opencode/nemotron-3.5-lightning-free": {
       "success": 0,
-      "timeout": 16,
+      "timeout": 17,
       "transport": 0,
       "garbage": 0,
-      "consecutive_failures": 16,
+      "consecutive_failures": 17,
       "last_failure": "timeout",
-      "last_fail_at": 1795527381.5727289,
-      "cooldown_until": 1795613781.5727289,
+      "last_fail_at": 1797049112.2524846,
+      "cooldown_until": 1797135512.2524846,
       "quota_notice": 0
     },
     "opencode/glm-5.3-flash-free": {
@@ -109,23 +109,23 @@
     "opencode/mimo-v2.5-free": {
       "success": 0,
       "timeout": 0,
-      "transport": 4,
+      "transport": 5,
       "garbage": 3,
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "last_failure": "transport",
-      "last_fail_at": 1796315909.1703835,
-      "cooldown_until": 1796402309.1703835,
+      "last_fail_at": 1797048961.1942608,
+      "cooldown_until": 1797135361.1942608,
       "quota_notice": 0
     },
     "opencode/big-pickle": {
       "success": 0,
-      "timeout": 16,
+      "timeout": 17,
       "transport": 0,
       "garbage": 0,
-      "consecutive_failures": 16,
+      "consecutive_failures": 17,
       "last_failure": "timeout",
-      "last_fail_at": 1795527531.673585,
-      "cooldown_until": 1795613931.673585,
+      "last_fail_at": 1797049262.3999846,
+      "cooldown_until": 1797135662.3999846,
       "quota_notice": 0
     },
     "gemini/gemini-3.5-flash-lite": {
