@@ -33,13 +33,13 @@
     },
     "opencode/nemotron-3.5-lightning-free": {
       "success": 0,
-      "timeout": 17,
+      "timeout": 18,
       "transport": 0,
       "garbage": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 18,
       "last_failure": "timeout",
-      "last_fail_at": 1797049112.2524846,
-      "cooldown_until": 1797135512.2524846,
+      "last_fail_at": 1797050729.9582713,
+      "cooldown_until": 1797137129.9582713,
       "quota_notice": 0
     },
     "opencode/glm-5.3-flash-free": {
@@ -119,13 +119,13 @@
     },
     "opencode/big-pickle": {
       "success": 0,
-      "timeout": 17,
+      "timeout": 18,
       "transport": 0,
       "garbage": 0,
-      "consecutive_failures": 17,
+      "consecutive_failures": 18,
       "last_failure": "timeout",
-      "last_fail_at": 1797049262.3999846,
-      "cooldown_until": 1797135662.3999846,
+      "last_fail_at": 1797050880.101348,
+      "cooldown_until": 1797137280.101348,
       "quota_notice": 0
     },
     "gemini/gemini-3.5-flash-lite": {
