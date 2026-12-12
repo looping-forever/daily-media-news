@@ -1,28 +1,10 @@
 {
   "models": {
-    "gemini-key2/gemini-3.1-flash-lite": {
-      "hits": 2,
-      "last_hit": "2026-12-12T01:44:00.026704+00:00",
-      "reason": "rung_broken",
-      "until": "2026-12-12T07:44:00.026704+00:00"
-    },
-    "gemini-key2/gemini-3.5-flash-lite": {
-      "hits": 2,
-      "last_hit": "2026-12-12T01:42:28.471183+00:00",
-      "reason": "rung_broken",
-      "until": "2026-12-12T07:42:28.471183+00:00"
-    },
-    "gemini/gemini-3.1-flash-lite": {
-      "hits": 1,
-      "last_hit": "2026-12-12T01:36:31.332384+00:00",
-      "reason": "quota_exhausted",
-      "until": "2026-12-12T07:36:31.332384+00:00"
-    },
     "gemini/gemini-3.5-flash-lite": {
       "hits": 1,
-      "last_hit": "2026-12-12T01:36:13.966158+00:00",
+      "last_hit": "2026-12-12T12:56:24.190979+00:00",
       "reason": "quota_exhausted",
-      "until": "2026-12-12T07:36:13.966158+00:00"
+      "until": "2026-12-12T18:56:24.190979+00:00"
     },
     "opencode/ling-3.0-flash-fin-free": {
       "hits": 1,
