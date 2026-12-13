@@ -129,13 +129,13 @@
       "quota_notice": 0
     },
     "gemini/gemini-3.5-flash-lite": {
-      "success": 349,
+      "success": 350,
       "timeout": 13,
       "transport": 0,
       "garbage": 1,
       "quota_notice": 0,
       "consecutive_failures": 0,
-      "last_ok_at": 1797172254.9886549,
+      "last_ok_at": 1797172343.3273094,
       "last_failure": "timeout",
       "last_fail_at": 1796981611.4705567
     },
