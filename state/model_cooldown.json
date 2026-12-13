@@ -1,11 +1,5 @@
 {
   "models": {
-    "gemini/gemini-3.5-flash-lite": {
-      "hits": 1,
-      "last_hit": "2026-12-12T12:56:24.190979+00:00",
-      "reason": "quota_exhausted",
-      "until": "2026-12-12T18:56:24.190979+00:00"
-    },
     "opencode/ling-3.0-flash-fin-free": {
       "hits": 1,
       "last_hit": "2026-12-12T02:31:04.963674+00:00",
