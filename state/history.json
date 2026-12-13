@@ -1,216 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
-      "title_hash": "72ebb098fa7552607640b9ecda411b5fbe1b2d01",
-      "title": "Houthi rebels target Riyadh",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/05/578035",
-      "title_hash": "7c2cb335163e77dd2bcf5a06692a489e18a6593f",
-      "title": "Nepal Rastra Bank Foreign Exchange Rates - Dec 5",
-      "category": "bank_local",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-      "title_hash": "ac40a43b094f44f22515e31c0931e32e8fdd4d8f",
-      "title": "US F-16 crashes near Strait of Hormuz",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
-      "title_hash": "c4aaf88bc2adbe4ca125a5c438948388c41d8aab",
-      "title": "California mandates human agent access for customer service by 2027",
-      "category": "tech_career",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/05/578037",
-      "title_hash": "e347d0d24f1403f13678aafddb469c467996fcbf",
-      "title": "Namobuddha heritage listing process moves forward",
-      "category": "nepal",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/05/578032",
-      "title_hash": "dee640020bb3c9ea983a84168d6b732e4650a1db",
-      "title": "Truck driver arrested with 1,438 kg of marijuana in Khotang",
-      "category": "nepal",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "polygon.com/peanuts-linus-snoopy-truffles",
-      "title_hash": "0fe39c5d02e61e80100bf3d67e7689c447a40838",
-      "title": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
-      "category": "gaming",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "title_hash": "084020a8e9e3e9d99066771d2022b83d0086e150",
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "title_hash": "7474780c01ef58bafe4047aeb98b0d053280f5a6",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "category": "tech_career",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "echo.ls/dots-cwc",
-      "title_hash": "c767b1a76a5a021852d46d377af19419cd025b15",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "category": "tech_career",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "title_hash": "249a142656254ca1e62a59bbb145abb7b24ab3f4",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "category": "tech_career",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-12/.244481",
-      "title_hash": "58ae8928ef3fe8ec6b4ae2927578c1d73e120c89",
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 12",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cwg7lymzrx1do",
-      "title_hash": "8c4c16dbb6336e6c4c9fe030f43eff1a383829fe",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
-      "title_hash": "4b3459ecebbae4a0e1da1a4bdbdf3510c61c29f2",
-      "title": "Suikoden: The Anime ‒ Episode 7",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery",
-      "title_hash": "303e64f68b7ff0db322b089cdb3c02730b0e1ac0",
-      "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
-      "category": "gaming",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc",
-      "title_hash": "a1fb605f963fba3177a53643e432a1386a36ebc5",
-      "title": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
-      "category": "gaming",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/ckr5g7840j06o",
-      "title_hash": "4c0428924466409a2f8bf46dbc5f8fefe5195342",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-      "title_hash": "0240f971c282fb25509ee162e2a726e97fbb797a",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75017854",
-      "title_hash": "e467f9148b6cc07e299953e74e4bad5f877ccfe2",
-      "title": "'Around 40 Kenja no Isekai Seikatsu Nikki' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16539",
-      "title_hash": "293a5280880483778554755dceb4038f7f19f07c",
-      "title": "Tribhuvan University Issues BIT VI Semester Exam Center Notice",
-      "category": "education_tu",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071093/malaysian-embassy-says-we-are-not-involved-in-illegal-extortion-of-money-from-nepali-workers",
-      "title_hash": "9e8da2b087f5d275dedd3668efa739bbe1da7cfa",
-      "title": "Malaysian Embassy Clarifies Stand on Biometric System Fees for Workers",
-      "category": "nepal",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards",
-      "title_hash": "6fb4603ef581b4ce8c78b2baede7abe6b7addbb5",
-      "title": "Crusader Kings III Director Discusses AI Writing Integration Issues in DLC",
-      "category": "gaming",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75017387",
-      "title_hash": "99bfab7abed602206be78ea673e324d0026d7141",
-      "title": "Manga Kemono Jihen to Conclude in Two Chapters",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "title_hash": "8182c9c187fd684cf99ee8d052e2d757f3d58117",
-      "title": "MI6 Chief Warns of Merging Global Conflicts Involving Russia and Iran",
-      "category": "world_major",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
-      "title_hash": "f1f181d31846744a4b9db48f4b8ee87027518c4a",
-      "title": "Red Riding Hood Anime Adaptation Confirms Additional Voice Cast and January Debut",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071189/guita-hiti-restored-with-275000-us-aid",
-      "title_hash": "d4512da91cb15dcf3e0b6239981a27d524d12aa5",
-      "title": "Historic Guita Hiti Restored in Patan with US Grant Assistance",
-      "category": "nepal",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071194/youtube-cracks-down-on-ai-generated-music-depriving-it-of-subscription-payments",
-      "title_hash": "19642a1c31abd2287ab6034d4339b3ca0304a940",
-      "title": "YouTube Implements Regulations on AI-Generated Music Subscriptions",
-      "category": "nepal",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
-      "title_hash": "42954afb31493b51e36a9edfe2d942642e9bbea0",
-      "title": "Onegai AiPri TV Anime Greenlit for Second Season",
-      "category": "anime",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16537",
-      "title_hash": "74914b400ca626b9f3558f41688f09b5aeb72e7f",
-      "title": "Tribhuvan University IOST Releases Environmental Science Semester Results",
-      "category": "education_tu",
-      "date_sent": "2026-12-05"
-    },
-    {
-      "url_normalized": "arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts",
-      "title_hash": "ff42729868cdc3e26a627e16cec5a5c24e4ba4c8",
-      "title": "TikTok Safety Audit Highlights Content Moderation Flaws for Teen Accounts",
-      "category": "tech_career",
-      "date_sent": "2026-12-05"
-    },
-    {
       "url_normalized": "iost.tu.edu.np/notices/16536",
       "title_hash": "7eb112ec4410bc85c0758f8671eac2483d29c588",
       "title": "Tribhuvan University IOST Publishes Re-Totaling Results for B.Sc. CSIT VIII Semester Make Up Exams",
@@ -1406,6 +1196,55 @@
       "title": "Tribhuvan Army Club Claims Archery Championship at 10th National Games",
       "category": "nepal",
       "date_sent": "2026-12-12"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2076041/student-leader-bista-ends-hunger-strike-after-five-point-agreement-with-government",
+      "title_hash": "4d0cecbecd72d518f6dce9c89e37f6e81ca63c29",
+      "title": "Student Leader Bista Ends Hunger Strike Following Five-Point Agreement",
+      "category": "nepal",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways",
+      "title_hash": "611cf3f71d0a3007e82c248ad78bf13927c2202a",
+      "title": "The Witcher 4 Development Details Character Building and Cutscenes",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2076044/t-20-cricket-series-nepal-a-to-play-bahrain-for-the-title",
+      "title_hash": "4c398b33358942c64139bc233c11f725ea1cb2dd",
+      "title": "Nepal and Bahrain 'A' Teams to Meet in Golefu T20 Cricket Final",
+      "category": "nepal",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "title_hash": "0fd49e18e96af24ff71c8a3def4baa677419edcd",
+      "title": "Girl Meets Rock! Manga Adaptation Confirms July 2027 TV Anime Premiere",
+      "category": "anime",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+      "title_hash": "8e093e4389b9dc54d14eb23b88b4f39fcc5dc4bb",
+      "title": "Probably Stolen Releases First Major Update Adding Recycling and Mechanics",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/13/579077",
+      "title_hash": "d8ddb7ddd60f641a17bb454ce8fafbfb768e8017",
+      "title": "Opposition Parties Launch Signature Campaign for Parliament Winter Session",
+      "category": "nepal",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "title_hash": "19bd4425838786f9666c1e1e4de6f9f73de3ca08",
+      "title": "Woolworths Issues Pre-Christmas Supply Warnings Following Cyber Incidents",
+      "category": "world_major",
+      "date_sent": "2026-12-13"
     }
   ]
 }
