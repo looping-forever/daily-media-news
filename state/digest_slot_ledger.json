@@ -214,7 +214,7 @@
     "2026-12-13": {
       "evening": {
         "built_at": "2026-12-13T12:56:51Z",
-        "source_health_state": "ok",
+        "source_health_state": "partial",
         "story_count": 6
       },
       "morning": {

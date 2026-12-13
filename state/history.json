@@ -1287,6 +1287,48 @@
       "title": "EVE Online Suffers Security Breach Compromising Player Identities",
       "category": "gaming",
       "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2076533/home-minister-directs-remove-vvip-and-vip-beds-from-bir-hospital",
+      "title_hash": "88d083e0388a4b34971f6ba1cb9920965d831f07",
+      "title": "Home Minister Directs Removal of VVIP and VIP Beds at Bir Hospital",
+      "category": "nepal",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "title_hash": "8e87a576f6a8f964dcac490f30b35f00bdea20fb",
+      "title": "Death Toll Rises to 13 Following Explosive Factory Blast in Serbia",
+      "category": "world_major",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "title_hash": "8be449864404e263cf75993d3aa27afc8c2f6001",
+      "title": "Asato Asato's Yaebuki Kikan Light Novels Receive Manga Adaptation",
+      "category": "anime",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "myanimelist.news/news/75047425",
+      "title_hash": "c88c82e12ee82f764dfaf4ca5f30e7b99d7396dc",
+      "title": "Web Manga Futsuu no Keion-bu Announces TV Anime Adaptation for Summer 2027",
+      "category": "anime",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+      "title_hash": "55a1aab3fc6b2fcb1bc9a07b840771eef3b37e4f",
+      "title": "Eve Online Developer Confirms Data Breach Compromising Player Identities",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
+      "title_hash": "b3f79fdc369bef67cddb82f4091c0a494f8f9703",
+      "title": "Pope Leo XIV Announces First Cardinal Picks Including Paris and New York Archbishops",
+      "category": "world_major",
+      "date_sent": "2026-12-13"
     }
   ]
 }
