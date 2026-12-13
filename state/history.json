@@ -1245,6 +1245,48 @@
       "title": "Woolworths Issues Pre-Christmas Supply Warnings Following Cyber Incidents",
       "category": "world_major",
       "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/rukum-baglung-roadway-resumes",
+      "title_hash": "f8c3fe6c55500b41e011410ecdfdd77517f7d845",
+      "title": "Mid-Hill Highway Rukum-Baglung Section Fully Reopened After Snowfall Blockage",
+      "category": "local_city",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "title_hash": "d52d5850673246f44c01285755a048c838370a19",
+      "title": "Death Toll Reaches 13 Following Explosives Factory Blast in Serbia",
+      "category": "world_major",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "title_hash": "c4313d557db60b46ba375e24c5469af385500e58",
+      "title": "The Witcher 4 Exceeds One Million Wishlists Within 24 Hours of Reveal",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "title_hash": "518bfb93e05e54fbd5a6e9753a0a6842b3ac997e",
+      "title": "Voyager 1 Restores Communication With Engineers Following Computer Reset",
+      "category": "tech_career",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+      "title_hash": "8c4b68f8ae5c32e599711bcfd76b708f602eabd5",
+      "title": "Phasmophobia Releases Winter Update Reworking Edgefield Road",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours",
+      "title_hash": "c17371579ec76b91ac64419117325f30a1664e88",
+      "title": "EVE Online Suffers Security Breach Compromising Player Identities",
+      "category": "gaming",
+      "date_sent": "2026-12-13"
     }
   ]
 }
