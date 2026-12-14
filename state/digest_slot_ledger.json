@@ -177,6 +177,7 @@
         "actions_dispatch_reason": null,
         "attempts": 1,
         "build": "723ebbf",
+        "built_at": "2026-12-14 10:43",
         "deduped_via": null,
         "edition": "failed",
         "error": "ntfy HTTP 429",
@@ -188,7 +189,9 @@
         "pending_at": "2026-12-13T13:35:25Z",
         "scheduled_instant": "2026-12-13T13:35:00Z",
         "sequence_id": "dmn-2026-12-13-evening",
-        "state": "failed"
+        "source_health_state": "ok",
+        "state": "failed",
+        "story_count": 7
       },
       "morning": {
         "attempts": 1,

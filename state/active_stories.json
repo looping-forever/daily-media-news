@@ -4731,7 +4731,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-14T07:21:23+05:45"
+      "updated_at": "2026-12-14T10:43:05+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -6075,7 +6075,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-14T07:21:23+05:45"
+      "updated_at": "2026-12-14T10:43:05+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -7531,7 +7531,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-14T07:21:23+05:45"
+      "updated_at": "2026-12-14T10:43:05+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -11793,7 +11793,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-14T07:21:23+05:45"
+      "updated_at": "2026-12-14T10:43:05+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -23687,6 +23687,202 @@
       "deadline": null,
       "effective_date": "2027-04",
       "updated_at": "2026-12-14T07:21:23+05:45"
+    },
+    {
+      "event_id": "evt-e1831fb679d5",
+      "event_key": "meta-platforms-global-outage-dec-2026",
+      "canonical_title": "Meta platforms Facebook, Instagram and WhatsApp experience technical service disruptions",
+      "category": "nepal",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "english.onlinekhabar.com/meta-platforms-face-outage.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Users across Kathmandu and globally have reported sudden technical service disruptions affecting Meta platforms including Facebook, Instagram and WhatsApp, impacting post publishing and messaging capabilities.",
+      "latest_development": "Reported: Users across Kathmandu and globally have reported sudden technical service disruptions affecting Meta platforms including Facebook, Instagram and WhatsApp, impacting post publishing and messaging capabilities.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-f9933bf41da2",
+      "event_key": "gandaki-province-hiv-records-2026",
+      "canonical_title": "Gandaki Province health authorities record 3,210 living with HIV infection",
+      "category": "nepal",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "english.nepalnews.com/s/health/gandaki-records-3210-hiv-infected-people"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Provincial Disease Control Centre in Gandaki Province has released data showing total registered HIV infections have reached 3,210 individuals across the province.",
+      "latest_development": "Reported: The Provincial Disease Control Centre in Gandaki Province has released data showing total registered HIV infections have reached 3,210 individuals across the province.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-73bf68838129",
+      "event_key": "rainbow-six-mobile-shutdown-2027",
+      "canonical_title": "Ubisoft announces permanent shutdown of mobile shooter Rainbow Six Mobile in 2027",
+      "category": "gaming",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Ubisoft has officially announced that mobile tactical shooter Rainbow Six Mobile will be permanently shut down in 2027, just months after its official iOS and Android launch.",
+      "latest_development": "Confirmed: Ubisoft has officially announced that mobile tactical shooter Rainbow Six Mobile will be permanently shut down in 2027, just months after its official iOS and Android launch.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": "2027-01-01",
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-4424843121bd",
+      "event_key": "cyberpunk-2077-live-action-movie-adaptation",
+      "canonical_title": "CD Projekt Red and Paramount Pictures partner for live-action Cyberpunk 2077 movie",
+      "category": "gaming",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Developer CD Projekt Red and Paramount Pictures have formally agreed to produce an official live-action feature film adaptation of the sci-fi role-playing franchise Cyberpunk 2077.",
+      "latest_development": "Reported: Developer CD Projekt Red and Paramount Pictures have formally agreed to produce an official live-action feature film adaptation of the sci-fi role-playing franchise Cyberpunk 2077.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-d864069aa08c",
+      "event_key": "pokemon-horizons-season-4-netflix-2027",
+      "canonical_title": "Netflix schedules Pokémon Horizons season 4 release for February 2027",
+      "category": "gaming",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "polygon.com/pokemon-horizons-season-4-netflix-2027-release-date"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Streaming platform Netflix has officially scheduled the premiere of Pokémon Horizons season 4 for February 2027 ahead of upcoming series transitions.",
+      "latest_development": "Reported: Streaming platform Netflix has officially scheduled the premiere of Pokémon Horizons season 4 for February 2027 ahead of upcoming series transitions.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": "2027-02-01",
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-078fb4dc52af",
+      "event_key": "ultimate-exorcist-kiyoshi-anime-adaptation",
+      "canonical_title": "TOHO animation announces television anime adaptation for Ultimate Exorcist Kiyoshi manga",
+      "category": "anime",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Production company TOHO animation has officially announced a television anime adaptation for Shouichi Usui's supernatural comedy manga series Ultimate Exorcist Kiyoshi.",
+      "latest_development": "Confirmed: Production company TOHO animation has officially announced a television anime adaptation for Shouichi Usui's supernatural comedy manga series Ultimate Exorcist Kiyoshi.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-ee9afee9f715",
+      "event_key": "red-cat-ramen-season-2-cast-jan-2027",
+      "canonical_title": "Red Cat Ramen season 2 anime announces additional cast members for January 2027 premiere",
+      "category": "anime",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": "2026-12-14",
+      "last_reported": "2026-12-14",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The official website for the second season of the Red Cat Ramen anime has announced that Show Hayami will voice Ushimitsumaru and Shiori Izawa will voice Tetra ahead of the January 10, 2027 premiere.",
+      "latest_development": "Confirmed: The official website for the second season of the Red Cat Ramen anime has announced that Show Hayami will voice Ushimitsumaru and Shiori Izawa will voice Tetra ahead of the January 10, 2027 premiere.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-14",
+      "deadline": null,
+      "effective_date": "2027-01-10",
+      "updated_at": "2026-12-14T10:43:05+05:45"
     }
   ],
   "archived": [
