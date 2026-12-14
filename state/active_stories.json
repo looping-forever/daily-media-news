@@ -23883,6 +23883,37 @@
       "deadline": null,
       "effective_date": "2027-01-10",
       "updated_at": "2026-12-14T10:43:05+05:45"
+    },
+    {
+      "event_id": "evt-3716ad506ed5",
+      "event_key": null,
+      "canonical_title": "Government expresses condolences after earthquake kills 61 in China’s Gansu province - Nepalnews.com",
+      "category": "local_city",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmivgfbvv95cuxpceprd3npbjfzxzm5ntc2suh3nmtoae9jzkw1mtniq0hkae44tdhfnlp3thplvmqzadhrdkl1ullxn2pleermwuzoctg5qxlzaky3vfy3mdbuay1gbnj6zkluru5my2p6luvrsl8yddhvajrfv3g3rs1pswlfzm5ax0syn2hywelsofvxwtjwt0k5uev1dgr3czdtykdtogr5dmj3r1bqtejtb0nroerhehrgswiybnvpohn1nelb"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-14T17:36:47+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-14T17:36:47+05:45",
+      "alert_anchor": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "last_confidence": "HIGH",
+      "detection_source": "rss"
     }
   ],
   "archived": [
