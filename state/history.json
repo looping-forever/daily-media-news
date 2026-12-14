@@ -1231,6 +1231,48 @@
       "title": "Investigation into disappearance and death of youth in Rukum West",
       "category": "nepal",
       "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/capital/kathmandu-records-sharp-drop-in-minimum-temperature",
+      "title_hash": "45575288340eb5ae34238e442d6613b2e529f623",
+      "title": "Kathmandu Temperature Forecast",
+      "category": "local_city",
+      "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2076676/explosion-in-serbia-death-toll-reaches-14-more-than-6000-displaced",
+      "title_hash": "ecf99ab3c4b7f87dc669fc690dffaa29bf2353da",
+      "title": "Explosion at Serbian Factory Causes 14 Deaths",
+      "category": "world_major",
+      "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-monday-5",
+      "title_hash": "df71cfb41eaacf947b5d4b837eaa059d96733577",
+      "title": "Foreign Exchange Rates Published",
+      "category": "bank_local",
+      "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+      "title_hash": "58edb87fe47fb02a4ae641a3a4f996fcf01ae750",
+      "title": "Former Canadian Prime Minister Paul Martin Dies Aged 88",
+      "category": "world_major",
+      "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75052038",
+      "title_hash": "60783b8ee00b458134ee7609fcd7fc058866845d",
+      "title": "Anime Adaptation Announced for 'Exorcist no Kiyoshi-kun'",
+      "category": "anime",
+      "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+      "title_hash": "00f2b7a6bf665b41650f18aa21a1f380a47b1511",
+      "title": "Anime Adaptation Announced for 'Zeikin de Katta Hon'",
+      "category": "anime",
+      "date_sent": "2026-12-14"
     }
   ]
 }
