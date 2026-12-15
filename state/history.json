@@ -1,195 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "iost.tu.edu.np/notices/16549",
-      "title_hash": "d18e9ead4e2d4380bc8b4563fa2b246812b468ae",
-      "title": "Tribhuvan University Exam Schedule Amendment",
-      "category": "education_tu",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cje39dnq1lplo",
-      "title_hash": "3fb3b87d5b960f75f297e7b076b021cfcb177ac1",
-      "title": "US Fighter Jet Downed in 'Friendly Fire' Incident",
-      "category": "world_major",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "title_hash": "f361985b6a69abdc65efdffbad795e6f6514ffb1",
-      "title": "Possible Ebola Case Transported to Australian Biocontainment Facility",
-      "category": "world_major",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
-      "title_hash": "2c75fa1098f67c5dec0c3a754d9a2a82c767ce78",
-      "title": "Spy×Family Anime Season 4 Teaser Released",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071841/what-is-the-exchange-rate-of-which-currency-today",
-      "title_hash": "86c01911a1333994787ac06987d311b4f3114852",
-      "title": "Nepal Rastra Bank Daily Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071846/impact-of-western-low-pressure-system-possibility-of-light-rain-and-snowfall-in-the-himalayan-and-hilly-areas",
-      "title_hash": "e5e467ced5614924a4411a79c6502b133d8cb1db",
-      "title": "Weather Forecast: Cloudy Conditions and Possible Snowfall",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
-      "title_hash": "ba41edcc7de16bc05ab56320d7c6ee6c7ef100d5",
-      "title": "Undead Unluck Season 2 Scheduled for 2028",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cklyew7pg22go",
-      "title_hash": "e55ebb5d3f75a5faed352852fb729c52ff1a2afc",
-      "title": "Airlines Facing Bankruptcies and Rising Costs",
-      "category": "world_major",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
-      "title_hash": "eac09540050ef204b7e4cff4ab4c3e9550082649",
-      "title": "Super Psychic Policeman Chojo Anime Casting",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2071843/today-is-bala-chaturdashi-a-day-of-lighting-lamps-and-scattering-shatabeej-in-memory-of-ancestors-at-pashupati-area",
-      "title_hash": "4274e26a31f3af95abcab4f73de832c67aa8b098",
-      "title": "Bala Chaturdashi Celebrations in Pashupati",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-in-koshi-bagmati-and-gandaki-provinces",
-      "title_hash": "d29e97ac11f8479956334bc81c638fce3c2a2b22",
-      "title": "Light Rain and Snowfall Forecasted for High-Altitude Areas",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "title_hash": "d4076d4c4c3cda7af2d0153975a7e97dbfe04c49",
-      "title": "Houthis Strike Riyadh’s Al Faisaliah Tower",
-      "category": "world_major",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
-      "title_hash": "e87216df8a8f5c9707910bdaee5756cfbdbe08a8",
-      "title": "Hirayasumi Anime Series Premieres January 9",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-monday-4",
-      "title_hash": "ba912d8776c956c7add3b653e8bb72120bae32a5",
-      "title": "Nepal Rastra Bank Publishes Foreign Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/07/578277",
-      "title_hash": "9db7af2963cfcc9060a6917e9bcc46a60b28d808",
-      "title": "10th National Games: 11 Sports Events Scheduled Today",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-07/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-more-cast-staff-theme-/.244549",
-      "title_hash": "155a44ef2b250b49faccebb8773c9fd7495b7e0f",
-      "title": "'Because I, the True Saint, was Banished, that Country is Done For!' Anime Reveals More Cast, Staff, Theme Song Artists, January 10 Debut in Main Trailer",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75029778",
-      "title_hash": "b267e7973a5a6ebb8a613bc1d26439d05775ca39",
-      "title": "'Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu' Reveals Additional Cast, Staff, Theme Songs, First Promo",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75029998",
-      "title_hash": "fcd6ffe00824b25bf50da21ded4f771697b0ace4",
-      "title": "'Toumei Otoko to Ningen Onna' Creator Begins New Manga",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542",
-      "title_hash": "a8dd0122fa0c009930306c19d7367a23028113ec",
-      "title": "2026 World Webtoon Festival Draws More Than 30,000 Visitors",
-      "category": "anime",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-      "title_hash": "f5a8d1b06a45d98379c1f9f6955c118a58659cec",
-      "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-      "category": "world_major",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/07/578362",
-      "title_hash": "1ea134bd021f599f7bb7345bda989cfa7ad5255f",
-      "title": "Deuba faction’s NC convention closed session scheduled for Tuesday",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/diplomacy/energy-minister-shrestha-arrives-in-abu-dhabi-for-un-water-conference",
-      "title_hash": "c65a3ba1ffda6ecde91608fd9f0e4aca2dd6ee74",
-      "title": "Energy Minister Shrestha arrives in Abu Dhabi for UN water conference",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
-      "title_hash": "37888c52890c76f934cd08e0f33c766f35ae2892",
-      "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
-      "category": "tech_career",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75028454",
-      "title_hash": "4bef385ea49a2b195b241a89982aa5271002e729",
-      "title": "Manga 'Hinekure Kishi to Fuwafuwa Himesama' Receives TV Anime Adaptation",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/business/nepal-news-evening-economic-brief-december-07-2026",
-      "title_hash": "86ffeef9b537f1a2231299e7fdf1a8e85a01b04f",
-      "title": "Nepal News Evening Economic Brief – December 07, 2026",
-      "category": "nepal",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "xogium.me/sans-ai-reads-fine-to-ai",
-      "title_hash": "3f76d74e47af7ccf654e2df7ad9df4c3cdddb2d3",
-      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-      "category": "tech_career",
-      "date_sent": "2026-12-07"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
-      "title_hash": "f93601e771d11650e160b24cc9187e242163cbcd",
-      "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
-      "category": "gaming",
-      "date_sent": "2026-12-07"
-    },
-    {
       "url_normalized": "iost.tu.edu.np/notices/16572",
       "title_hash": "c9ab3fcf64f3501259896fd265269b1e1770fe48",
       "title": "M.Sc. II Semester-2082 Exam Center Notice",
@@ -1378,6 +1189,34 @@
       "title": "RPP General Convention Voting Concludes",
       "category": "nepal",
       "date_sent": "2026-12-14"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/15/579398",
+      "title_hash": "91fb027c93da90151d1237ccea17db4a24d6ab1a",
+      "title": "Kathmandu Temperature Drops Sharply",
+      "category": "local_city",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/15/579394",
+      "title_hash": "25bc248a85f820aafb4a7568075b5e2d4ca5e7a7",
+      "title": "NRB Fixes Daily Foreign Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2077374/light-rain-snowfall-and-windstorm-likely-in-the-mountainous-regions-of-koshi-and-gandaki",
+      "title_hash": "36196e9160926318fe35c22d6fde2a7ac343c183",
+      "title": "Winter Forecast: Light Rain and Snowfall Expected",
+      "category": "local_city",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/15/579388",
+      "title_hash": "b28f4c9cfd9eff2144ba4fd1413a497bf7c89559",
+      "title": "Aaha Rara Pokhara Gold Cup Schedule Announced",
+      "category": "nepal",
+      "date_sent": "2026-12-15"
     }
   ]
 }
