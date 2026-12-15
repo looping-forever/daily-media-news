@@ -3349,7 +3349,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -3359,7 +3359,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-15T18:42:39+05:45"
+      "updated_at": "2026-12-15T19:21:27+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -4693,7 +4693,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -4703,7 +4703,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-15T18:42:39+05:45"
+      "updated_at": "2026-12-15T19:21:27+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -6149,7 +6149,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -6159,7 +6159,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-15T18:42:39+05:45"
+      "updated_at": "2026-12-15T19:21:27+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -10411,7 +10411,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -10421,7 +10421,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-15T18:42:39+05:45"
+      "updated_at": "2026-12-15T19:21:27+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -23130,6 +23130,146 @@
       "deadline": null,
       "effective_date": "2027-01-01",
       "updated_at": "2026-12-15T18:42:39+05:45"
+    },
+    {
+      "event_id": "evt-b108f8b93e0a",
+      "event_key": "janakpur-cash-arrest-dec15",
+      "canonical_title": "Indian national arrested in Janakpur with Rs 1.585 million in undeclared cash",
+      "category": "nepal",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "onlinekhabar.com/2026/12/2077925/indian-national-arrested-with-rs-1-585-million-from-unknown-source"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Dhanusha police arrested an Indian national in Janakpur on Tuesday afternoon while in possession of 1,585,055 rupees without declared sources. The suspect is currently in custody for further investigation.",
+      "latest_development": "Reported: Dhanusha police arrested an Indian national in Janakpur on Tuesday afternoon while in possession of 1,585,055 rupees without declared sources. The suspect is currently in custody for further investigation.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-15",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-15T19:21:27+05:45"
+    },
+    {
+      "event_id": "evt-4f8e8a197275",
+      "event_key": "rpp-leadership-lingden",
+      "canonical_title": "Rajendra Lingden re-elected as RPP chairman",
+      "category": "nepal",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "importance": 0,
+      "personal_relevance": 4,
+      "sources": [
+        "onlinekhabar.com/2026/12/2077911/lingden-becomes-stronger-with-second-victory"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Rajendra Lingden has secured his second term as the chairman of the Rastriya Prajatantra Party (RPP), overcoming significant internal opposition to maintain his leadership position.",
+      "latest_development": "Reported: Rajendra Lingden has secured his second term as the chairman of the Rastriya Prajatantra Party (RPP), overcoming significant internal opposition to maintain his leadership position.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-15",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-15T19:21:27+05:45"
+    },
+    {
+      "event_id": "evt-b2170e1d13b3",
+      "event_key": "paudel-parliamentary-forum",
+      "canonical_title": "President Paudel emphasizes Inter-Parliamentary Forum",
+      "category": "nepal",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "importance": 0,
+      "personal_relevance": 3,
+      "sources": [
+        "english.khabarhub.com/2026/15/579502"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: President Ram Chandra Paudel described the Inter-Parliamentary Forum as a crucial platform for exchanging experiences and improving legislative practices between the Federal and provincial levels.",
+      "latest_development": "Confirmed: President Ram Chandra Paudel described the Inter-Parliamentary Forum as a crucial platform for exchanging experiences and improving legislative practices between the Federal and provincial levels.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-15",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-15T19:21:27+05:45"
+    },
+    {
+      "event_id": "evt-8ce26e26f680",
+      "event_key": "jhapa-land-certificates",
+      "canonical_title": "Landless families in Jhapa receive land ownership certificates",
+      "category": "nepal",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "importance": 0,
+      "personal_relevance": 3,
+      "sources": [
+        "english.nepalnews.com/s/nation/2195-landless-families-in-jhapa-receive-land-ownership-certificates-after-35-years"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: After a 35-year wait, 2,195 landless families in Jhapa have been distributed land ownership certificates by the local Land Problem Settlement Commission.",
+      "latest_development": "Confirmed: After a 35-year wait, 2,195 landless families in Jhapa have been distributed land ownership certificates by the local Land Problem Settlement Commission.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-15",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-15T19:21:27+05:45"
+    },
+    {
+      "event_id": "evt-e58946fe64f0",
+      "event_key": "sainsburys-cyber-attack-2026",
+      "canonical_title": "Sainsbury’s customer data accessed in cyber-attack",
+      "category": "world_major",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Sainsbury’s, the UK retailer, announced that a cyber-attack has resulted in the exposure of personal data belonging to some customers. The breach is linked to a third-party service used for Christmas food pre-orders.",
+      "latest_development": "Confirmed: Sainsbury’s, the UK retailer, announced that a cyber-attack has resulted in the exposure of personal data belonging to some customers. The breach is linked to a third-party service used for Christmas food pre-orders.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-15",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-15T19:21:27+05:45"
     }
   ],
   "archived": [

@@ -1280,6 +1280,41 @@
       "title": "World of Warcraft Producer Ends 8-Week Patch Cycle",
       "category": "gaming",
       "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+      "title_hash": "e2b02a03147e2bd723727381d81b77b00ff1af84",
+      "title": "Sainsbury’s customer data accessed in cyber-attack",
+      "category": "world_major",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2077925/indian-national-arrested-with-rs-1-585-million-from-unknown-source",
+      "title_hash": "4e7b43aa68c8d0239da0c4b468efc0d6efce35f9",
+      "title": "Indian national arrested in Janakpur with Rs 1.585 million in undeclared cash",
+      "category": "nepal",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2077911/lingden-becomes-stronger-with-second-victory",
+      "title_hash": "898026d285ac2d8df2ce4a245fe0abd3837891b8",
+      "title": "Rajendra Lingden re-elected as RPP chairman",
+      "category": "nepal",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/2195-landless-families-in-jhapa-receive-land-ownership-certificates-after-35-years",
+      "title_hash": "184971ebed17cb8aaee53f1e6d1ef15c90523a94",
+      "title": "Landless families in Jhapa receive land ownership certificates",
+      "category": "nepal",
+      "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/15/579502",
+      "title_hash": "e26aefd5592e9731a8146b8548df3fdfd3b0c47f",
+      "title": "President Paudel emphasizes Inter-Parliamentary Forum",
+      "category": "nepal",
+      "date_sent": "2026-12-15"
     }
   ]
 }
