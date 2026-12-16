@@ -2229,7 +2229,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -2239,7 +2239,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-16T18:41:51+05:45"
+      "updated_at": "2026-12-16T19:21:38+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -3573,7 +3573,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -3583,7 +3583,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-16T18:41:51+05:45"
+      "updated_at": "2026-12-16T19:21:38+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -5029,7 +5029,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -5039,7 +5039,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-16T18:41:51+05:45"
+      "updated_at": "2026-12-16T19:21:38+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -9291,7 +9291,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -9301,7 +9301,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-16T18:41:51+05:45"
+      "updated_at": "2026-12-16T19:21:38+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -22992,6 +22992,146 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-16T18:41:51+05:45"
+    },
+    {
+      "event_id": "evt-1310459d18f4",
+      "event_key": "ramhari-khatiwada-arrest",
+      "canonical_title": "Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges",
+      "category": "nepal",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Nepali Congress central committee member and joint general secretary Ramhari Khatiwada was arrested in Kathmandu today in connection with a Rs 30 million fraud case. The arrest was carried out by the District Police Range.",
+      "latest_development": "Confirmed: Nepali Congress central committee member and joint general secretary Ramhari Khatiwada was arrested in Kathmandu today in connection with a Rs 30 million fraud case. The arrest was carried out by the District Police Range.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-16",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-16T19:21:38+05:45"
+    },
+    {
+      "event_id": "evt-cbef29c5c4c7",
+      "event_key": "meter-reader-protest",
+      "canonical_title": "Meter readers protest halts utility billing nationwide",
+      "category": "nepal",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "onlinekhabar.com/2026/12/2078665/gota-ganti-meter-readers-protest-stopping-meter-reading-across-the-country"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Staff responsible for meter reading across the country have launched a protest, halting meter reading services as they demand proper management of employees who have been working in this role for nearly 20 years.",
+      "latest_development": "Reported: Staff responsible for meter reading across the country have launched a protest, halting meter reading services as they demand proper management of employees who have been working in this role for nearly 20 years.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-16",
+      "deadline": null,
+      "effective_date": "2026-12-16",
+      "updated_at": "2026-12-16T19:21:38+05:45"
+    },
+    {
+      "event_id": "evt-cc9fe5c76290",
+      "event_key": "missing-child-dhankuta",
+      "canonical_title": "Search continues for missing child in Dhankuta",
+      "category": "nepal",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "onlinekhabar.com/2026/12/2078661/where-did-ryans-who-had-just-left-school-disappear-to"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: A search operation involving approximately 90 people is underway to locate a 7-year-old autistic boy who went missing six days ago after reportedly leaving his school.",
+      "latest_development": "Reported: A search operation involving approximately 90 people is underway to locate a 7-year-old autistic boy who went missing six days ago after reportedly leaving his school.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-16",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-16T19:21:38+05:45"
+    },
+    {
+      "event_id": "evt-989a28ab660d",
+      "event_key": "nintendo-eshop-guidelines",
+      "canonical_title": "Nintendo reportedly updating Switch eShop guidelines to improve quality",
+      "category": "gaming",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: Nintendo is said to be implementing stricter guidelines for the Switch eShop starting next month to curb the proliferation of clone games and low-quality software.",
+      "latest_development": "Reported: Nintendo is said to be implementing stricter guidelines for the Switch eShop starting next month to curb the proliferation of clone games and low-quality software.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-16",
+      "deadline": null,
+      "effective_date": "2027-01-01",
+      "updated_at": "2026-12-16T19:21:38+05:45"
+    },
+    {
+      "event_id": "evt-bb66a645934b",
+      "event_key": "ea-pif-acquisition",
+      "canonical_title": "EA's transition under Saudi PIF investment continues",
+      "category": "gaming",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: The strategic direction of Electronic Arts is evolving further following the acquisition led by Saudi Arabia's Public Investment Fund, positioning the publisher toward a new model dubbed Savvy Entertainment.",
+      "latest_development": "Reported: The strategic direction of Electronic Arts is evolving further following the acquisition led by Saudi Arabia's Public Investment Fund, positioning the publisher toward a new model dubbed Savvy Entertainment.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-16",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-16T19:21:38+05:45"
     }
   ],
   "archived": [
