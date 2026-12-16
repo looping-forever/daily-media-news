@@ -1203,6 +1203,90 @@
       "title": "Pokhara to Host International Competitions on December 19-20",
       "category": "nepal",
       "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2078064/doctors-increased-opd-fees-effective-from-today",
+      "title_hash": "fe523c33a8a65b0c5d3c779f1681e615972866ab",
+      "title": "Increased OPD Fees Effective Today",
+      "category": "local_city",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2078061/tatopani-border-crossing-to-open-temporarily-from-today",
+      "title_hash": "f9d22531d2f23b86ed3b6795b5068aac8792a743",
+      "title": "Tatopani Border Crossing Reopening Temporarily",
+      "category": "local_city",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/weather/rain-snowfall-likely-in-himalayan-regions-today",
+      "title_hash": "e1ccccec468f89fa09e541abaa82dba5c67ac1cb",
+      "title": "Westerly Winds Bring Potential Rain and Snowfall",
+      "category": "local_city",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "title_hash": "43e4bb105443e4b738f514fa71f9ec69be0dc373",
+      "title": "OpenAI Proposes Exploits That Improve During Execution",
+      "category": "tech_career",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "title_hash": "010f1acfd48326cad2ff919b5bbe0f20bfc88fc1",
+      "title": "US President Trump Discusses AI Guardrails at G20",
+      "category": "world_major",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787",
+      "title_hash": "0f44d27b0f90301f57d759d51b182d545384f881",
+      "title": "Viz Media Licenses The Warrior Maiden and the Thunder Emperor Manga",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
+      "title_hash": "0dfb1348417e322bdfed3e0bafca7e78d972f640",
+      "title": "Three Sequoia Alumni Raise $335M for Indian Startups",
+      "category": "tech_career",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2077821/ipl-2027-mini-auction-to-be-held-in-goa-today",
+      "title_hash": "d64034ad7df94880e5071cd929a892dde8674c7c",
+      "title": "IPL 2027 Mini-Auction Takes Place Today",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/politics/cabinet-meeting-scheduled-for-today-3",
+      "title_hash": "ee7dda3d724812a66b1691cc34540d038c490dda",
+      "title": "Cabinet Meeting Scheduled for Today",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-14/crow-hill-dont-be-shy-bl-manga-gets-live-action-series-in-february/.244791",
+      "title_hash": "553942f7fe88327cc49322c892c878b5fd7b94c2",
+      "title": "Live-Action Adaptation Announced for Crow Hill: Don't Be Shy Manga",
+      "category": "anime",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score",
+      "title_hash": "33373768bcc0a6066fe76acedbbb790893ee4335",
+      "title": "Avengers: Doomsday Receives Poor Critical Reception",
+      "category": "gaming",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/kc-education-minister-geta-rushed.html",
+      "title_hash": "7796b186b433c4d79eae17ee6c94a8286aa7b582",
+      "title": "Education Minister Defends Geta Medical College Launch",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
     }
   ]
 }
