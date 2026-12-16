@@ -23132,6 +23132,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-16T19:21:38+05:45"
+    },
+    {
+      "event_id": "evt-831971ef98f9",
+      "event_key": null,
+      "canonical_title": "Nepalese authorities report 4,627 dead and missing after the August flood - Informat.ro",
+      "category": "local_city",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmirafbvv95cuxozk1ivw5wvkdwcmrlelfjohnfzhi5qwtfvvzjsnfgs0qyrznbdhzyrlvwak93zgf2a2vjc2o1qld6azhsdgpkmwl1xzawtlrmvxvmmwe2menmser4qxjfawxptgfqwvq4c2nuznflx1bqadnxdgxusfnsrfvdexzfvlvorfhpqvnenf9zehhtmlewbv9pwvp0d2ezedqyowt4yxg4vmv0ennovxzf"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-16T20:36:46+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-16T20:36:46+05:45",
+      "alert_anchor": "Nepalese authorities report 4,627 dead and missing after the August flood - Informat.ro",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
