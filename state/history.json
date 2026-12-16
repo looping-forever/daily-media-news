@@ -1,153 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "iost.tu.edu.np/notices/16572",
-      "title_hash": "c9ab3fcf64f3501259896fd265269b1e1770fe48",
-      "title": "M.Sc. II Semester-2082 Exam Center Notice",
-      "category": "education_tu",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16569",
-      "title_hash": "2e1eba928fc7d4a1f02814bf37fba2dc445838bd",
-      "title": "M.Sc.CSIT I Semester-2082 Exam Result Published",
-      "category": "education_tu",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/08/578388",
-      "title_hash": "6e34cb8dfc714e6bcec79ee4a182f905ebdef2ff",
-      "title": "Cloudy conditions expected in hilly and Himalayan regions",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/08/578391",
-      "title_hash": "24b751472003f1a93cbade43a94798816045120e",
-      "title": "Nepal Rastra Bank foreign exchange rates for December 8",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/08/578356",
-      "title_hash": "3c7b892a1964b6a05b644ef08a931027f1e748ab",
-      "title": "All-party meeting called by Rastriya Swatantra Party president",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cj5y177legd0o",
-      "title_hash": "aed082517178ebd7c1a0d5798d207c734ae27422",
-      "title": "Far-Right Party Secures State Government Control in Saxony-Anhalt",
-      "category": "world_major",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up",
-      "title_hash": "3e8ad34911b027795230ab0aaa876eff4a4eb6e9",
-      "title": "Linux Kernel Wi-Fi Driver Fix Issued by Linus Torvalds",
-      "category": "tech_career",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16570",
-      "title_hash": "32855d1d7d9aca94632a08741fd5141de9c37469",
-      "title": "Tribhuvan University IOST Releases M.Sc. Hydrology and Meteorology Results",
-      "category": "education_tu",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-      "title_hash": "5906db08d0c6454a908232a2918bf3597439d3af",
-      "title": "Portal 2 Co-op Matchmaking Disabled Due to Remote Code Execution Exploit",
-      "category": "gaming",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
-      "title_hash": "2ec460665f503de32534e1ac383cffc04b01e468",
-      "title": "Shangri-La Frontier Season 3 Main Promo Video Unveils Theme Songs",
-      "category": "anime",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
-      "title_hash": "2780b90477e7b5a38e17050ebaf39b54c786e757",
-      "title": "Alpine Linux Updates Contribution Policy Regarding Chatbot Code",
-      "category": "tech_career",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/politics/president-paudel-issues-five-different-ordinances",
-      "title_hash": "9c842da054ffcba57d7bdc2fe28bca8f9e7cbc89",
-      "title": "President Ramchandra Paudel Issues Five Ordinances",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/spirit-circle-tv-anime-2nd-trailer-reveals-more-cast-and-staff-december-27-debut/.244585",
-      "title_hash": "b2fa75c85b20ea26f2ad9786ccdd36c0c2da0ea1",
-      "title": "Spirit Circle TV Anime Second Trailer Reveals December 27 Debut",
-      "category": "anime",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16571",
-      "title_hash": "3cf7b36103c633000c18998e4623891b0d66cb3f",
-      "title": "Tribhuvan University IOST Publishes Botany Re-totaling Results",
-      "category": "education_tu",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
-      "title_hash": "8bbbbf896a949516a6f4650115faadf7f8f6ac88",
-      "title": "SAP Users Prepare for 2027 Support Deadline Transition",
-      "category": "tech_career",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "title_hash": "f1dd6004903ef9400505e29e73f0c8f8a31c6e2b",
-      "title": "HashiCorp Discloses CI Systems Security Breach",
-      "category": "tech_career",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-      "title_hash": "0a99c3f068f2cbdc8ca83c25fed501ce1add9b6a",
-      "title": "Far-Right AfD Party Secures Government Control in German State of Saxony-Anhalt",
-      "category": "world_major",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
-      "title_hash": "b8ec8222b8f67b9467941caade916abf3945f7b3",
-      "title": "Pokémon: Wild Card Anime Film Confirms Real World Setting and Summer 2027 Premiere",
-      "category": "anime",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-      "title_hash": "2f172775cb0a1b11a3337b25ac10dd5c197cad89",
-      "title": "Persona 4 Revival Nintendo Switch 2 Port Delayed by Three Months Due to Unreal Engine Features",
-      "category": "gaming",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2073200/cremation-machine-corruption-case-all-accused-including-milan-thapa-acquitted",
-      "title_hash": "0f984d4bf96bad0691732534c13ff57e9f28d0f8",
-      "title": "Pashupati Area Cremation Machine Corruption Case Results in Acquittal for All Accused",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/sports/10th-national-games-tribhuvan-army-club-secures-second-straight-win-in-womens-football",
-      "title_hash": "4c6134c72ba93fcb6f315c5c94e9c4c56c0a1bec",
-      "title": "10th National Games Women's Football Sees Tribhuvan Army Club Secure Victory",
-      "category": "nepal",
-      "date_sent": "2026-12-08"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/09/578516",
       "title_hash": "e4f5675921aab89e5bf634dd5c8ed8502e5e8e1c",
       "title": "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
@@ -1315,6 +1168,41 @@
       "title": "President Paudel emphasizes Inter-Parliamentary Forum",
       "category": "nepal",
       "date_sent": "2026-12-15"
+    },
+    {
+      "url_normalized": "portal.tu.edu.np/downloads/_2026_12_14_15_34_35.pdf",
+      "title_hash": "63f9913671254d5d5821eb98a658357e7b0a90b9",
+      "title": "Tribhuvan University Internship Regulations 2078",
+      "category": "education_tu",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/16/579523",
+      "title_hash": "71dfeea58f4de062f1b666fec53533dc39986b42",
+      "title": "Weather Forecast: Foggy Morning and Cold Temperatures",
+      "category": "local_city",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/16/579512",
+      "title_hash": "4d75e65c416f57d56e3e438ab12e4ab4fc230f2d",
+      "title": "Cabinet Meeting Convened for Today",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2078051/four-parliamentary-committees-are-meeting-today-3",
+      "title_hash": "e89edeb157966d3d4fa2f446b404c98354b1c743",
+      "title": "Four Parliamentary Committees Meeting Today",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/16/579531",
+      "title_hash": "0124b7b181f176cebeff9fdf7a83f660cc42bcb9",
+      "title": "Pokhara to Host International Competitions on December 19-20",
+      "category": "nepal",
+      "date_sent": "2026-12-16"
     }
   ]
 }
