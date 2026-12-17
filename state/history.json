@@ -1,195 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/09/578516",
-      "title_hash": "e4f5675921aab89e5bf634dd5c8ed8502e5e8e1c",
-      "title": "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-      "title_hash": "b8310480c7da7b073c0ed4cd6aee67c2e2e86d64",
-      "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-      "category": "world_major",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "title_hash": "0966256b3113ddd23bf24fb45095ace0830a0768",
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-      "category": "world_major",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "ipinfo.io/blog/state-of-the-internet-2026",
-      "title_hash": "417914fe7814f6b541d0ba3aa2a5b70641bb6645",
-      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
-      "category": "tech_career",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "title_hash": "00768d39261bc27234af73aae0ba9ff97cbb8378",
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "category": "world_major",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-      "title_hash": "706dcc6f93055218feb9527d501f981d290106f8",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "category": "tech_career",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/09/578522",
-      "title_hash": "72a1f72287cdbf9c6d4ef5e31aa8dd7080c383d2",
-      "title": "Foreign currency exchange rates fixed for today",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming",
-      "title_hash": "e17822ff3fbd67b276eeffbc35b33abad93fd826",
-      "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
-      "category": "gaming",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "investor.gamestop.com/news-releases/news-details/2026/gamestop-discloses-third-quarter-2026-results/default.aspx",
-      "title_hash": "eb9f0afca933202af922d06375ee04f4f7e0bf93",
-      "title": "GameStop sells Bitcoin stake for over $300M loss",
-      "category": "tech_career",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo",
-      "title_hash": "06823ea98f03e726c397566f6ca370594a967ae0",
-      "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
-      "category": "gaming",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602",
-      "title_hash": "3c93194d5b3e18e5b835c531fb391f6b3b0b34e2",
-      "title": "Puzzle & Dragons Franchise Gets First PC Spinoff Game Task Bar & Dragons",
-      "category": "anime",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
-      "title_hash": "e0fb2ac08d1561d036a7980b9ff596ea05260212",
-      "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
-      "category": "gaming",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579",
-      "title_hash": "54422698d5b378dfc77a086a24b6eb798ca13fd6",
-      "title": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
-      "category": "anime",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/09/578518",
-      "title_hash": "1711774b9f727613263db45c36816987bce5c0ed",
-      "title": "Western low-pressure system brings cloudy weather",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75033653",
-      "title_hash": "bdc764d0b7e5836e388fbae1e736a18ed3f0e33c",
-      "title": "'Spirit Circle' Reveals Additional Cast, Staff, Opening Theme, Second Promo",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles",
-      "title_hash": "3acd8bc49887452e8ae16ae86a9dcee64f183daa",
-      "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-      "category": "world_major",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
-      "title_hash": "61b6d0abfed69a4ab96a885a1f860ca3017b11bd",
-      "title": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
-      "category": "anime",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "title_hash": "f4b49ad838b529d0e05aff7a5adbcafe667ab462",
-      "title": "GameStop exits its entire Bitcoin position at below purchase price",
-      "category": "tech_career",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/09/578524",
-      "title_hash": "b100e0ff765c6d43fe0c2c160182064d881933a0",
-      "title": "Nepal’s tourism sector seeks investment to tap global market potential",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow",
-      "title_hash": "b50914a0791b07856be0eb5b1ebd2547d930a9c4",
-      "title": "Syria lights night sky with joy two years after Assad overthrow",
-      "category": "world_major",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/thapa-rsp-act-on-promise.html",
-      "title_hash": "23f5bc529af250db8e829b9216195a8dce82e591",
-      "title": "Thapa challenges RSP to act on its promise to restructure provincial governments",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75032944",
-      "title_hash": "3f39016021ff459538997872b886e1e17a8ebc4e",
-      "title": "Light Novel 'Sekigan Sekiwan Sekkyaku no Majutsushi' Receives Anime Adaptation",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2073914/17-more-bodies-identified-in-rasuwa-flood",
-      "title_hash": "167d6706a82d743112c08275079d6c56f6c2798e",
-      "title": "Seventeen additional flood victims identified in Rasuwa",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/ciaa-delay-investigation-baikuntha-aryal.html",
-      "title_hash": "986b2a5af99fe4f7f25d33bb09fd026f194ba6c1",
-      "title": "CIAA investigation delay into former chief secretary Baikuntha Aryal",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/icc-fines-aasif-sheikh-nandan-yadav.html",
-      "title_hash": "9803c5d68de8ee5b26468c1d7d74342cc35496cf",
-      "title": "ICC fines Aasif Sheikh and Nandan Yadav for code of conduct breaches",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html",
-      "title_hash": "8e05bc98be01d5095338c7652ff549fe7845aae3",
-      "title": "Siraha dowry dispute leads to arrests",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/entertainment-lifestyle/road-to-everest-wins-best-documentary-feature-international-award-in-mumbai",
-      "title_hash": "1b170db2b9f3c07361d5592a0e67896317b4338d",
-      "title": "Documentary 'Road to Everest' awarded in Mumbai",
-      "category": "nepal",
-      "date_sent": "2026-12-09"
-    },
-    {
       "url_normalized": "sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw",
       "title_hash": "57752b645e549954b4cac82e0d926974b1769a7f",
       "title": "Cisco Secure Email Gateway Vulnerability Under Active Exploitation",
@@ -1406,6 +1217,34 @@
       "title": "EA's transition under Saudi PIF investment continues",
       "category": "gaming",
       "date_sent": "2026-12-16"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2078796/4-nepali-peacekeepers-killed-12-injured-in-israeli-military-attack-in-syria",
+      "title_hash": "b34bab85e0fbc6f0be01a9850208ef6ac9512d8f",
+      "title": "Four Nepali Peacekeepers Killed in Syria Attack",
+      "category": "nepal",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/17/579652",
+      "title_hash": "1f1851c3bffa089b80f41dce58a54de064fba385",
+      "title": "Foreign Currency Exchange Rates",
+      "category": "nepal",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/17/579656",
+      "title_hash": "f6129d71db97540609b96abc5b7d8cd15e6d5088",
+      "title": "Temperature Increase in Kathmandu Valley",
+      "category": "nepal",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2078767/electricity-wires-are-being-buried-underground-in-janakpurdham",
+      "title_hash": "26c870a243ba9194813a123dc0e93e01d673c3d6",
+      "title": "Underground Electricity Wire Project in Janakpurdham",
+      "category": "local_city",
+      "date_sent": "2026-12-17"
     }
   ]
 }
