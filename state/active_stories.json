@@ -1137,7 +1137,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -1147,7 +1147,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-17T06:41:10+05:45"
+      "updated_at": "2026-12-17T18:41:21+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -2481,7 +2481,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -2491,7 +2491,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-17T06:41:10+05:45"
+      "updated_at": "2026-12-17T18:41:21+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -3937,7 +3937,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -3947,7 +3947,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-17T06:41:10+05:45"
+      "updated_at": "2026-12-17T18:41:21+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -8199,7 +8199,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -8209,7 +8209,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-17T06:41:10+05:45"
+      "updated_at": "2026-12-17T18:41:21+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -22183,6 +22183,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-17T06:41:11+05:45"
+    },
+    {
+      "event_id": "evt-9ec48e0f6f06",
+      "event_key": "kathmandu-chain-snatching-arrest-dec16",
+      "canonical_title": "Nepal Police Arrest Gang Involved in Chain-Snatching on Public Transport",
+      "category": "local_city",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "onlinekhabar.com/2026/12/2079390/gang-of-people-who-choked-on-chains-in-vehicles-arrested"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: Kathmandu police have arrested a four-member gang responsible for snatching gold chains from passengers on public transport vehicles.",
+      "latest_development": "Confirmed: Kathmandu police have arrested a four-member gang responsible for snatching gold chains from passengers on public transport vehicles.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-17",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-17T18:41:21+05:45"
+    },
+    {
+      "event_id": "evt-5decc879c844",
+      "event_key": "nepal-5g-investment-hesitation",
+      "canonical_title": "Telecom Sector Hesitant to Invest in 5G Infrastructure",
+      "category": "nepal",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/12/2079353/both-nepal-telecom-and-ncell-are-reluctant-to-invest-in-5g"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Both Nepal Telecom and Ncell have expressed reluctance to make significant new investments in 5G infrastructure, citing market and financial conditions, despite initial trials completed three years ago.",
+      "latest_development": "Reported: Both Nepal Telecom and Ncell have expressed reluctance to make significant new investments in 5G infrastructure, citing market and financial conditions, despite initial trials completed three years ago.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-17",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-17T18:41:21+05:45"
+    },
+    {
+      "event_id": "evt-828c9eb81651",
+      "event_key": "makoto-shinkai-window-between-us-2027",
+      "canonical_title": "New Makoto Shinkai Anime Film Titled 'Window Between Us' Announced for 2027",
+      "category": "anime",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Director Makoto Shinkai has officially announced his next feature film, titled 'Window Between Us' ('Mado'), with a planned release in 2027.",
+      "latest_development": "Confirmed: Director Makoto Shinkai has officially announced his next feature film, titled 'Window Between Us' ('Mado'), with a planned release in 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-17",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-17T18:41:21+05:45"
+    },
+    {
+      "event_id": "evt-c87dce52404b",
+      "event_key": "ukraine-russia-strikes-dec17",
+      "canonical_title": "Russian Strikes Kill Eight in Ukraine Amid New EU Sanctions",
+      "category": "world_major",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: Russian forces carried out strikes in the Kharkiv and Zaporizhia regions, resulting in eight deaths, including a child. The European Union has responded by initiating a new round of sanctions against Russia.",
+      "latest_development": "Confirmed: Russian forces carried out strikes in the Kharkiv and Zaporizhia regions, resulting in eight deaths, including a child. The European Union has responded by initiating a new round of sanctions against Russia.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-17",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-17T18:41:21+05:45"
     }
   ],
   "archived": [

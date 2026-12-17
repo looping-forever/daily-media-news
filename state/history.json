@@ -1245,6 +1245,34 @@
       "title": "Underground Electricity Wire Project in Janakpurdham",
       "category": "local_city",
       "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+      "title_hash": "fb8c78d62b32117ccbd0e373bcb6f9ae5a0c65f6",
+      "title": "Russian Strikes Kill Eight in Ukraine Amid New EU Sanctions",
+      "category": "world_major",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2079390/gang-of-people-who-choked-on-chains-in-vehicles-arrested",
+      "title_hash": "80b863ce48cebdbbb8e4d3b44a4e83266ea144ba",
+      "title": "Nepal Police Arrest Gang Involved in Chain-Snatching on Public Transport",
+      "category": "local_city",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us",
+      "title_hash": "111530926e36e15430986ea9385209c767a2a9d2",
+      "title": "New Makoto Shinkai Anime Film Titled 'Window Between Us' Announced for 2027",
+      "category": "anime",
+      "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2079353/both-nepal-telecom-and-ncell-are-reluctant-to-invest-in-5g",
+      "title_hash": "69fe89598f0cbffc95696ae524eb410c11096d17",
+      "title": "Telecom Sector Hesitant to Invest in 5G Infrastructure",
+      "category": "nepal",
+      "date_sent": "2026-12-17"
     }
   ]
 }
