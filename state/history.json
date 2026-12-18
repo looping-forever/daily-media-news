@@ -1,181 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw",
-      "title_hash": "57752b645e549954b4cac82e0d926974b1769a7f",
-      "title": "Cisco Secure Email Gateway Vulnerability Under Active Exploitation",
-      "category": "tech_career",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2074050/cloudy-conditions-in-the-mountainous-and-hilly-areas-during-the-afternoon-and-night-with-a-possibility-of-snowfall-in-some-places",
-      "title_hash": "72361f937c7b1cd9cacfeca17e7450ca0d4a147b",
-      "title": "Department of Hydrology and Meteorology Forecasts Mountain Snowfall and Fog",
-      "category": "local_city",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2074047/what-is-the-exchange-rate-of-which-foreign-currency-today-31",
-      "title_hash": "f98756e2cdaa9ec736c810763fefb3c6a55e86dd",
-      "title": "Nepal Rastra Bank Publishes Foreign Currency Exchange Rates",
-      "category": "bank_local",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75039391",
-      "title_hash": "9b7c6235caf39ad4efa4d95f63c494da17c97260",
-      "title": "Manga 'Ogami Tsumiki to Kinichijou' Receives TV Anime Adaptation in 2027",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75038780",
-      "title_hash": "a62d975a28ae43fc0bb623183fd8a1ddcdc7cb0c",
-      "title": "Manga 'Yancha Gal no Anjou-san' Adaptation Announced",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "polygon.com/inscryption-sequel-pony-island-2-release-date-2027",
-      "title_hash": "64f66a723831f4b734692da50eb694208a8a807e",
-      "title": "Inscryption Creator Reveals Pony Island 2 Steam Release Date for April 2027",
-      "category": "gaming",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2074054/fast-track-project-supreme-court-orders-to-resolve-khokana-bungmati-dispute-through-talks",
-      "title_hash": "3af5154f80cafd020fe02f814a3fc23cee247eea",
-      "title": "Supreme Court Orders Talks to Resolve Khokana-Bungmati Dispute on Fast Track Project",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-      "title_hash": "4a2770c057dfb3b0d1c06d7a06eab8409b243f2e",
-      "title": "US House Approves Stopgap Funding Measure to Avert Government Shutdown",
-      "category": "world_major",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2074063/infrastructure-conference-investment-agreements-on-various-projects-to-be-signed-today",
-      "title_hash": "41844f8a83768dc39e16e5722e0ba9245d514acd",
-      "title": "Infrastructure Conference Features Project Investment Agreements in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "title_hash": "c5a2dab12a706a00ba7a456ea74dd4347b59e1cd",
-      "title": "Nvidia Discloses Business Risks and Export Compliance Issues in SEC Filing",
-      "category": "tech_career",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission",
-      "title_hash": "fdf926a93dd0df4e35773f61eae478fd402e369e",
-      "title": "NASA Mars Odyssey Orbiter Concludes 25-Year Mission After Fuel Depletion",
-      "category": "tech_career",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
-      "title_hash": "22e0e4ee21ee0a85e737f5f0d50ffbadef5508e3",
-      "title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Receives 2027 TV Anime Adaptation",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings",
-      "title_hash": "d6f71eaa5d15ababad116309ac8a1b396748147c",
-      "title": "Nvidia Cuts CEO Salary to $1 and Warns of Export Fine Risks",
-      "category": "tech_career",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/infrastructure-summit-73-companies-show-interest-in-24-projects",
-      "title_hash": "3a64c89ea2fdf71800e4ae09afbc40e54ee56058",
-      "title": "Infrastructure Summit: 73 Companies Express Interest in 24 Projects",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648",
-      "title_hash": "f19441198efc85b1b81c34c469811b19f7ffcbcd",
-      "title": "Koma-Dori Mofmof Parade Stop-Motion Anime Debuts January 10",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75040162",
-      "title_hash": "591820dccaee234c7f50d3a1ad566734151034aa",
-      "title": "Maydare Tensei Monogatari Light Novel Gets Anime Adaptation",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-january-5-debut/.244651",
-      "title_hash": "28f9da89d01f7e55f00c37133974500b5c2397e3",
-      "title": "Nabe ni Tama wo Ukenagara Anime Sets January 5 Debut and Reveals Cast",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650",
-      "title_hash": "775951ccd529bb28976dd57067061cc5f721e876",
-      "title": "Pole Princess!! Croix du Nord CG Theatrical Anime Reveals Trailer and Cast",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
-      "title_hash": "f094f32614e70c5ded42b24c9ae0d9b86fe68a87",
-      "title": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2074685/snowfall-in-karnali-relief-for-farmers-fun-for-tourists",
-      "title_hash": "cd0066307d0eb7bdbc4256c00e6f33ef52dd2e2b",
-      "title": "Karnali Region Records Seasonal Snowfall",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/10/578765",
-      "title_hash": "b80f0f6f03bdc0b6dbc9e8be59910808b0da23cb",
-      "title": "Five Infrastructure Project MoUs Signed at Nepal Infrastructure Summit",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "videogameschronicle.com/news/call-of-juarez-gunslinger-is-free-to-claim-on-steam-but-only-until-friday",
-      "title_hash": "b9553130da0cc20fd0c50dca89ddbbceaa40a70d",
-      "title": "Call of Juarez Gunslinger Free on Steam Until Friday",
-      "category": "gaming",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/health/travel-clinic-operation-directive-in-place-to-address-travelers-health-risks",
-      "title_hash": "03c7327dad346fbf4c157ecd600feadf4b8c1467",
-      "title": "Ministry of Health Approves Travel Clinic Operation Directive",
-      "category": "nepal",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data",
-      "title_hash": "719c0e3b0686945e848dd7e0e2c95997265250d4",
-      "title": "Global Government Immigration Systems Flaw Exposed Passports",
-      "category": "tech_career",
-      "date_sent": "2026-12-10"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
-      "title_hash": "bfd85d979e52eead70edc0df2e012b3a598b6d9a",
-      "title": "Though I Am an Inept Villainess Anime Part 2 Debuts January 10",
-      "category": "anime",
-      "date_sent": "2026-12-10"
-    },
-    {
       "url_normalized": "tu.edu.np/notices/16469",
       "title_hash": "c0f2330ea0397190c6f7a3c05056ce0e5c2cf731",
       "title": "Tribhuvan University Notice Regarding Appointment Letter Collection",
@@ -1273,6 +1098,55 @@
       "title": "Telecom Sector Hesitant to Invest in 5G Infrastructure",
       "category": "nepal",
       "date_sent": "2026-12-17"
+    },
+    {
+      "url_normalized": "theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+      "title_hash": "809c344553e33e7371d64aacad4a72e808505197",
+      "title": "Cisco Discloses Critical 10.0-Rated Firewall Vulnerability",
+      "category": "tech_career",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/18/579821",
+      "title_hash": "88fb0bcd836ad5398a59091c8254d0c775f77322",
+      "title": "Nepal Rastra Bank Publishes Foreign Exchange Rates for Friday",
+      "category": "bank_local",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2079565/light-rain-and-snowfall-likely-in-the-mountainous-region-of-koshi-winds-possible-in-the-high-hills-and-mountains",
+      "title_hash": "653cadc9a59502dc5680b7dd6051756744efb54d",
+      "title": "Department Forecasts Light Rain and Snowfall in Mountainous Region of Koshi",
+      "category": "local_city",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2079569/construction-of-dandakhet-rahughat-transmission-line-in-final-stage",
+      "title_hash": "d8dc2c39f12f11a31494ff386b980337826cbce5",
+      "title": "Dandakhet-Rahughat Transmission Line Enters Final Stage of Construction",
+      "category": "local_city",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75063464",
+      "title_hash": "c8450c935563c555e7d7b6d37659c5d73733aaf3",
+      "title": "Makoto Shinkai Announces Mado Anime Movie for 2027",
+      "category": "anime",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75064057",
+      "title_hash": "de8554fb1818c44097a447a1e54f2b2d6282527b",
+      "title": "Monogatari Series Wazamonogatari Anime Reveals Production Staff and Opening Theme",
+      "category": "anime",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75063997",
+      "title_hash": "c6bea98d0de0944b4f19431fb09d59589874a34b",
+      "title": "Chiyu Mahou no Machigatta Tsukaikata Season 2 Reveals New Cast and Teaser Promo",
+      "category": "anime",
+      "date_sent": "2026-12-18"
     }
   ]
 }
