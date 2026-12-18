@@ -1203,6 +1203,69 @@
       "title": "UN Security Council remains deadlocked on next secretary-general",
       "category": "world_major",
       "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2080156/new-construction-standards-are-being-implemented",
+      "title_hash": "063cf6aacc99fff564b4127a1acf15f6d3274cc2",
+      "title": "Government Implements New Construction Standards",
+      "category": "nepal",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html",
+      "title_hash": "61df72b6f5e48d6904b1147814371d8bf1bcdd8b",
+      "title": "Bagmati Province Offers Subsidies for Modern Greenhouses",
+      "category": "nepal",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html",
+      "title_hash": "32b57c5cb238f9e71e3a9e0793dcf6637d434b1e",
+      "title": "Education Ministry Forwards TVET Bill for Review",
+      "category": "nepal",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16465",
+      "title_hash": "478ee4f91603d3588f4e1501bcdd3bf0713c5c9b",
+      "title": "Scholarship Notice for BIT Students",
+      "category": "education_tu",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16550",
+      "title_hash": "10e8938c0f30ca0e58fc7a7f61b6c01baabc8a88",
+      "title": "Scholarship Notice for B.Tech. Food Technology-2083",
+      "category": "education_tu",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+      "title_hash": "eda8f73fa206317e6e7bfc26b4859828353d885e",
+      "title": "Major IT Budget Increases Absorbed by 'Techflation'",
+      "category": "tech_career",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+      "title_hash": "ddb6422a778bec50f80ed9f4660e8e153743cb2c",
+      "title": "Paradox Interactive Addresses Employee AI Usage",
+      "category": "gaming",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "title_hash": "515bbe3a05ed8fe438809b2b7c7fba4e5d8209a8",
+      "title": "Suspected Cyber Incident Impacts UK Councils",
+      "category": "world_major",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition",
+      "title_hash": "d74c088d2e65d8b33be08f081d0c8ea7836fd056",
+      "title": "Destiny 2 Fan Projects Cease Development",
+      "category": "gaming",
+      "date_sent": "2026-12-18"
     }
   ]
 }
