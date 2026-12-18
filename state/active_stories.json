@@ -129,7 +129,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "latest_development": "Reported: Archive Team has initiated preservation efforts for the Apple Support Community discussion boards ahead of their scheduled closure on November 20, 2026.",
       "alerted": false,
@@ -139,7 +139,7 @@
       "in_evening": null,
       "deadline": "2026-11-20",
       "effective_date": "2026-11-20",
-      "updated_at": "2026-12-18T18:41:36+05:45"
+      "updated_at": "2026-12-18T19:21:28+05:45"
     },
     {
       "event_id": "evt-c9ea2b7c36af",
@@ -1473,7 +1473,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "latest_development": "Reported: The Kathmandu District Court has extended the judicial remand period by seven days for three individuals, including the broker Inam Sapkota, as investigations continue. Among those detained is an associate of a prominent political figure.",
       "alerted": false,
@@ -1483,7 +1483,7 @@
       "in_evening": "2026-11-19",
       "deadline": "2026-11-26",
       "effective_date": null,
-      "updated_at": "2026-12-18T18:41:36+05:45"
+      "updated_at": "2026-12-18T19:21:28+05:45"
     },
     {
       "event_id": "evt-6b5b496212d2",
@@ -2929,7 +2929,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -2939,7 +2939,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-18T18:41:36+05:45"
+      "updated_at": "2026-12-18T19:21:28+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -7191,7 +7191,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -7201,7 +7201,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-18T18:41:36+05:45"
+      "updated_at": "2026-12-18T19:21:28+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -16424,7 +16424,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -16434,7 +16434,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-18T18:41:36+05:45"
+      "updated_at": "2026-12-18T19:21:28+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -21959,6 +21959,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-18T18:41:36+05:45"
+    },
+    {
+      "event_id": "evt-f09955c97bdd",
+      "event_key": "nepal-bad-bank-proposal-2026",
+      "canonical_title": "Government Proposes Rs 20 Billion 'Bad Bank' Plan",
+      "category": "nepal",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "english.nepalnews.com/s/analysis/nepals-rs-20-billion-bad-bank-plan-can-it-unlock-billions-in-frozen-assets"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Ministry of Finance has drafted a proposal to establish a 'bad bank' with Rs 20 billion in capital to manage mounting non-performing loans and frozen assets in Nepal's financial sector.",
+      "latest_development": "Reported: The Ministry of Finance has drafted a proposal to establish a 'bad bank' with Rs 20 billion in capital to manage mounting non-performing loans and frozen assets in Nepal's financial sector.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-18",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-18T19:21:28+05:45"
+    },
+    {
+      "event_id": "evt-43356893b042",
+      "event_key": "un-leader-appointment-dec2026",
+      "canonical_title": "UN Faces Leadership Deadline by December 31",
+      "category": "world_major",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The United Nations is under pressure to appoint a replacement for Secretary-General Antonio Guterres by December 31, with seven candidates currently under consideration by the council.",
+      "latest_development": "Reported: The United Nations is under pressure to appoint a replacement for Secretary-General Antonio Guterres by December 31, with seven candidates currently under consideration by the council.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-18",
+      "deadline": "2026-12-31",
+      "effective_date": null,
+      "updated_at": "2026-12-18T19:21:28+05:45"
+    },
+    {
+      "event_id": "evt-910bc5d5284d",
+      "event_key": "qualcomm-alphawave-job-cuts-dec2026",
+      "canonical_title": "Qualcomm Announces Datacenter Job Cuts",
+      "category": "tech_career",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: One year after acquiring Alphawave for $2.4 billion, Qualcomm has announced job cuts within its datacenter business division.",
+      "latest_development": "Reported: One year after acquiring Alphawave for $2.4 billion, Qualcomm has announced job cuts within its datacenter business division.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-18",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-18T19:21:28+05:45"
+    },
+    {
+      "event_id": "evt-aebd63f7688a",
+      "event_key": "alundra-pc-remaster-controversy-2026",
+      "canonical_title": "Alundra PC Remaster Faces Controversy",
+      "category": "gaming",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: The PC re-release of the PS1 RPG Alundra has drawn criticism for using generative AI in its updated assets without apparent involvement from the original developers, Matrix Corporation.",
+      "latest_development": "Reported: The PC re-release of the PS1 RPG Alundra has drawn criticism for using generative AI in its updated assets without apparent involvement from the original developers, Matrix Corporation.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-18",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-18T19:21:28+05:45"
     }
   ],
   "archived": [

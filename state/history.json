@@ -1266,6 +1266,34 @@
       "title": "Destiny 2 Fan Projects Cease Development",
       "category": "gaming",
       "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/analysis/nepals-rs-20-billion-bad-bank-plan-can-it-unlock-billions-in-frozen-assets",
+      "title_hash": "97c066edcf5a4bb491911e62d845891f2d215420",
+      "title": "Government Proposes Rs 20 Billion 'Bad Bank' Plan",
+      "category": "nepal",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
+      "title_hash": "748368ccf4c8a15750cfe65b8458ecdcb875db1d",
+      "title": "UN Faces Leadership Deadline by December 31",
+      "category": "world_major",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "title_hash": "6be3a9338cba8f5d641989935c35b68a9232e1d8",
+      "title": "Qualcomm Announces Datacenter Job Cuts",
+      "category": "tech_career",
+      "date_sent": "2026-12-18"
+    },
+    {
+      "url_normalized": "rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+      "title_hash": "5d615ed48ab7124c329ae9a98f7659aa6cb3a0c0",
+      "title": "Alundra PC Remaster Faces Controversy",
+      "category": "gaming",
+      "date_sent": "2026-12-18"
     }
   ]
 }
