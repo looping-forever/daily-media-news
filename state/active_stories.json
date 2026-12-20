@@ -1025,7 +1025,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -1035,7 +1035,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
+      "updated_at": "2026-12-20T18:41:27+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -5287,7 +5287,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -5297,7 +5297,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-20T19:21:42+05:45"
+      "updated_at": "2026-12-20T18:41:27+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -5861,13 +5861,13 @@
     },
     {
       "event_id": "evt-d781ae038a08",
-      "event_key": "tu-csit-merit-scholarship-2083",
+      "event_key": "tu-iost-bsc-csit-scholarship-2083",
       "canonical_title": "Tribhuvan University IOST Publishes Notice for B.Sc. CSIT Merit Scholarship 2083",
       "category": "education_tu",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-11-28",
       "first_reported": "2026-11-28",
-      "last_reported": "2026-12-20",
+      "last_reported": "2026-11-28",
       "importance": 0,
       "personal_relevance": 10,
       "sources": [
@@ -5875,17 +5875,17 @@
       ],
       "source_count": 1,
       "reliability": "tier1",
-      "status": "DEVELOPING",
-      "known_facts": "Confirmed: The Institute of Science and Technology (IOST) has published a formal notice regarding the B.Sc. CSIT merit scholarship for the 2083 academic year.",
-      "latest_development": "Confirmed: The Institute of Science and Technology (IOST) has published a formal notice regarding the B.Sc. CSIT merit scholarship for the 2083 academic year.",
+      "status": "STALE",
+      "known_facts": "Confirmed: Tribhuvan University Institute of Science and Technology has officially published the notice regarding the B.Sc. CSIT merit-based scholarship for the academic year 2083, detailing eligibility and submission procedures.",
+      "latest_development": "Confirmed: Tribhuvan University Institute of Science and Technology has officially published the notice regarding the B.Sc. CSIT merit-based scholarship for the academic year 2083, detailing eligibility and submission procedures.",
       "alerted": false,
       "alert_count": 0,
       "last_alerted": null,
       "in_morning": null,
-      "in_evening": "2026-12-20",
+      "in_evening": "2026-11-28",
       "deadline": null,
       "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
+      "updated_at": "2026-12-06T06:41:27+05:45"
     },
     {
       "event_id": "evt-287f8a1f8eb4",
@@ -14520,7 +14520,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -14530,7 +14530,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
+      "updated_at": "2026-12-20T18:41:27+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -15472,7 +15472,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -15482,7 +15482,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-20T19:21:42+05:45"
+      "updated_at": "2026-12-20T18:41:27+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -21627,146 +21627,6 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-20T18:41:27+05:45"
-    },
-    {
-      "event_id": "evt-9ad8e8494cb4",
-      "event_key": "madhesh-cm-vote-failure",
-      "canonical_title": "Madhesh Province Chief Minister fails to secure vote of confidence",
-      "category": "nepal",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "first_reported": "2026-12-20",
-      "last_reported": "2026-12-20",
-      "importance": 0,
-      "personal_relevance": 7,
-      "sources": [
-        "onlinekhabar.com/2026/12/2081060/madhesh-chief-minister-yadav-fails-to-get-vote-of-confidence"
-      ],
-      "source_count": 1,
-      "reliability": "tier2",
-      "status": "NEW",
-      "known_facts": "Confirmed: Chief Minister Saroj Kumar Yadav failed to secure a vote of confidence in the Madhesh Province assembly, according to local reports.",
-      "latest_development": "Confirmed: Chief Minister Saroj Kumar Yadav failed to secure a vote of confidence in the Madhesh Province assembly, according to local reports.",
-      "alerted": false,
-      "alert_count": 0,
-      "last_alerted": null,
-      "in_morning": null,
-      "in_evening": "2026-12-20",
-      "deadline": null,
-      "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
-    },
-    {
-      "event_id": "evt-c0f648762406",
-      "event_key": "jhapa-mangsir-road-accidents",
-      "canonical_title": "Jhapa reports 133 road accidents in Mangsir with 11 fatalities",
-      "category": "local_city",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "first_reported": "2026-12-20",
-      "last_reported": "2026-12-20",
-      "importance": 0,
-      "personal_relevance": 7,
-      "sources": [
-        "english.nepalnews.com/s/society/jhapa-records-133-road-accidents-in-one-month-11-dead"
-      ],
-      "source_count": 1,
-      "reliability": "tier2",
-      "status": "NEW",
-      "known_facts": "Reported: Local police in Jhapa district recorded 133 road accidents during the month of Mangsir, leading to 11 deaths and 211 injuries.",
-      "latest_development": "Reported: Local police in Jhapa district recorded 133 road accidents during the month of Mangsir, leading to 11 deaths and 211 injuries.",
-      "alerted": false,
-      "alert_count": 0,
-      "last_alerted": null,
-      "in_morning": null,
-      "in_evening": "2026-12-20",
-      "deadline": null,
-      "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
-    },
-    {
-      "event_id": "evt-5dd19df3fbc7",
-      "event_key": "nepal-foreign-minister-syria-visit",
-      "canonical_title": "Foreign Minister inspects UN attack site in Syria",
-      "category": "nepal",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "first_reported": "2026-12-20",
-      "last_reported": "2026-12-20",
-      "importance": 0,
-      "personal_relevance": 6,
-      "sources": [
-        "onlinekhabar.com/2026/12/2081049/foreign-minister-khanal-inspects-attack-site-after-reaching-syria-meets-injured-soldier-in-hospital"
-      ],
-      "source_count": 1,
-      "reliability": "tier1",
-      "status": "NEW",
-      "known_facts": "Confirmed: Nepal's Foreign Minister Khanal visited the attack site in Syria to inspect the incident involving UN personnel and visited injured soldiers in the hospital, demanding an independent investigation.",
-      "latest_development": "Confirmed: Nepal's Foreign Minister Khanal visited the attack site in Syria to inspect the incident involving UN personnel and visited injured soldiers in the hospital, demanding an independent investigation.",
-      "alerted": false,
-      "alert_count": 0,
-      "last_alerted": null,
-      "in_morning": null,
-      "in_evening": "2026-12-20",
-      "deadline": null,
-      "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
-    },
-    {
-      "event_id": "evt-2f389dea672d",
-      "event_key": "nrb-governor-compensation",
-      "canonical_title": "Annual Salary and Meeting Allowances for NRB Governor",
-      "category": "bank_local",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "first_reported": "2026-12-20",
-      "last_reported": "2026-12-20",
-      "importance": 0,
-      "personal_relevance": 5,
-      "sources": [
-        "onlinekhabar.com/2026/12/2081051/which-governor-received-how-much-salary-and-allowance-from-the-national-bank"
-      ],
-      "source_count": 1,
-      "reliability": "tier2",
-      "status": "NEW",
-      "known_facts": "Confirmed: According to recent Nepal Rastra Bank records, the Governor receives an annual salary of 1,632,000 rupees, with an allowance of 9,000 rupees per board meeting.",
-      "latest_development": "Confirmed: According to recent Nepal Rastra Bank records, the Governor receives an annual salary of 1,632,000 rupees, with an allowance of 9,000 rupees per board meeting.",
-      "alerted": false,
-      "alert_count": 0,
-      "last_alerted": null,
-      "in_morning": null,
-      "in_evening": "2026-12-20",
-      "deadline": null,
-      "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
-    },
-    {
-      "event_id": "evt-0f1653fe8912",
-      "event_key": "haikyuu-movie-2-cast",
-      "canonical_title": "Haikyuu!! Movie: vs. Chiisana Kyojin Announces Additional Cast",
-      "category": "anime",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "first_reported": "2026-12-20",
-      "last_reported": "2026-12-20",
-      "importance": 0,
-      "personal_relevance": 8,
-      "sources": [
-        "myanimelist.net/news/75072432"
-      ],
-      "source_count": 1,
-      "reliability": "tier3",
-      "status": "NEW",
-      "known_facts": "Reported: The second part of the Haikyuu!! two-part movie series has revealed additional cast members during the Jump Super Stage event.",
-      "latest_development": "Reported: The second part of the Haikyuu!! two-part movie series has revealed additional cast members during the Jump Super Stage event.",
-      "alerted": false,
-      "alert_count": 0,
-      "last_alerted": null,
-      "in_morning": null,
-      "in_evening": "2026-12-20",
-      "deadline": null,
-      "effective_date": null,
-      "updated_at": "2026-12-20T19:21:42+05:45"
     }
   ],
   "archived": [
