@@ -1182,6 +1182,34 @@
       "title": "Lower Mustang Residents Stockpile Firewood in Preparation for Harsh Winter",
       "category": "nepal",
       "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/20/580084",
+      "title_hash": "dbe10d70861cb5acc7ed428b9dc63a02d9c7c7ae",
+      "title": "Power Supply Interrupted in Parts of Kathmandu Due to Maintenance",
+      "category": "action",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "title_hash": "8d104514f690b467c3c2e5dd4d5d3266c3dd22bc",
+      "title": "Anti-Government Protests Lead to Injuries in Israel",
+      "category": "world_major",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/20/580080",
+      "title_hash": "a0c0e563c8aa6f5856ad036dadf1ef1b3eb1b9ea",
+      "title": "Kathmandu Metropolitan City Rescues Vulnerable Individuals from Streets",
+      "category": "local_city",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+      "title_hash": "101d5a0015a5f0fb6b7335740e4df4a18d4e345c",
+      "title": "Jordanian Court Sentences Three Men for Church Attack",
+      "category": "world_major",
+      "date_sent": "2026-12-20"
     }
   ]
 }

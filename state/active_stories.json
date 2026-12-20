@@ -1025,7 +1025,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "latest_development": "Reported: Publisher announcements confirm that Mitei Hattori's Smile! manga is receiving a special epilogue chapter scheduled to make its official debut on December 4.",
       "alerted": false,
@@ -1035,7 +1035,7 @@
       "in_evening": "2026-11-20",
       "deadline": "2026-12-04",
       "effective_date": null,
-      "updated_at": "2026-12-20T06:41:34+05:45"
+      "updated_at": "2026-12-20T07:21:24+05:45"
     },
     {
       "event_id": "evt-0b7e46383ddc",
@@ -5287,7 +5287,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -5297,7 +5297,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-20T06:41:34+05:45"
+      "updated_at": "2026-12-20T07:21:24+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -14520,7 +14520,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -14530,7 +14530,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-20T06:41:34+05:45"
+      "updated_at": "2026-12-20T07:21:24+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -15472,7 +15472,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -15482,7 +15482,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-20T06:41:34+05:45"
+      "updated_at": "2026-12-20T07:21:24+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -21203,6 +21203,118 @@
       "deadline": null,
       "effective_date": "2026-12-19",
       "updated_at": "2026-12-20T06:41:34+05:45"
+    },
+    {
+      "event_id": "evt-0cf5269e9755",
+      "event_key": "kathmandu-power-outage-balaju-phutung-dec20",
+      "canonical_title": "Power Supply Interrupted in Parts of Kathmandu Due to Maintenance",
+      "category": "action",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "importance": 0,
+      "personal_relevance": 10,
+      "sources": [
+        "english.khabarhub.com/2026/20/580084"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Reported: The Nepal Electricity Authority announced that electricity supply will be interrupted in various parts of Kathmandu from 10:00 am to 4:00 pm today due to scheduled maintenance and conductor upgrading work on the Balaju-Phutung 132 kV transmission line under the Balaju substation.",
+      "latest_development": "Reported: The Nepal Electricity Authority announced that electricity supply will be interrupted in various parts of Kathmandu from 10:00 am to 4:00 pm today due to scheduled maintenance and conductor upgrading work on the Balaju-Phutung 132 kV transmission line under the Balaju substation.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-20",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": "2026-12-20",
+      "updated_at": "2026-12-20T07:21:24+05:45"
+    },
+    {
+      "event_id": "evt-f8d606b016ca",
+      "event_key": "kmc-street-rescue-update-dec20",
+      "canonical_title": "Kathmandu Metropolitan City Rescues Vulnerable Individuals from Streets",
+      "category": "local_city",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "english.khabarhub.com/2026/20/580080"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Reported: Kathmandu Metropolitan City announced it has rescued 2,871 people found living in vulnerable conditions in public spaces, including streets and roadsides.",
+      "latest_development": "Reported: Kathmandu Metropolitan City announced it has rescued 2,871 people found living in vulnerable conditions in public spaces, including streets and roadsides.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-20",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-20T07:21:24+05:45"
+    },
+    {
+      "event_id": "evt-4a5f34558802",
+      "event_key": "israel-anti-government-protests-dec20",
+      "canonical_title": "Anti-Government Protests Lead to Injuries in Israel",
+      "category": "world_major",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "importance": 0,
+      "personal_relevance": 4,
+      "sources": [
+        "nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Reported: Demonstrations against the coalition government led by former Prime Minister Benjamin Netanyahu resulted in clashes involving 29 injured individuals, including police officers, and at least 20 arrests.",
+      "latest_development": "Reported: Demonstrations against the coalition government led by former Prime Minister Benjamin Netanyahu resulted in clashes involving 29 injured individuals, including police officers, and at least 20 arrests.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-20",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-20T07:21:24+05:45"
+    },
+    {
+      "event_id": "evt-ada766aca9e4",
+      "event_key": "jordan-church-attack-execution-dec20",
+      "canonical_title": "Jordanian Court Sentences Three Men for Church Attack",
+      "category": "world_major",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "importance": 0,
+      "personal_relevance": 3,
+      "sources": [
+        "aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Reported: State media in Jordan announced the execution orders for three men, including two brothers and their brother-in-law, convicted following a deadly church attack sentenced originally in November.",
+      "latest_development": "Reported: State media in Jordan announced the execution orders for three men, including two brothers and their brother-in-law, convicted following a deadly church attack sentenced originally in November.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-20",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-20T07:21:24+05:45"
     }
   ],
   "archived": [
