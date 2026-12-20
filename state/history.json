@@ -1,223 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2075539/dumre-besisahar-road-to-be-closed-for-7-5-hours-daily-from-today-until-poush-20",
-      "title_hash": "431ba0e9f2611fa908a55e5a6ce48c5f798ee505",
-      "title": "Dumre-Besisahar Road Section Scheduled for Daily Closures",
-      "category": "local_city",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2075529/what-is-the-exchange-rate-of-which-foreign-currency-today-32",
-      "title_hash": "3efa081b6f98d240dfb9df6ac4b3b74181491aa1",
-      "title": "Nepal Rastra Bank Foreign Exchange Reference Rates",
-      "category": "bank_local",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "title_hash": "4d810eb905e6b4eecaca79590775523e5c181975",
-      "title": "North American Anime and Manga Releases for December",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2075533/a-10-million-project-has-been-launched-in-lumbini-to-increase-the-income-of-small-farmers",
-      "title_hash": "982a4d84de5e39c4b8139da2e13ca2a0bc4c06fb",
-      "title": "Lumbini Province Launches Ten Million Dollar Agricultural Project",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life",
-      "title_hash": "d472f4ccbe3598e0d05bcb47b56bf9f2afa66543",
-      "title": "BioShock Remake Seeks to Realize Original Vision for Rapture",
-      "category": "gaming",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-      "title_hash": "dbca70cd9b01d5ef7f35ae25f764a0e14befbe94",
-      "title": "Madoka Magica Walpurgisnacht Rising Film US Screenings Announced",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "title_hash": "df387bc89c6261ad8596a47b2b5571e0331a9f13",
-      "title": "Witch on the Holy Night Anime Film English Dub Cast and Trailer Revealed",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75044831",
-      "title_hash": "8da9ca47749d04fcba398fe9149f1238f1072e28",
-      "title": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "arxiv.org/abs/2509.24372",
-      "title_hash": "42ecd23571c45676234304341f8356a75f91ab69",
-      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
-      "category": "tech_career",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
-      "title_hash": "d3b5a035bd051734a838b3d34984a44b98f15a8f",
-      "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
-      "category": "world_major",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
-      "title_hash": "310c07a26157479d8e280728df5a1cf4b75202e0",
-      "title": "Magic Knight Rayearth ‒ Episode 10",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/sports/nepal-taking-on-jersey-today-batting-performance-a-key-challenge",
-      "title_hash": "67064d2177e750967fc268e78be902fa972e03ea",
-      "title": "Nepal taking on Jersey today; Batting performance a key challenge",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/12/578981",
-      "title_hash": "a75924a1f3bdeeb2b07414a18c9e2d1573dd3770",
-      "title": "Nine sports disciplines to feature in National Games today",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cq4gnd3v81dro",
-      "title_hash": "939d191218258e5181caa0d17fa34fbfc9f18d9e",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "category": "world_major",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "pesto.pt",
-      "title_hash": "03d6f4635d88b4dccd4c26ca4ae9d5d3bdbd5343",
-      "title": "Pesto – free, open-source desktop client for Kubernetes",
-      "category": "tech_career",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney",
-      "title_hash": "8020a0d8dedff7051e1509a6c3966e9a6dc98c61",
-      "title": "Predator Director Is Officially Rebooting Another Cinematic Classic",
-      "category": "gaming",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/12/578978",
-      "title_hash": "c2da9c046c525ec5581dd8b8d00ef8b3bf10e46a",
-      "title": "Sauraha gears up for 20th Elephant and Tourism Festival",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "title_hash": "fe5fca0dac134d46dc442bc3959de1a13e7274a3",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "category": "tech_career",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75043911",
-      "title_hash": "10b137701e402a4fb88a9839553cd908a709bc64",
-      "title": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75043889",
-      "title_hash": "23e9a355c241e41a3471f73c68c5526649284abd",
-      "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-      "title_hash": "90668c7f94d474b45fc0b5053cf4d010139ea529",
-      "title": "Serbia explosives factory explosion",
-      "category": "world_major",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "title_hash": "369013fb2fb2922e65b20f0ef7051117fa51438b",
-      "title": "The Cat and the Dragon Season 2 update",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2075899/two-youths-on-motorcycle-die-after-being-hit-by-van-in-jhapa",
-      "title_hash": "692c5ac08c1ad7483caf8872f3a717e58b460906",
-      "title": "Fatal traffic accident in Jhapa",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/12/579062",
-      "title_hash": "53a27b6032f4f2c4e01c733adc00206fc486b288",
-      "title": "Tribhuvan Army Club wins Archery at 10th National Games",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-      "title_hash": "ded5cdb61187b09f8c884155d6a648ca5b6af127",
-      "title": "Fortnite creator code video removed",
-      "category": "gaming",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "title_hash": "1d32b8f166735aa55525fd7e5634f8daeaa3c67b",
-      "title": "Yemeni Health Ministry Reports Dozens Killed in Strike on Prison Facility",
-      "category": "world_major",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "polygon.com/denshattack-sequel-talks-future-plans",
-      "title_hash": "806c9680fc7e834fb930dad92da49dfd3efc924d",
-      "title": "Denshattack! Director Discusses Future Content Plans for Base Game",
-      "category": "gaming",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "title_hash": "b8352f1a8307202e97519f310501e06b9bf91de6",
-      "title": "The Unwanted Undead Adventurer Season 2 Scheduled for April 2027 Premiere",
-      "category": "anime",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/two-youths-killed-in-road-accident-in-jhapa",
-      "title_hash": "e9fdc3553e3c92188fe4d3084add50c3f079b255",
-      "title": "Fatal Highway Collision Claims Lives of Two Youths in Jhapa",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2075926/opposition-parties-begin-collecting-signatures-to-call-a-parliamentary-session",
-      "title_hash": "7b94f8bca5a269e020c78edad0f6905287469c45",
-      "title": "Opposition Parties Begin Signature Collection for Special Parliament Session",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/sports/10th-national-games-tribhuvan-army-becomes-champion-in-archery",
-      "title_hash": "3764b452d88abf057c0ed16ec882e9b69c175f87",
-      "title": "Tribhuvan Army Club Claims Archery Championship at 10th National Games",
-      "category": "nepal",
-      "date_sent": "2026-12-12"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/12/2076041/student-leader-bista-ends-hunger-strike-after-five-point-agreement-with-government",
       "title_hash": "4d0cecbecd72d518f6dce9c89e37f6e81ca63c29",
       "title": "Student Leader Bista Ends Hunger Strike Following Five-Point Agreement",
@@ -1336,6 +1119,69 @@
       "title": "21 Individuals Arrested for Drug-Related Offenses Nationwide",
       "category": "nepal",
       "date_sent": "2026-12-19"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2080604/power-outage-to-continue-for-6-hours-in-various-parts-of-kathmandu-from-10-am-today",
+      "title_hash": "6fc7c47efaadecd8afd0ce17cdf2073fe9c79182",
+      "title": "Kathmandu Power Outage Scheduled for Six Hours Due to Balaju Substation Upgrades",
+      "category": "action",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "title_hash": "d026cd9b94cd528ca782c7ef343d8c9f005418b9",
+      "title": "Australian Government Agencies and Major Retailers Impacted by Ongoing Cyber Incidents",
+      "category": "world_major",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2080596/foreign-minister-khanal-urges-syria-to-cooperate-with-un-led-investigation",
+      "title_hash": "fa0fd36521381190b5b10334add2075761b33688",
+      "title": "Foreign Minister Khanal Calls for UN-Led Investigation Into Syrian Attack on Peacekeepers",
+      "category": "nepal",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2080594/partial-effect-of-westerly-wind-partly-cloudy-across-the-country-today-fog-in-the-terai-and-valley",
+      "title_hash": "e0e1a07a991ea4f8bfa51b30d431396017a699f4",
+      "title": "Westerly Wind Influence Brings Fog and Partly Cloudy Skies Across Nepal",
+      "category": "local_city",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+      "title_hash": "4b30e3da3ff15f3bf71ac1c3bd7fca947975e3e1",
+      "title": "Ken Levine Comments on Lack of Direct Involvement in Upcoming BioShock Remake",
+      "category": "gaming",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "polygon.com/phantom-blade-zero-physical-release-ps5-2027",
+      "title_hash": "3cf1fc434673946ed9d0e35af882573e8e3d8807",
+      "title": "S-Game Announces Physical Release Plans for Phantom Blade Zero on PlayStation 5 in 2027",
+      "category": "gaming",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "title_hash": "0649ed2c346a72628b8315e2d1dac6a6f9e90f8f",
+      "title": "Canadian Supreme Court Rules Random Police Traffic Stops Unconstitutional",
+      "category": "world_major",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2080621/apples-worth-rs-660-million-sold-from-jumla",
+      "title_hash": "26c262b33274840cf8ffb6159ba5562bd501078e",
+      "title": "Jumla Records Commercial Apple Revenue Reaching 660 Million Rupees",
+      "category": "nepal",
+      "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/20/580072",
+      "title_hash": "e082f58805c0adac20384ddcd63ea54187d51a3d",
+      "title": "Lower Mustang Residents Stockpile Firewood in Preparation for Harsh Winter",
+      "category": "nepal",
+      "date_sent": "2026-12-20"
     }
   ]
 }
