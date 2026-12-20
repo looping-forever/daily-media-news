@@ -208,8 +208,8 @@
     "2026-12-20": {
       "evening": {
         "built_at": "2026-12-20T12:56:55Z",
-        "source_health_state": "ok",
-        "story_count": 10
+        "source_health_state": "degraded",
+        "story_count": 6
       },
       "morning": {
         "actions_dispatch_at": "2026-12-20T01:35:25Z",
