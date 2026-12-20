@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-16T14:51:46Z",
+    "at": "2026-12-20T08:46:08Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepalese authorities report 4,627 dead and missing after the August flood - Informat.ro — check this now",
+    "title": "🚨 CRITICAL: Nepal and Syria call for UN probe into strike killing four peacekeepers — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-16T14:51:46Z",
+    "at": "2026-12-20T08:46:08Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepalese authorities report 4,627 dead and missing after the August flood - Informat.ro — check this now",
+    "title": "🚨 CRITICAL: Nepal and Syria call for UN probe into strike killing four peacekeepers — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-20T08:46:08Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Nepal and Syria call for UN probe into strike killing four peacekeepers — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-16T14:51:46Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: Nepal Declares 3,915 Missing Persons Dead 99 Days After Devastating Floods - news.sbs.co.k — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-12-03T05:31:02Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Nepal declares 3,915 people dead months after a flash flood devastated its Himalayan borde — check this now",
       "label": "CRITICAL"
     }
   ]

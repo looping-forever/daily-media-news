@@ -21315,6 +21315,38 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-20T07:21:24+05:45"
+    },
+    {
+      "event_id": "evt-1988eb4440f1",
+      "event_key": "nepal-peacekeepers-killed-syria-strike",
+      "canonical_title": "Nepal and Syria call for UN probe into strike killing four peacekeepers",
+      "category": "nepal",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmi1wfbvv95cuxocxhwyzdgy2c0nuq2dgronnhhzkmzc1doc1lsvhbhefrxzee5rlbzd3rzyxhpqtnlrzrdxzdgdu1zmly5zlz1nutct3ffuvzrcznlnm1kngtkcjhfyzutlwrnatdeqmvedwhdluntt1nqzwmtevjlvgtobvruyuj6wk5cqzhlmkv5avdqy0dem0lzwxvuuericufrvnnzmkc3uwpsdgdhzdh6x3ltnwtjaghgyu55enytvmjsvfhqzejmbdg0ouz3rdvqthitz3zcu1pwbfpxtq",
+        "news.google.com/rss/articles/cbmixafbvv95cuxqwknzethps3bbbnzjyzdgbvraz0h5mkg2z2rsr3frtjnendbgewiyr1vtqk5cmwmwbtjbrffnohr2ck1kdkxuwm1swl9mty0yy2zddnbrdmndbgoys0tosgk5r3y3s0pzodzjdxvrlwkxn2zhtk8wqlo4d2zomzlxrtdxy1j2oevrtzhtnwvvrxbhrkhqbwfjrnpvs2pwuvj5mmxkx0n2owrms0d0y1lhvlzuuu14wxbfltj2uehrn3dwuhlp"
+      ],
+      "source_count": 2,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Nepal and Syria are jointly calling for a UN-led investigation into an Israeli strike in Syria that resulted in the deaths of four Nepali peacekeepers. The Foreign Minister stated that Nepal will not accept the deaths of its peacekeepers as routine war casualties. Syrian leadership has expressed condolences and backed the UN-led probe.",
+      "latest_development": "Confirmed: Nepal and Syria are jointly calling for a UN-led investigation into an Israeli strike in Syria that resulted in the deaths of four Nepali peacekeepers. The Foreign Minister stated that Nepal will not accept the deaths of its peacekeepers as routine war casualties. Syrian leadership has expressed condolences and backed the UN-led probe.",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-20T14:31:08+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-20T14:31:08+05:45",
+      "alert_anchor": "Nepal, Syria call for UN-led probe into Israeli strike that killed four Nepali peacekeepers - The Himalayan Times",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
