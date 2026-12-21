@@ -4223,7 +4223,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -4233,7 +4233,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-21T06:41:31+05:45"
+      "updated_at": "2026-12-21T07:21:39+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -13456,7 +13456,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -13466,7 +13466,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-21T06:41:31+05:45"
+      "updated_at": "2026-12-21T07:21:39+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -14408,7 +14408,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -14418,7 +14418,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-21T06:41:31+05:45"
+      "updated_at": "2026-12-21T07:21:39+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -20759,6 +20759,118 @@
       "deadline": null,
       "effective_date": "2026-12-21",
       "updated_at": "2026-12-21T06:41:31+05:45"
+    },
+    {
+      "event_id": "evt-15f8a07f8293",
+      "event_key": "dhulikhel-khawa-road-closure",
+      "canonical_title": "Dhulikhel–Khawa Road Closure",
+      "category": "local_city",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 9,
+      "sources": [
+        "onlinekhabar.com/2026/12/2081212/complete-ban-on-tipper-operations-on-dhulikhel-khawa-road-alternative-routes-for-other-vehicles"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Dhulikhel–Khawa road section of the Arniko Highway is fully closed to traffic starting today until December 25 due to ongoing construction work.",
+      "latest_development": "Confirmed: The Dhulikhel–Khawa road section of the Arniko Highway is fully closed to traffic starting today until December 25 due to ongoing construction work.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-21",
+      "in_evening": null,
+      "deadline": "2026-12-25",
+      "effective_date": "2026-12-21",
+      "updated_at": "2026-12-21T07:21:39+05:45"
+    },
+    {
+      "event_id": "evt-c9eafe66dfdb",
+      "event_key": "geta-university-senate-meeting",
+      "canonical_title": "Geta Medical University Senate Meeting Today",
+      "category": "nepal",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2026/12/2081204/education-minister-discusses-with-experts-in-dhangadhi-for-geta-operation-senate-meeting-today"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Senate meeting of the Shaheed Dashrath Chand Health Science University (Geta) is being held today, following discussions between the Education Minister and experts in Dhangadhi regarding the university's operation.",
+      "latest_development": "Confirmed: The Senate meeting of the Shaheed Dashrath Chand Health Science University (Geta) is being held today, following discussions between the Education Minister and experts in Dhangadhi regarding the university's operation.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-21",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-21T07:21:39+05:45"
+    },
+    {
+      "event_id": "evt-b39ec8ee3564",
+      "event_key": "nrb-forex-2026-12-21",
+      "canonical_title": "Nepal Rastra Bank Foreign Exchange Rates",
+      "category": "bank_local",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-today-4"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Nepal Rastra Bank has updated the official foreign exchange rates for today, December 21, 2026, including the buying rate for the US dollar.",
+      "latest_development": "Confirmed: Nepal Rastra Bank has updated the official foreign exchange rates for today, December 21, 2026, including the buying rate for the US dollar.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-21",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": "2026-12-21",
+      "updated_at": "2026-12-21T07:21:39+05:45"
+    },
+    {
+      "event_id": "evt-0783a465ae81",
+      "event_key": "one-piece-film-god-valley",
+      "canonical_title": "One Piece Film: God Valley Announced",
+      "category": "anime",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "myanimelist.net/news/75073792"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Jump Festa 2027 has officially revealed the main staff and a teaser trailer for the upcoming film 'One Piece Film: God Valley', which is scheduled for release on August 6, 2027.",
+      "latest_development": "Confirmed: Jump Festa 2027 has officially revealed the main staff and a teaser trailer for the upcoming film 'One Piece Film: God Valley', which is scheduled for release on August 6, 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": "2026-12-21",
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-21T07:21:39+05:45"
     }
   ],
   "archived": [
