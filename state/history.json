@@ -1266,6 +1266,83 @@
       "title": "Nepal Rastra Bank Foreign Exchange Rates",
       "category": "bank_local",
       "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2081757/nea-clarifies-on-power-outages-load-shedding-has-not-started-in-kathmandu",
+      "title_hash": "377c8ef1b872f0d95a4cff9eb6c184088f4ebe80",
+      "title": "NEA Clarification: No Load Shedding Initiated in Kathmandu",
+      "category": "local_city",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16763",
+      "title_hash": "12b6c759460128bc6cc25c1abb1c97bef781a050",
+      "title": "Tribhuvan University Revised Exam Schedule for B.Sc. CSIT and BIT",
+      "category": "education_tu",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cvrllr2w18n0o",
+      "title_hash": "96824e1181c72a296e171fdfe1f9055af621b272",
+      "title": "European Investigators Assist Serbia After Deadly Explosion",
+      "category": "world_major",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
+      "title_hash": "bfbae7f06b3eca6e27ac7730895ec4dba31de74f",
+      "title": "Polish Authorities Arrest Four for Alleged Sabotage",
+      "category": "world_major",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/c8y5542lpp35o",
+      "title_hash": "c292c79449580dc02cf83958e890719346737f87",
+      "title": "Flash Flood in Ecuador Causes 19 Fatalities",
+      "category": "world_major",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "title_hash": "a2e64afbf7b18c9e34d1793357120f0195a74c80",
+      "title": "GitHub Apps Now Support Trusting Actions Workflows as Credentials",
+      "category": "tech_career",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "title_hash": "0d4f6935b2a55b380ccc0ec69be0c9aecb4bc055",
+      "title": "China Threatens Countermeasures Regarding US AI Chip Export Legislation",
+      "category": "world_major",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2081759/suspension-of-the-list-of-surnames-used-by-the-dalit-community",
+      "title_hash": "6ba22572a32585f0dc12171e770a6b8c79785710",
+      "title": "Government Suspends List of Surnames for Dalit Community",
+      "category": "nepal",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+      "title_hash": "7c0f07ddd9f1d3c15bbeffd7c53e5632c3b5d558",
+      "title": "Eurostar Passengers Affected by Third-Party Data Breach",
+      "category": "tech_career",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch",
+      "title_hash": "a1fdb4a02e9e7424340532b9884342f4606fe659",
+      "title": "Destiny: Rising Mobile Spin-off Announces Closure",
+      "category": "gaming",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2081752/recommendation-to-the-provincial-chief-to-end-the-rainy-season-convention-in-bagmati",
+      "title_hash": "50590d6bce942e2ac77a38f7857228f1c683ec30",
+      "title": "Bagmati Province Recommends Termination of Rainy Season Convention",
+      "category": "nepal",
+      "date_sent": "2026-12-21"
     }
   ]
 }
