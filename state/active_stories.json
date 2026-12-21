@@ -4223,7 +4223,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -4233,7 +4233,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-21T18:42:44+05:45"
+      "updated_at": "2026-12-21T19:24:12+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -13456,7 +13456,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -13466,7 +13466,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-21T18:42:44+05:45"
+      "updated_at": "2026-12-21T19:24:12+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -14408,7 +14408,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -14418,7 +14418,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-21T18:42:44+05:45"
+      "updated_at": "2026-12-21T19:24:12+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -21179,6 +21179,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-21T18:42:44+05:45"
+    },
+    {
+      "event_id": "evt-13ad286f7f11",
+      "event_key": "nic-appointments-2026",
+      "canonical_title": "Hira Bahadur Gharti Magar Appointed Chief Information Commissioner",
+      "category": "nepal",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "english.khabarhub.com/2026/21/580363"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Government of Nepal has appointed Hira Bahadur Gharti Magar as the new Chief Information Commissioner of the National Information Commission. Nawaraj Pandey and Durga Kumari Karki have also been appointed as Information Commissioners to serve alongside him.",
+      "latest_development": "Confirmed: The Government of Nepal has appointed Hira Bahadur Gharti Magar as the new Chief Information Commissioner of the National Information Commission. Nawaraj Pandey and Durga Kumari Karki have also been appointed as Information Commissioners to serve alongside him.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-21",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-21T19:24:12+05:45"
+    },
+    {
+      "event_id": "evt-ed6541e460f4",
+      "event_key": "israel-hamas-90-day-deadline",
+      "canonical_title": "Israel Gives 90-Day Deadline to Disarm Hamas",
+      "category": "world_major",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Israeli Defense Minister Avigdor Liberman has issued a 90-day ultimatum for the 'Board of Peace' to disarm Hamas. If disarmament is not achieved by the deadline, Israel has stated it is prepared to use all available means to intervene.",
+      "latest_development": "Reported: Israeli Defense Minister Avigdor Liberman has issued a 90-day ultimatum for the 'Board of Peace' to disarm Hamas. If disarmament is not achieved by the deadline, Israel has stated it is prepared to use all available means to intervene.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-21",
+      "deadline": "2027-03-21",
+      "effective_date": null,
+      "updated_at": "2026-12-21T19:24:12+05:45"
+    },
+    {
+      "event_id": "evt-9ecdcd105d1c",
+      "event_key": "magic-knight-rayearth-new-anime-second-cour",
+      "canonical_title": "New 'Magic Knight Rayearth' Anime Reveals Supporting Cast and Second Cour Preview",
+      "category": "anime",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "myanimelist.net/news/75076797"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: The official website for the 'Magic Knight Rayearth' television anime has unveiled new details for the upcoming second cour, including a new promotional video, key visual, and theme songs. The new episodes are scheduled to begin airing on January 6, 2027.",
+      "latest_development": "Confirmed: The official website for the 'Magic Knight Rayearth' television anime has unveiled new details for the upcoming second cour, including a new promotional video, key visual, and theme songs. The new episodes are scheduled to begin airing on January 6, 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-21",
+      "deadline": null,
+      "effective_date": "2027-01-06",
+      "updated_at": "2026-12-21T19:24:12+05:45"
+    },
+    {
+      "event_id": "evt-1bb3be67b157",
+      "event_key": "bepicolombo-sunshield-issue",
+      "canonical_title": "BepiColombo Sunshield Attachment Issues Reported",
+      "category": "tech_career",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The European Space Agency's BepiColombo spacecraft is currently experiencing technical issues related to its sunshield attachment mechanism. The mission team is working to address the anomaly.",
+      "latest_development": "Reported: The European Space Agency's BepiColombo spacecraft is currently experiencing technical issues related to its sunshield attachment mechanism. The mission team is working to address the anomaly.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-21",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-21T19:24:12+05:45"
     }
   ],
   "archived": [
