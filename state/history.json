@@ -1,139 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2076041/student-leader-bista-ends-hunger-strike-after-five-point-agreement-with-government",
-      "title_hash": "4d0cecbecd72d518f6dce9c89e37f6e81ca63c29",
-      "title": "Student Leader Bista Ends Hunger Strike Following Five-Point Agreement",
-      "category": "nepal",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways",
-      "title_hash": "611cf3f71d0a3007e82c248ad78bf13927c2202a",
-      "title": "The Witcher 4 Development Details Character Building and Cutscenes",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2076044/t-20-cricket-series-nepal-a-to-play-bahrain-for-the-title",
-      "title_hash": "4c398b33358942c64139bc233c11f725ea1cb2dd",
-      "title": "Nepal and Bahrain 'A' Teams to Meet in Golefu T20 Cricket Final",
-      "category": "nepal",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-      "title_hash": "0fd49e18e96af24ff71c8a3def4baa677419edcd",
-      "title": "Girl Meets Rock! Manga Adaptation Confirms July 2027 TV Anime Premiere",
-      "category": "anime",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-      "title_hash": "8e093e4389b9dc54d14eb23b88b4f39fcc5dc4bb",
-      "title": "Probably Stolen Releases First Major Update Adding Recycling and Mechanics",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/13/579077",
-      "title_hash": "d8ddb7ddd60f641a17bb454ce8fafbfb768e8017",
-      "title": "Opposition Parties Launch Signature Campaign for Parliament Winter Session",
-      "category": "nepal",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-      "title_hash": "19bd4425838786f9666c1e1e4de6f9f73de3ca08",
-      "title": "Woolworths Issues Pre-Christmas Supply Warnings Following Cyber Incidents",
-      "category": "world_major",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/rukum-baglung-roadway-resumes",
-      "title_hash": "f8c3fe6c55500b41e011410ecdfdd77517f7d845",
-      "title": "Mid-Hill Highway Rukum-Baglung Section Fully Reopened After Snowfall Blockage",
-      "category": "local_city",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "title_hash": "d52d5850673246f44c01285755a048c838370a19",
-      "title": "Death Toll Reaches 13 Following Explosives Factory Blast in Serbia",
-      "category": "world_major",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "title_hash": "c4313d557db60b46ba375e24c5469af385500e58",
-      "title": "The Witcher 4 Exceeds One Million Wishlists Within 24 Hours of Reveal",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
-      "title_hash": "518bfb93e05e54fbd5a6e9753a0a6842b3ac997e",
-      "title": "Voyager 1 Restores Communication With Engineers Following Computer Reset",
-      "category": "tech_career",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-      "title_hash": "8c4b68f8ae5c32e599711bcfd76b708f602eabd5",
-      "title": "Phasmophobia Releases Winter Update Reworking Edgefield Road",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours",
-      "title_hash": "c17371579ec76b91ac64419117325f30a1664e88",
-      "title": "EVE Online Suffers Security Breach Compromising Player Identities",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2076533/home-minister-directs-remove-vvip-and-vip-beds-from-bir-hospital",
-      "title_hash": "88d083e0388a4b34971f6ba1cb9920965d831f07",
-      "title": "Home Minister Directs Removal of VVIP and VIP Beds at Bir Hospital",
-      "category": "nepal",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "title_hash": "8e87a576f6a8f964dcac490f30b35f00bdea20fb",
-      "title": "Death Toll Rises to 13 Following Explosive Factory Blast in Serbia",
-      "category": "world_major",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
-      "title_hash": "8be449864404e263cf75993d3aa27afc8c2f6001",
-      "title": "Asato Asato's Yaebuki Kikan Light Novels Receive Manga Adaptation",
-      "category": "anime",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "myanimelist.news/news/75047425",
-      "title_hash": "c88c82e12ee82f764dfaf4ca5f30e7b99d7396dc",
-      "title": "Web Manga Futsuu no Keion-bu Announces TV Anime Adaptation for Summer 2027",
-      "category": "anime",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-      "title_hash": "55a1aab3fc6b2fcb1bc9a07b840771eef3b37e4f",
-      "title": "Eve Online Developer Confirms Data Breach Compromising Player Identities",
-      "category": "gaming",
-      "date_sent": "2026-12-13"
-    },
-    {
-      "url_normalized": "france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
-      "title_hash": "b3f79fdc369bef67cddb82f4091c0a494f8f9703",
-      "title": "Pope Leo XIV Announces First Cardinal Picks Including Paris and New York Archbishops",
-      "category": "world_major",
-      "date_sent": "2026-12-13"
-    },
-    {
       "url_normalized": "onlinekhabar.com/2026/12/2076675/the-schedule-for-stopping-traffic-on-tuin-river-has-been-changed-it-will-be-closed-in-two-phases-from-today",
       "title_hash": "f3f691f3c298ce45c17eb7033acf0718c56bda73",
       "title": "Narayangadh–Muglin road traffic schedule revised",
@@ -1322,6 +1189,55 @@
       "title": "Annual Salary and Meeting Allowances for NRB Governor",
       "category": "bank_local",
       "date_sent": "2026-12-20"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+      "title_hash": "b28e1e16c90e5efec32cbac1e01a3e64df90b026",
+      "title": "Iran tension: Tankers hit by mines in Hormuz Strait",
+      "category": "world_major",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/21/580222",
+      "title_hash": "fe6d210880869bd2ad563efc74d9049bae5053cf",
+      "title": "Nepal Rastra Bank fixes foreign exchange rates for December 21",
+      "category": "bank_local",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/21/580227",
+      "title_hash": "025e479f3134c3d0c7d906f664bf429299326b60",
+      "title": "Dhulikhel-Khawa road section construction continues to disrupt travel",
+      "category": "local_city",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2081177/partial-effect-of-westerly-winds-partly-cloudy-across-the-country-today",
+      "title_hash": "62afe1f153e7fd4fc5500f5aa3b860a6b40e0250",
+      "title": "Partial effect of westerly winds: Partly cloudy across Nepal today",
+      "category": "nepal",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "title_hash": "c32587efb0932c0bc3ada2dceaece990dbe310af",
+      "title": "US Senate passes new chip export controls",
+      "category": "tech_career",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/21/580171",
+      "title_hash": "ee73da18dad293ae62154832f254e601cfb1fbd8",
+      "title": "Opposition parties set to raise Bhote Koshi flood issues in House today",
+      "category": "nepal",
+      "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/21/580236",
+      "title_hash": "7a5a2d0daa0d1df7e2adde4ffae77b2b816d3511",
+      "title": "World Meditation Day observed in Nepal",
+      "category": "nepal",
+      "date_sent": "2026-12-21"
     }
   ]
 }
