@@ -1,181 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2076675/the-schedule-for-stopping-traffic-on-tuin-river-has-been-changed-it-will-be-closed-in-two-phases-from-today",
-      "title_hash": "f3f691f3c298ce45c17eb7033acf0718c56bda73",
-      "title": "Narayangadh–Muglin road traffic schedule revised",
-      "category": "action",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16656",
-      "title_hash": "47b7eb6366f7f10d650ac8181e94ffbf1bb9e8fc",
-      "title": "BSc re-entrance exam results published",
-      "category": "education_tu",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2076667/windstorm-and-snowfall-likely-in-the-mountainous-regions-of-koshi-and-gandaki-fog-in-the-terai-and-valley",
-      "title_hash": "715635b1ea6619ad1114042a9101f45668adba6c",
-      "title": "Weather forecast: fog and potential windstorm",
-      "category": "local_city",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2076670/body-of-lokendra-who-went-missing-after-a-fight-found-in-bheri-river-seven-people-arrested",
-      "title_hash": "f36eafb68e82333e6fe5377d18ae6f5bf2636ed8",
-      "title": "Investigation into disappearance and death of youth in Rukum West",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/capital/kathmandu-records-sharp-drop-in-minimum-temperature",
-      "title_hash": "45575288340eb5ae34238e442d6613b2e529f623",
-      "title": "Kathmandu Temperature Forecast",
-      "category": "local_city",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2076676/explosion-in-serbia-death-toll-reaches-14-more-than-6000-displaced",
-      "title_hash": "ecf99ab3c4b7f87dc669fc690dffaa29bf2353da",
-      "title": "Explosion at Serbian Factory Causes 14 Deaths",
-      "category": "world_major",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-monday-5",
-      "title_hash": "df71cfb41eaacf947b5d4b837eaa059d96733577",
-      "title": "Foreign Exchange Rates Published",
-      "category": "bank_local",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "title_hash": "58edb87fe47fb02a4ae641a3a4f996fcf01ae750",
-      "title": "Former Canadian Prime Minister Paul Martin Dies Aged 88",
-      "category": "world_major",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75052038",
-      "title_hash": "60783b8ee00b458134ee7609fcd7fc058866845d",
-      "title": "Anime Adaptation Announced for 'Exorcist no Kiyoshi-kun'",
-      "category": "anime",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
-      "title_hash": "00f2b7a6bf665b41650f18aa21a1f380a47b1511",
-      "title": "Anime Adaptation Announced for 'Zeikin de Katta Hon'",
-      "category": "anime",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/meta-platforms-face-outage.html",
-      "title_hash": "a0ba5e5339e05a146f614e0fa0f559017c81c73f",
-      "title": "Meta platforms Facebook, Instagram and WhatsApp experience technical service disruptions",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red",
-      "title_hash": "bd806bb6f48ce3a9ae2eb623e1bb6b2c569aa149",
-      "title": "CD Projekt Red and Paramount Pictures partner for live-action Cyberpunk 2077 movie",
-      "category": "gaming",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
-      "title_hash": "08f902cd782432b2b8bd66719f69915767c9fe33",
-      "title": "Red Cat Ramen season 2 anime announces additional cast members for January 2027 premiere",
-      "category": "anime",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
-      "title_hash": "7e3847bdc84e337850807f1e28fd9df1d0090a0e",
-      "title": "TOHO animation announces television anime adaptation for Ultimate Exorcist Kiyoshi manga",
-      "category": "anime",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027",
-      "title_hash": "1a089baaec274f6f117003bbf9b77a8b2af8002e",
-      "title": "Ubisoft announces permanent shutdown of mobile shooter Rainbow Six Mobile in 2027",
-      "category": "gaming",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/health/gandaki-records-3210-hiv-infected-people",
-      "title_hash": "5f97fd6f5c1b97ca18e465f327a9d7a6f9e5659c",
-      "title": "Gandaki Province health authorities record 3,210 living with HIV infection",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "polygon.com/pokemon-horizons-season-4-netflix-2027-release-date",
-      "title_hash": "aa25a3ece11d4c2f21a60f16f0d1cbba1925f6e5",
-      "title": "Netflix schedules Pokémon Horizons season 4 release for February 2027",
-      "category": "gaming",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "tu.edu.np/notices/16666",
-      "title_hash": "d6ed1ac8589a033bbd7cc478b96ebb50dae281e8",
-      "title": "Tribhuvan University Internship Notice",
-      "category": "education_tu",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077200/malaysia-fraud-case-these-are-the-28-people-named-as-defendants",
-      "title_hash": "dbab5e7ee621fdd1c6827e2de8a8c220460b930b",
-      "title": "Defendants Named in Malaysia Fraud Case",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077197/petition-filed-with-the-president-demanding-convening-of-parliament-session",
-      "title_hash": "98508561ca2b376a5eb82a1a5d228ba6b1b42eb9",
-      "title": "Opposition Parties File Petition for Parliament Session",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
-      "title_hash": "1a66f0cd7e2260f449f323a9eb3fbe987962c0e3",
-      "title": "Hollow Knight: Silksong Receives First Update",
-      "category": "gaming",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "polygon.com/path-of-exile-2-steam-players-launch",
-      "title_hash": "668a902fc1c98179c3861557059862297d49f961",
-      "title": "Path of Exile 2 Launch Reaches High Player Count",
-      "category": "gaming",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.nepalpress.com/2026/12/14/kathmandu-metropolis-fines-rs-150-000-against-nc-deuba-faction",
-      "title_hash": "7c5bb81337d5dc841ed5192039c23a8f96354af0",
-      "title": "Kathmandu Metropolis Fines Deuba Faction Rs 150,000",
-      "category": "local_city",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/14/579338",
-      "title_hash": "a431f939c5919bea8d883c711cdf4030537a6400",
-      "title": "NEPSE Index Falls by 14.21 Points",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077192/voting-ends-at-rpp-general-convention-results-to-be-announced-later-today",
-      "title_hash": "e0e0f3e919ad07e53352e8fa4420d27a16f64cea",
-      "title": "RPP General Convention Voting Concludes",
-      "category": "nepal",
-      "date_sent": "2026-12-14"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/15/579398",
       "title_hash": "91fb027c93da90151d1237ccea17db4a24d6ab1a",
       "title": "Kathmandu Temperature Drops Sharply",
@@ -1371,6 +1196,41 @@
       "title": "Hira Bahadur Gharti Magar Appointed Chief Information Commissioner",
       "category": "nepal",
       "date_sent": "2026-12-21"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+      "title_hash": "295c39666a49a331d2672dd64926020e75658002",
+      "title": "China Reports Three Cases of MERS",
+      "category": "world_major",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/22/580398",
+      "title_hash": "3c604f721958e1a3f1d583f4414e9c113baf4825",
+      "title": "Kathmandu Records Chilly Morning Temperature of 5°C",
+      "category": "local_city",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "title_hash": "c01dba9cc8d1922db08cbd865a5c80e44ace4b49",
+      "title": "US House Passes Bill Tightening AI Chip Exports to China",
+      "category": "world_major",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2081946/not-just-passwords-and-otps-you-can-now-verify-your-gmail-account-by-showing-your-face",
+      "title_hash": "ba255dab16eb07925345f23e06b725176f017986",
+      "title": "Google Introduces Face Verification for Gmail Security",
+      "category": "nepal",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75073450",
+      "title_hash": "4c1bd800f2bdf9073d7904f755b3ae28deb893b9",
+      "title": "Tank Chair Anime Season Two Slated for 2027",
+      "category": "anime",
+      "date_sent": "2026-12-22"
     }
   ]
 }
