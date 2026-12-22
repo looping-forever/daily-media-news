@@ -3439,7 +3439,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -3449,7 +3449,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-22T07:23:28+05:45"
+      "updated_at": "2026-12-22T18:41:28+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -12672,7 +12672,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -12682,7 +12682,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-22T07:23:28+05:45"
+      "updated_at": "2026-12-22T18:41:28+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -13624,7 +13624,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -13634,7 +13634,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-22T07:23:28+05:45"
+      "updated_at": "2026-12-22T18:41:28+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -20759,6 +20759,118 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-22T07:23:29+05:45"
+    },
+    {
+      "event_id": "evt-d7192b1f2460",
+      "event_key": "us-congress-passes-ai-chip-export-restrictions",
+      "canonical_title": "US Congress Passes AI Chip Export Restrictions Following Semiconductor Policy Debate",
+      "category": "world_major",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "bbc.co.uk/news/articles/ckq66r34m9z0o"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The US House of Representatives passed the Export Controls Modernization Act, establishing tighter legislative restrictions on artificial intelligence chip exports to foreign markets amid ongoing debates over national security and corporate profits.",
+      "latest_development": "Confirmed: The US House of Representatives passed the Export Controls Modernization Act, establishing tighter legislative restrictions on artificial intelligence chip exports to foreign markets amid ongoing debates over national security and corporate profits.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-22",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-22T18:41:28+05:45"
+    },
+    {
+      "event_id": "evt-b6b0198b9e2b",
+      "event_key": "morang-border-detention-december-2026",
+      "canonical_title": "Armed Police Force Detains Two Foreign Nationals for Unverified Entry Attempt",
+      "category": "nepal",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "english.onlinekhabar.com/bangladeshi-held-immigration-procedures.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Armed Police Force (APF) has detained two Bangladeshi nationals in Morang district for attempting to enter Nepal without completing standard immigration and border clearance procedures.",
+      "latest_development": "Reported: The Armed Police Force (APF) has detained two Bangladeshi nationals in Morang district for attempting to enter Nepal without completing standard immigration and border clearance procedures.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-22",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-22T18:41:28+05:45"
+    },
+    {
+      "event_id": "evt-79dcdd278899",
+      "event_key": "apple-zero-day-patch-december-2026",
+      "canonical_title": "Apple Issues Security Advisory Addressing Mobile Zero-Day Vulnerability",
+      "category": "tech_career",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Apple security teams have addressed an active in-the-wild zero-day exploit affecting iOS devices, with disclosures coordinated alongside research groups like Citizen Lab ahead of the holiday period.",
+      "latest_development": "Reported: Apple security teams have addressed an active in-the-wild zero-day exploit affecting iOS devices, with disclosures coordinated alongside research groups like Citizen Lab ahead of the holiday period.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-22",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-22T18:41:28+05:45"
+    },
+    {
+      "event_id": "evt-c9813a257fcf",
+      "event_key": "not-your-typical-reincarnation-story-anime-adaptation",
+      "canonical_title": "Webtoon 'Not Your Typical Reincarnation Story' Adaptation Announced",
+      "category": "manga_manhwa_manhua",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "myanimelist.net/news/75080522"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Entertainment company Hike has officially announced a television anime adaptation for the webtoon 'Not Your Typical Reincarnation Story', created by Lemon Gaeguri and Ajin.",
+      "latest_development": "Confirmed: Entertainment company Hike has officially announced a television anime adaptation for the webtoon 'Not Your Typical Reincarnation Story', created by Lemon Gaeguri and Ajin.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-22",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-22T18:41:28+05:45"
     }
   ],
   "archived": [

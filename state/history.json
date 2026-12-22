@@ -1259,6 +1259,34 @@
       "title": "Israeli Leadership Acknowledges Mistake in Attack on Nepali UN Peacekeepers in Syria",
       "category": "nepal",
       "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "title_hash": "f74bb3c892d006596c2def53ddf4eb964bf5a59d",
+      "title": "Apple Issues Security Advisory Addressing Mobile Zero-Day Vulnerability",
+      "category": "tech_career",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "title_hash": "ccf5403481f4f558707f31abf2c23394b5d88525",
+      "title": "US Congress Passes AI Chip Export Restrictions Following Semiconductor Policy Debate",
+      "category": "world_major",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75080522",
+      "title_hash": "661ebe0d7c0d8fe7c365612b170f73f94a3d9936",
+      "title": "Webtoon 'Not Your Typical Reincarnation Story' Adaptation Announced",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/bangladeshi-held-immigration-procedures.html",
+      "title_hash": "c4013db5f004bef8958a5a7711b9c55293d7f12d",
+      "title": "Armed Police Force Detains Two Foreign Nationals for Unverified Entry Attempt",
+      "category": "nepal",
+      "date_sent": "2026-12-22"
     }
   ]
 }
