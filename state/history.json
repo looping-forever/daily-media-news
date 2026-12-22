@@ -1287,6 +1287,48 @@
       "title": "Armed Police Force Detains Two Foreign Nationals for Unverified Entry Attempt",
       "category": "nepal",
       "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "title_hash": "1d4640170a460b48c6c376ec472257494f558dd1",
+      "title": "US House passes Export Controls Modernization Act targeting AI chip shipments",
+      "category": "world_major",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+      "title_hash": "f01fe1f16c580dfcba13446ed394a10ea34b7982",
+      "title": "Judge issues arrest warrants in connection with the 2020 Beirut port explosion",
+      "category": "world_major",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2082486/unnatural-price-hike-in-ghee-and-oil-mustard-oil-becomes-80-rupees-more-expensive-in-a-year",
+      "title_hash": "c4a973b25be2c70ae8833b5d77e1ca0e7d37c89e",
+      "title": "Mustard oil and ghee prices record surge over past year in local markets",
+      "category": "local_city",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/english.onlinekhabar.com/ime-partners-with-tranzmit.html",
+      "title_hash": "d38cfafdcfcbd33ca868f078dbe2ab87e20308d5",
+      "title": "IME partners with Tranzmit to expand cross-border remittance services",
+      "category": "bank_local",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/politics/house-of-representatives-meeting-scheduled-for-wednesday",
+      "title_hash": "66ce7dd9a28f689bfcdeeadcb3e766958249c69d",
+      "title": "Special session of the House of Representatives scheduled to convene on Wednesday",
+      "category": "nepal",
+      "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/22/580531",
+      "title_hash": "6577d8d5939bea175c0e6d0e561b03890d1cec25",
+      "title": "Armed Police Force detains two Bangladeshi nationals for unauthorized entry",
+      "category": "nepal",
+      "date_sent": "2026-12-22"
     }
   ]
 }
