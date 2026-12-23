@@ -1,132 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "english.khabarhub.com/2026/15/579398",
-      "title_hash": "91fb027c93da90151d1237ccea17db4a24d6ab1a",
-      "title": "Kathmandu Temperature Drops Sharply",
-      "category": "local_city",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/15/579394",
-      "title_hash": "25bc248a85f820aafb4a7568075b5e2d4ca5e7a7",
-      "title": "NRB Fixes Daily Foreign Exchange Rates",
-      "category": "bank_local",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077374/light-rain-snowfall-and-windstorm-likely-in-the-mountainous-regions-of-koshi-and-gandaki",
-      "title_hash": "36196e9160926318fe35c22d6fde2a7ac343c183",
-      "title": "Winter Forecast: Light Rain and Snowfall Expected",
-      "category": "local_city",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/15/579388",
-      "title_hash": "b28f4c9cfd9eff2144ba4fd1413a497bf7c89559",
-      "title": "Aaha Rara Pokhara Gold Cup Schedule Announced",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/president-summon-house-of-representatives.html",
-      "title_hash": "6e23b133a1d1c6e38cde70c7e2bf904cc88da7ce",
-      "title": "President Paudel Summons Parliament Session for December 23",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-      "title_hash": "2b110a67da8e5576feb47e299b4fe8d6d96443ce",
-      "title": "Neuralwatt Claims Doubled Inference Capacity",
-      "category": "tech_career",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "title_hash": "e8ed3833b3475a654da67c5c954c8b6988579cd3",
-      "title": "UK PM Warns of Impending AI Incident",
-      "category": "tech_career",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75058168",
-      "title_hash": "9e41d0d211a76a8db3de04a117f3314e687aa0ee",
-      "title": "Digimon Crest Anime Adaptation Announced for Spring 2027",
-      "category": "anime",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
-      "title_hash": "4139b4e9724223f2a9341d18526229542f556c04",
-      "title": "Heavily Armed High School Girls TV Anime Debuts April 2027",
-      "category": "anime",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-      "title_hash": "62b68cc44a5c7fa46c5ab7b1d01c248e8e0a3189",
-      "title": "CMA Orders WhatsApp to Open Access to Rival AI Agents",
-      "category": "tech_career",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
-      "title_hash": "d47f557650c0f0663bf549798dd24eb31ad22d1c",
-      "title": "Claude Launches Custom Mobile Widgets",
-      "category": "tech_career",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
-      "title_hash": "9e22d50e8a50b397b62e5f042c29963984e931aa",
-      "title": "Necromancer Isekai Anime Teaser Released",
-      "category": "anime",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
-      "title_hash": "1831098dd7027b90e5b27f16efbbdaf8d2b3947b",
-      "title": "World of Warcraft Producer Ends 8-Week Patch Cycle",
-      "category": "gaming",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "title_hash": "e2b02a03147e2bd723727381d81b77b00ff1af84",
-      "title": "Sainsbury’s customer data accessed in cyber-attack",
-      "category": "world_major",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077925/indian-national-arrested-with-rs-1-585-million-from-unknown-source",
-      "title_hash": "4e7b43aa68c8d0239da0c4b468efc0d6efce35f9",
-      "title": "Indian national arrested in Janakpur with Rs 1.585 million in undeclared cash",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2077911/lingden-becomes-stronger-with-second-victory",
-      "title_hash": "898026d285ac2d8df2ce4a245fe0abd3837891b8",
-      "title": "Rajendra Lingden re-elected as RPP chairman",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/2195-landless-families-in-jhapa-receive-land-ownership-certificates-after-35-years",
-      "title_hash": "184971ebed17cb8aaee53f1e6d1ef15c90523a94",
-      "title": "Landless families in Jhapa receive land ownership certificates",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/15/579502",
-      "title_hash": "e26aefd5592e9731a8146b8548df3fdfd3b0c47f",
-      "title": "President Paudel emphasizes Inter-Parliamentary Forum",
-      "category": "nepal",
-      "date_sent": "2026-12-15"
-    },
-    {
       "url_normalized": "portal.tu.edu.np/downloads/_2026_12_14_15_34_35.pdf",
       "title_hash": "63f9913671254d5d5821eb98a658357e7b0a90b9",
       "title": "Tribhuvan University Internship Regulations 2078",
@@ -1329,6 +1203,76 @@
       "title": "Armed Police Force detains two Bangladeshi nationals for unauthorized entry",
       "category": "nepal",
       "date_sent": "2026-12-22"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+      "title_hash": "78d3eea58d8ff8468dc5207f364f1b39b0e4fd41",
+      "title": "Russian Strikes on Kyiv and Zaporizhzhia Result in Casualties Ahead of Proposed Ceasefire",
+      "category": "world_major",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/580562",
+      "title_hash": "1d73ec8e548ad4f42fa81d525eb046ff4e4e2396",
+      "title": "Nepal Rastra Bank Sets US Dollar Buying Rate at Rs 148.17",
+      "category": "bank_local",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "news.ycombinator.com/item",
+      "title_hash": "7470cb078116875eb7310a26385429afb770e2e0",
+      "title": "Cloudflare Alters Responsible AI Policy Regarding LLM Training Data",
+      "category": "tech_career",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2082609/discussions-at-the-ministry-of-education-today-to-resolve-the-intern-doctors-subsistence-allowance-dispute-to-be-broadcast-live",
+      "title_hash": "69524f01205e22d1c7b81b3b1d7c62719f834b6c",
+      "title": "Ministry of Education Holds Live-Streamed Discussion to Resolve Intern Doctors' Allowance Dispute",
+      "category": "nepal",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "title_hash": "ac3fb99507d7144bb33079dcba4a5a4cab5d09aa",
+      "title": "President Trump States No Immediate Plans for New Strikes on Iran Following Meeting with Gadi Eisenkot",
+      "category": "world_major",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/23/580557",
+      "title_hash": "c058cc79f2d9486c86d2ea26347f16f48f97d8c5",
+      "title": "Siddharthanagar Municipality Distributes Land Ownership Certificates to 160 Local Residents",
+      "category": "local_city",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+      "title_hash": "a3c4699fcb59156e16201acc81cc46de15589e0a",
+      "title": "Yaiba: Samurai Legend Season 2 Anime Schedules Hulu and Netflix Streaming Premieres",
+      "category": "anime",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/23/580525",
+      "title_hash": "2d259e10295ffc69c30d54a3c1b2f2c9ac295745",
+      "title": "President Ram Chandra Paudel Summons Special Session of House of Representatives",
+      "category": "nepal",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "title_hash": "5faa7cfb41c08a6d02cc90bf65eac0e30e8f611a",
+      "title": "Haruto Shiota Launches Kōkyū no Chōki Historical Fantasy Manga Series",
+      "category": "anime",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "title_hash": "b8d4ae73f3b2f3c1c3cab6fd58d7a2bd8628a615",
+      "title": "Steam Updates Rules for Third-Party Events and Next Fest Alternatives",
+      "category": "gaming",
+      "date_sent": "2026-12-23"
     }
   ]
 }
