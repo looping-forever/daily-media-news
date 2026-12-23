@@ -1301,6 +1301,34 @@
       "title": "Federal Parliament Convenes Special Session Featuring Committee Hearings",
       "category": "nepal",
       "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16819",
+      "title_hash": "fe6cbcebb9669292aa3c9f6da8112ece9455cf89",
+      "title": "Tribhuvan University Exam Center Notice for B.Sc. CSIT VIII Semester",
+      "category": "education_tu",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16816",
+      "title_hash": "60c0750fcb5859108d7c28cb6a02bc460d45d5fe",
+      "title": "B.Sc. CSIT I Semester Re-Totaling Results Published",
+      "category": "education_tu",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cqgkk722013zo",
+      "title_hash": "a924ee6bbca28245effdd271a4c45c97caea4d93",
+      "title": "Russian Strikes Cut Power to Thousands in Ukraine",
+      "category": "world_major",
+      "date_sent": "2026-12-23"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2083243/poverty-alleviation-fund-corruption-case-after-10-and-a-half-years-supreme-court-acquits-all-accused",
+      "title_hash": "005db59a1c54b4153084f44aebd3e78217dd477e",
+      "title": "Supreme Court Acquits All Accused in Poverty Alleviation Fund Corruption Case",
+      "category": "nepal",
+      "date_sent": "2026-12-23"
     }
   ]
 }

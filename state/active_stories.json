@@ -3019,7 +3019,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -3029,7 +3029,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-23T07:21:31+05:45"
+      "updated_at": "2026-12-23T18:46:21+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -12252,7 +12252,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -12262,7 +12262,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-23T07:21:31+05:45"
+      "updated_at": "2026-12-23T18:46:21+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -13204,7 +13204,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -13214,7 +13214,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-23T07:21:31+05:45"
+      "updated_at": "2026-12-23T18:46:21+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -21011,6 +21011,118 @@
       "deadline": null,
       "effective_date": "2026-12-23",
       "updated_at": "2026-12-23T07:21:31+05:45"
+    },
+    {
+      "event_id": "evt-3b1172cb6f72",
+      "event_key": "tu-csit-viii-sem-exam-centers",
+      "canonical_title": "Tribhuvan University Exam Center Notice for B.Sc. CSIT VIII Semester",
+      "category": "education_tu",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "importance": 0,
+      "personal_relevance": 10,
+      "sources": [
+        "iost.tu.edu.np/notices/16819"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Institute of Science and Technology (IOST) has officially published the examination center notice for the upcoming B.Sc. CSIT VIII Semester (2079 batch) examinations.",
+      "latest_development": "Confirmed: The Institute of Science and Technology (IOST) has officially published the examination center notice for the upcoming B.Sc. CSIT VIII Semester (2079 batch) examinations.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-23",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-23T18:46:21+05:45"
+    },
+    {
+      "event_id": "evt-e19c10e10a72",
+      "event_key": "tu-csit-i-sem-retotaling-results",
+      "canonical_title": "B.Sc. CSIT I Semester Re-Totaling Results Published",
+      "category": "education_tu",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "iost.tu.edu.np/notices/16816"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Tribhuvan University's Institute of Science and Technology has released the re-totaling results for the B.Sc. CSIT I Semester (2082 batch) exams.",
+      "latest_development": "Confirmed: Tribhuvan University's Institute of Science and Technology has released the re-totaling results for the B.Sc. CSIT I Semester (2082 batch) exams.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-23",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-23T18:46:21+05:45"
+    },
+    {
+      "event_id": "evt-2ed8bfde6016",
+      "event_key": "nepal-poverty-fund-sc-verdict",
+      "canonical_title": "Supreme Court Acquits All Accused in Poverty Alleviation Fund Corruption Case",
+      "category": "nepal",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "onlinekhabar.com/2026/12/2083243/poverty-alleviation-fund-corruption-case-after-10-and-a-half-years-supreme-court-acquits-all-accused"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: After a legal process lasting over 10 and a half years, the Supreme Court has acquitted all individuals accused of misusing funds allocated for poverty alleviation, rejecting the Commission for the Investigation of Abuse of Authority's (CIAA) claim of over 4.34 crore rupees in embezzlement.",
+      "latest_development": "Reported: After a legal process lasting over 10 and a half years, the Supreme Court has acquitted all individuals accused of misusing funds allocated for poverty alleviation, rejecting the Commission for the Investigation of Abuse of Authority's (CIAA) claim of over 4.34 crore rupees in embezzlement.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-23",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-23T18:46:21+05:45"
+    },
+    {
+      "event_id": "evt-f5570e22ef2f",
+      "event_key": "russia-ukraine-dec2026-strikes",
+      "canonical_title": "Russian Strikes Cut Power to Thousands in Ukraine",
+      "category": "world_major",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "bbc.co.uk/news/articles/cqgkk722013zo"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Russian forces launched sustained strikes against Kyiv and Zaporizhzhia, resulting in at least 10 deaths, including a mother and her two children in Zaporizhzhia, and causing widespread power outages.",
+      "latest_development": "Reported: Russian forces launched sustained strikes against Kyiv and Zaporizhzhia, resulting in at least 10 deaths, including a mother and her two children in Zaporizhzhia, and causing widespread power outages.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-23",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-23T18:46:21+05:45"
     }
   ],
   "archived": [
