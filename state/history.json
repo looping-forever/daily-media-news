@@ -1175,6 +1175,48 @@
       "title": "US State Department Revokes Visas of 20 Guatemalan Politicians",
       "category": "world_major",
       "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/business/nepal-news-evening-economic-brief-december-24-2026",
+      "title_hash": "cd3599dc6179bac9853c45d40a85989eaa0b9a05",
+      "title": "Revenue Counters to Remain Open During Public Holidays",
+      "category": "nepal",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "title_hash": "805b18705105920823635adb9975e206a380eea7",
+      "title": "SpaceX Restricts Satellite Speeds in Ukraine Conflict",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+      "title_hash": "e9acc2c6ebd5ec5eb304aa67244a4a5cad04d315",
+      "title": "Oracle Ends Support for Most Solaris Versions",
+      "category": "tech_career",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "title_hash": "366fcbd778dc8a5c76686e733e12fe39d5e36048",
+      "title": "Capcom Attributes Success to Quality Assurance Focus",
+      "category": "gaming",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75089974",
+      "title_hash": "6dc922617b946690c982d4d01ba1ec3b861be452",
+      "title": "New Cast Announced for 'Isekai Munchkin' Anime",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
+      "title_hash": "1c42384983237cf705680d971f891c63fad2861b",
+      "title": "Arcanadea Anime Releases Main Trailer",
+      "category": "anime",
+      "date_sent": "2026-12-24"
     }
   ]
 }
