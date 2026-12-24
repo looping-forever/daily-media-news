@@ -1140,6 +1140,41 @@
       "title": "US and China Agree to Extend Trade Truce Until July",
       "category": "world_major",
       "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16818",
+      "title_hash": "52f0a8788b26193f89673ad842549d426fddbe85",
+      "title": "Tribhuvan University Issues BIT VIII Semester Exam Center Notice",
+      "category": "education_tu",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16817",
+      "title_hash": "e3f83d32d30222cf4cc8f2b17bdfffef140f8c76",
+      "title": "Tribhuvan University Releases M.Sc. IV Semester Exam Schedule",
+      "category": "education_tu",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/24/580757",
+      "title_hash": "aa3fdca55d6be41c490db7455c52c9efd89ee73c",
+      "title": "Police Submit Inam Sapkota Investigation Report to District Attorney",
+      "category": "nepal",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+      "title_hash": "63e96c30b02c8bd6e0b6e016134b4091304825cd",
+      "title": "US Federal Judge Blocks Bid to Expel Somali Refugees",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+      "title_hash": "3ff7ef33c4cc0ddeeade5de07a788e9f640c71e5",
+      "title": "US State Department Revokes Visas of 20 Guatemalan Politicians",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
     }
   ]
 }

@@ -208,8 +208,8 @@
     "2026-12-24": {
       "morning": {
         "built_at": "2026-12-24T01:00:24Z",
-        "source_health_state": "ok",
-        "story_count": 7
+        "source_health_state": "degraded",
+        "story_count": 5
       }
     }
   },
