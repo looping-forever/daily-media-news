@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-20T08:46:08Z",
+    "at": "2026-12-24T03:39:51Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal and Syria call for UN probe into strike killing four peacekeepers — check this now",
+    "title": "🚨 CRITICAL: Nepal declares another 541 dead in August mudslide - China.org.cn — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-20T08:46:08Z",
+    "at": "2026-12-24T03:39:51Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal and Syria call for UN probe into strike killing four peacekeepers — check this now",
+    "title": "🚨 CRITICAL: Nepal declares another 541 dead in August mudslide - China.org.cn — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-24T03:39:51Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Nepal declares another 541 dead in August mudslide - China.org.cn — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-20T08:46:08Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: Nepal Declares 3,915 Missing Flood Victims Dead, Toll Rises to 5,379 - https://www.busines — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-12-03T09:45:49Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Nepal Declares 3,915 Missing Persons Dead 99 Days After Devastating Floods - news.sbs.co.k — check this now",
       "label": "CRITICAL"
     }
   ]

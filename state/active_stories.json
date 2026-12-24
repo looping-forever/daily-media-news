@@ -21011,6 +21011,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-24T07:21:53+05:45"
+    },
+    {
+      "event_id": "evt-ed4df1233329",
+      "event_key": null,
+      "canonical_title": "Nepal declares another 541 dead in August mudslide - China.org.cn",
+      "category": "local_city",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmiakfvx3lxte5sejdkc01omgw5bjr5afnjt2jloxhodgdazmrxyxpcoxlnaxn1qnzln01jri0yrghkswnfmk9ttmfvavzxcm9jvkznu19gltdyafbauxfksfjrtkvus2xoukxzovfob1jfcue"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-24T09:24:51+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-24T09:24:51+05:45",
+      "alert_anchor": "Nepal declares another 541 dead in August mudslide - China.org.cn",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
