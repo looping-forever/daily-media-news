@@ -1,5 +1,11 @@
 {
   "models": {
+    "gemini-key2/gemini-3.1-flash-lite": {
+      "hits": 1,
+      "last_hit": "2026-12-24T01:36:29.753078+00:00",
+      "reason": "quota_exhausted",
+      "until": "2026-12-24T07:36:29.753078+00:00"
+    },
     "gemini/gemini-3.1-flash-lite": {
       "hits": 1,
       "last_hit": "2026-12-24T00:57:04.370518+00:00",
