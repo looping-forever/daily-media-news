@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-24T03:39:51Z",
+    "at": "2026-12-24T04:30:55Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal declares another 541 dead in August mudslide - China.org.cn — check this now",
+    "title": "🚨 CRITICAL: Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-24T03:39:51Z",
+    "at": "2026-12-24T04:30:55Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal declares another 541 dead in August mudslide - China.org.cn — check this now",
+    "title": "🚨 CRITICAL: Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-24T04:30:55Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-24T03:39:51Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared de — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-12-03T10:36:59Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Nepal Declares 3,915 Missing Flood Victims Dead, Toll Rises to 5,379 - https://www.busines — check this now",
       "label": "CRITICAL"
     }
   ]

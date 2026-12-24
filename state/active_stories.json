@@ -21042,6 +21042,37 @@
       "alert_anchor": "Nepal declares another 541 dead in August mudslide - China.org.cn",
       "last_confidence": "HIGH",
       "detection_source": "google-news"
+    },
+    {
+      "event_id": "evt-ef7967068d3a",
+      "event_key": null,
+      "canonical_title": "Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews.com",
+      "category": "local_city",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmiuafbvv95cuxnohfireqwzm9kdey5nndteu8xu3jhzentue9kyk9ooethb2zidtzirjjneloxdm9ln0qxbgxjmvvmvvizbc0zn2rvchdnblfxajjgufpxmdvsednote5ycdfymffyadbmm3zdslroytatzwrtclm5d05vq2rkrnpvvi16chjnwlm5twlryujnbnnuttdhy1g2wjzqykm5b3czeggyuunqn01oegjxany1z1yyvwtxwkrn"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-24T10:15:55+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-24T10:15:55+05:45",
+      "alert_anchor": "Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews.com",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
