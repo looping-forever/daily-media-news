@@ -1217,6 +1217,55 @@
       "title": "Arcanadea Anime Releases Main Trailer",
       "category": "anime",
       "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "title_hash": "2a0370002530ea4616a27e1bd0c3097efd80d550",
+      "title": "Popular ROM Website Affected by Malware Attack",
+      "category": "gaming",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084031/4-gorkhapatra-journalists-suspended-after-misprinting-name-of-nepali-soldier-killed-in-syria",
+      "title_hash": "832053358ffd0bf06128546d71a1cde95e7dde44",
+      "title": "Four Gorkhapatra Journalists Suspended Following Misprint Incident",
+      "category": "nepal",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+      "title_hash": "6388c6a79afd5ea194c26c1126d1e3bc8cc6043e",
+      "title": "Security Tightened in Bangladesh Amid Exiled Leader's Return Threats",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/c84gg2pgvzgzo",
+      "title_hash": "36574c35c9a732d1053ac01deba4a8a4f97ed2de",
+      "title": "Death Toll Rises in Peru Following Landslide",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "title_hash": "a5ee83343fe4451183e519d2b7ab38d2732ac871",
+      "title": "Trump Administration Proposes Reversal of Methane Rules",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cmvggevxrdzno",
+      "title_hash": "a6692dc94ec62f0dcfa1f6261d1a02bdee088730",
+      "title": "Ukraine and Allies Seek Ceasefire Extension",
+      "category": "world_major",
+      "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/24/580880",
+      "title_hash": "22fa72c1bb9114da0ae39233f9eb3102bd98feb4",
+      "title": "KMC Releases Educational Video Promoting Newar Culture",
+      "category": "nepal",
+      "date_sent": "2026-12-24"
     }
   ]
 }
