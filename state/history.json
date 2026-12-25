@@ -1294,6 +1294,48 @@
       "title": "Temkemaiyung Offers Kiwi Farming Grants",
       "category": "nepal",
       "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/nepalis-to-be-able-to-make-qr-payments-in-india-from-january-1.html",
+      "title_hash": "cd87095aa4f77a9d0cab5b697aa0582524ffbf45",
+      "title": "UPDATE: Nepal-India QR Payment Service Launching January 1",
+      "category": "bank_local",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084595/trump-addresses-congress-says-he-will-sign-bill-banning-exports-of-cutting-edge-ai-chips",
+      "title_hash": "6d54f6855c08aa31565eac82bd968dfd98384e75",
+      "title": "US President Signals Intent to Sign Bill Restricting AI Chip Exports",
+      "category": "world_major",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/25/580982",
+      "title_hash": "75730ad9eb887e6912226f699981ce4035e2347f",
+      "title": "Police Arrest 41 Foreign Nationals in Kathmandu Online Fraud Investigation",
+      "category": "local_city",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "phoronix.com/news/distrobox-2.0-released",
+      "title_hash": "8ade1daff650ee42c595b97499bd5586f91c9281",
+      "title": "Distrobox 2.0.0 Released with Go Rewrite",
+      "category": "tech_career",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/home-minister-sudan-gurung-visits-pokhara-for-tamu-lhosar.html",
+      "title_hash": "f37f6f8ed9f14c71f8dbdd85a665eadc343dfef9",
+      "title": "Home Minister Visits Pokhara for Tamu Lhosar Celebrations",
+      "category": "local_city",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75089757",
+      "title_hash": "5fc2fe1226c45ce360cf16e0fe7a581dc16c6fbe",
+      "title": "Additional Cast and Teaser Promo Released for 'Ma no Mono-tachi wa Kuwadateru' Anime",
+      "category": "anime",
+      "date_sent": "2026-12-25"
     }
   ]
 }
