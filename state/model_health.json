@@ -151,13 +151,13 @@
       "last_ok_at": 1798183685.8693206
     },
     "gemini-key2/gemini-3.1-flash-lite": {
-      "success": 60,
+      "success": 61,
       "timeout": 7,
       "transport": 0,
       "garbage": 3,
       "quota_notice": 0,
       "consecutive_failures": 0,
-      "last_ok_at": 1798074985.382754,
+      "last_ok_at": 1798209251.1071887,
       "last_failure": "timeout",
       "last_fail_at": 1797921206.177351
     },
