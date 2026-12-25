@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-24T04:30:55Z",
+    "at": "2026-12-25T09:21:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews — check this now",
+    "title": "🚨 CRITICAL: Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-24T04:30:55Z",
+    "at": "2026-12-25T09:21:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan - Nepalnews — check this now",
+    "title": "🚨 CRITICAL: Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-25T09:21:52Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-24T04:30:55Z",
       "ok": true,
@@ -87,14 +95,6 @@
       "channel": "ntfy",
       "note": "ntfy:delivered",
       "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
-      "label": "CRITICAL"
-    },
-    {
-      "at": "2026-12-04T09:15:51Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Fahmi: PM Anwar orders death certificates to be fast-tracked for 54 Malaysians declared de — check this now",
       "label": "CRITICAL"
     }
   ]

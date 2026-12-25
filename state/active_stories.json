@@ -20902,6 +20902,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-25T07:21:53+05:45"
+    },
+    {
+      "event_id": "evt-9affc899415f",
+      "event_key": null,
+      "canonical_title": "Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai",
+      "category": "local_city",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmikwfbvv95cuxocgzvmhporjrvz0jhq19yttjjww1mog5vm01tsnlsvw5zdzv5nehqsurxlv9yzgxcr2rxynj4s1batfpluxjfsznqc3p3nfl6rezmd2q5mg5mvujmcwhyvnljwfbjwgthsmjslu4xtxd6aupkavvxou5ivhzenjvlnnntetvfzup5rvljatq1bv9icgm"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-25T15:06:52+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-25T15:06:52+05:45",
+      "alert_anchor": "Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
