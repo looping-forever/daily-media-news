@@ -1,62 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2078796/4-nepali-peacekeepers-killed-12-injured-in-israeli-military-attack-in-syria",
-      "title_hash": "b34bab85e0fbc6f0be01a9850208ef6ac9512d8f",
-      "title": "Four Nepali Peacekeepers Killed in Syria Attack",
-      "category": "nepal",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/17/579652",
-      "title_hash": "1f1851c3bffa089b80f41dce58a54de064fba385",
-      "title": "Foreign Currency Exchange Rates",
-      "category": "nepal",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/17/579656",
-      "title_hash": "f6129d71db97540609b96abc5b7d8cd15e6d5088",
-      "title": "Temperature Increase in Kathmandu Valley",
-      "category": "nepal",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2078767/electricity-wires-are-being-buried-underground-in-janakpurdham",
-      "title_hash": "26c870a243ba9194813a123dc0e93e01d673c3d6",
-      "title": "Underground Electricity Wire Project in Janakpurdham",
-      "category": "local_city",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
-      "title_hash": "fb8c78d62b32117ccbd0e373bcb6f9ae5a0c65f6",
-      "title": "Russian Strikes Kill Eight in Ukraine Amid New EU Sanctions",
-      "category": "world_major",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2079390/gang-of-people-who-choked-on-chains-in-vehicles-arrested",
-      "title_hash": "80b863ce48cebdbbb8e4d3b44a4e83266ea144ba",
-      "title": "Nepal Police Arrest Gang Involved in Chain-Snatching on Public Transport",
-      "category": "local_city",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "animeuknews.net/2026/12/crunchyroll-announce-the-title-of-makoto-shinkais-next-feature-film-window-between-us",
-      "title_hash": "111530926e36e15430986ea9385209c767a2a9d2",
-      "title": "New Makoto Shinkai Anime Film Titled 'Window Between Us' Announced for 2027",
-      "category": "anime",
-      "date_sent": "2026-12-17"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2079353/both-nepal-telecom-and-ncell-are-reluctant-to-invest-in-5g",
-      "title_hash": "69fe89598f0cbffc95696ae524eb410c11096d17",
-      "title": "Telecom Sector Hesitant to Invest in 5G Infrastructure",
-      "category": "nepal",
-      "date_sent": "2026-12-17"
-    },
-    {
       "url_normalized": "theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "title_hash": "809c344553e33e7371d64aacad4a72e808505197",
       "title": "Cisco Discloses Critical 10.0-Rated Firewall Vulnerability",
@@ -1266,6 +1210,48 @@
       "title": "KMC Releases Educational Video Promoting Newar Culture",
       "category": "nepal",
       "date_sent": "2026-12-24"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084146/impact-of-western-low-pressure-system-possibility-of-rain-and-snowfall-in-three-provinces",
+      "title_hash": "cb66a6c769d64a362ea45dcbdf87770e2c4a2ae0",
+      "title": "Department Forecasts Western Low-Pressure Impact With Rain and Snowfall",
+      "category": "local_city",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "matrix.org/blog/2026/12/24/metadata-private-matrix",
+      "title_hash": "bc83da4591bcb48386e6fb5a6f7b66006ed86016",
+      "title": "Matrix Project Demonstrates 100 Percent Metadata Private Messaging Architecture",
+      "category": "tech_career",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/25/580896",
+      "title_hash": "f98756e2cdaa9ec736c810763fefb3c6a55e86dd",
+      "title": "Nepal Rastra Bank Publishes Foreign Currency Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084148/christmas-day-being-celebrated-across-the-country-today-is-a-public-holiday",
+      "title_hash": "cabd1e9e08503ec0fa3b798f4c992c78025a6d12",
+      "title": "Nepal Celebrates Christmas Day Public Holiday with Cultural Observances",
+      "category": "nepal",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084141/700-tourism-infrastructure-construction-programs-planned-in-kavre-this-year",
+      "title_hash": "ad0d5106bfba7e3bd6dbc3f4fa421ca7a7f890cc",
+      "title": "Bagmati Province Launches 700 Tourism Infrastructure Programs in [redacted] and Districts",
+      "category": "nepal",
+      "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75087665",
+      "title_hash": "5f98bf6f1794548153348c9fb1be76e223665a16",
+      "title": "Good Smile Company Announces Second Installment of Gattai-shin Series for 2027",
+      "category": "anime",
+      "date_sent": "2026-12-25"
     }
   ]
 }
