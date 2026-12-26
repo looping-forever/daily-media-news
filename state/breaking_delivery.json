@@ -1,22 +1,30 @@
 {
   "schema_version": 1,
   "last_delivery": {
-    "at": "2026-12-25T09:21:52Z",
+    "at": "2026-12-26T18:33:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai — check this now",
+    "title": "🚨 CRITICAL: Extraordinary response after 34 Aussies killed - Adelaide Now — check this now",
     "label": "CRITICAL"
   },
   "last_attempt": {
-    "at": "2026-12-25T09:21:52Z",
+    "at": "2026-12-26T18:33:52Z",
     "ok": true,
     "channel": "ntfy",
     "note": "ntfy:delivered",
-    "title": "🚨 CRITICAL: Nepal raises August flood toll to 4,568 as 541 more are declared dead - MLQ.ai — check this now",
+    "title": "🚨 CRITICAL: Extraordinary response after 34 Aussies killed - Adelaide Now — check this now",
     "label": "CRITICAL"
   },
   "history": [
+    {
+      "at": "2026-12-26T18:33:52Z",
+      "ok": true,
+      "channel": "ntfy",
+      "note": "ntfy:delivered",
+      "title": "🚨 CRITICAL: Extraordinary response after 34 Aussies killed - Adelaide Now — check this now",
+      "label": "CRITICAL"
+    },
     {
       "at": "2026-12-25T09:21:52Z",
       "ok": true,
@@ -88,14 +96,6 @@
       "note": "ntfy:delivered",
       "title": "🚨 Breaking: Nearly 4,000 missing in Nepal floods declared dead",
       "label": ""
-    },
-    {
-      "at": "2026-12-07T00:15:52Z",
-      "ok": true,
-      "channel": "ntfy",
-      "note": "ntfy:delivered",
-      "title": "🚨 CRITICAL: Nepal flood survivors seethe as aid lags 100 days after thousands killed - WTOP News — check this now",
-      "label": "CRITICAL"
     }
   ]
 }

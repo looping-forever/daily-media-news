@@ -21462,6 +21462,37 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2026-12-26T19:22:55+05:45"
+    },
+    {
+      "event_id": "evt-c882ddafafbf",
+      "event_key": null,
+      "canonical_title": "Extraordinary response after 34 Aussies killed - Adelaide Now",
+      "category": "local_city",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 0,
+      "sources": [
+        "news.google.com/rss/articles/cbmi-gfbvv95cuxqzzq2mffbzwxpwdbyvk45ywmza1fnwwpybjrxduf2d0fwy3j5sxpdswz2t2tyeljmcg9ndc1kmzfeug9fnfrkdnlxv2vmcgo5blhtdw5fs2hmmhbwvtrpzfb0vk93thhlbuj1ow4wwnznazm1ef82tlhtczyxejaywe9vau93bhrhzffyuksycfvwmi1zvvrfzxhibnj3vnh5txqtmmhyqwjmbxrwrtlllvvlnuhxduziwmjycgtowdfqrmppbjrrmjljcldqdv9nqxzrc2f2rfrvtmywq1zsu2hmq3fsng5ptnlitg8yy09tq1jsthrymvnr"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "",
+      "latest_development": "",
+      "alerted": true,
+      "alert_count": 1,
+      "last_alerted": "2026-12-27T00:18:52+05:45",
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-27T00:18:52+05:45",
+      "alert_anchor": "Extraordinary response after 34 Aussies killed - Adelaide Now",
+      "last_confidence": "HIGH",
+      "detection_source": "google-news"
     }
   ],
   "archived": [
