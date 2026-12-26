@@ -1,202 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-      "title_hash": "809c344553e33e7371d64aacad4a72e808505197",
-      "title": "Cisco Discloses Critical 10.0-Rated Firewall Vulnerability",
-      "category": "tech_career",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/18/579821",
-      "title_hash": "88fb0bcd836ad5398a59091c8254d0c775f77322",
-      "title": "Nepal Rastra Bank Publishes Foreign Exchange Rates for Friday",
-      "category": "bank_local",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2079565/light-rain-and-snowfall-likely-in-the-mountainous-region-of-koshi-winds-possible-in-the-high-hills-and-mountains",
-      "title_hash": "653cadc9a59502dc5680b7dd6051756744efb54d",
-      "title": "Department Forecasts Light Rain and Snowfall in Mountainous Region of Koshi",
-      "category": "local_city",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2079569/construction-of-dandakhet-rahughat-transmission-line-in-final-stage",
-      "title_hash": "d8dc2c39f12f11a31494ff386b980337826cbce5",
-      "title": "Dandakhet-Rahughat Transmission Line Enters Final Stage of Construction",
-      "category": "local_city",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75063464",
-      "title_hash": "c8450c935563c555e7d7b6d37659c5d73733aaf3",
-      "title": "Makoto Shinkai Announces Mado Anime Movie for 2027",
-      "category": "anime",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75064057",
-      "title_hash": "de8554fb1818c44097a447a1e54f2b2d6282527b",
-      "title": "Monogatari Series Wazamonogatari Anime Reveals Production Staff and Opening Theme",
-      "category": "anime",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75063997",
-      "title_hash": "c6bea98d0de0944b4f19431fb09d59589874a34b",
-      "title": "Chiyu Mahou no Machigatta Tsukaikata Season 2 Reveals New Cast and Teaser Promo",
-      "category": "anime",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2079576/the-identities-of-all-four-nepali-peacekeepers-killed-in-syria-have-been-revealed",
-      "title_hash": "696dc216b21f593bb5c3ff067375f859bbfdeeee",
-      "title": "Identities of four Nepali peacekeepers killed in Syria confirmed",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/weather/rain-and-snow-likely-in-koshi-windstorms-expected-in-three-provinces",
-      "title_hash": "71191c77673f8e509c75ce142448b79bffec4add",
-      "title": "Weather Forecast: Foggy conditions expected",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "title_hash": "58d7a2d61a4ba1d5fd606e4445735ad86b369c9b",
-      "title": "GitHub Copilot Day insights on model selection and automation",
-      "category": "tech_career",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "polygon.com/attack-on-titan-movie-news-jurassic-world-director",
-      "title_hash": "ffbcda1ce9b791f5ff8157cac8ea785279674441",
-      "title": "New 'Attack on Titan' live-action movie director announced",
-      "category": "anime",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/nation/na-member-veteran-leader-thakur-passes-away",
-      "title_hash": "9540ab0a413c13229856e6887d75d190e99a149e",
-      "title": "Veteran politician Mahantha Thakur passes away at 87",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "title_hash": "a2d1b9125b14ca45c29ce24f46e6af208991ddad",
-      "title": "Thinking Machines releases limited preview of real-time AI model",
-      "category": "tech_career",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-      "title_hash": "9a8815b7226053698452f77945c40698b9b2554e",
-      "title": "US House passes bill restricting vehicles from certain nations",
-      "category": "world_major",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/un-cant-agree-on-secretary-general.html",
-      "title_hash": "45492fdfc49357ab466746eec7afa2680abb5647",
-      "title": "UN Security Council remains deadlocked on next secretary-general",
-      "category": "world_major",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2080156/new-construction-standards-are-being-implemented",
-      "title_hash": "063cf6aacc99fff564b4127a1acf15f6d3274cc2",
-      "title": "Government Implements New Construction Standards",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html",
-      "title_hash": "61df72b6f5e48d6904b1147814371d8bf1bcdd8b",
-      "title": "Bagmati Province Offers Subsidies for Modern Greenhouses",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html",
-      "title_hash": "32b57c5cb238f9e71e3a9e0793dcf6637d434b1e",
-      "title": "Education Ministry Forwards TVET Bill for Review",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16465",
-      "title_hash": "478ee4f91603d3588f4e1501bcdd3bf0713c5c9b",
-      "title": "Scholarship Notice for BIT Students",
-      "category": "education_tu",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16550",
-      "title_hash": "10e8938c0f30ca0e58fc7a7f61b6c01baabc8a88",
-      "title": "Scholarship Notice for B.Tech. Food Technology-2083",
-      "category": "education_tu",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "title_hash": "eda8f73fa206317e6e7bfc26b4859828353d885e",
-      "title": "Major IT Budget Increases Absorbed by 'Techflation'",
-      "category": "tech_career",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
-      "title_hash": "ddb6422a778bec50f80ed9f4660e8e153743cb2c",
-      "title": "Paradox Interactive Addresses Employee AI Usage",
-      "category": "gaming",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "title_hash": "515bbe3a05ed8fe438809b2b7c7fba4e5d8209a8",
-      "title": "Suspected Cyber Incident Impacts UK Councils",
-      "category": "world_major",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition",
-      "title_hash": "d74c088d2e65d8b33be08f081d0c8ea7836fd056",
-      "title": "Destiny 2 Fan Projects Cease Development",
-      "category": "gaming",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/analysis/nepals-rs-20-billion-bad-bank-plan-can-it-unlock-billions-in-frozen-assets",
-      "title_hash": "97c066edcf5a4bb491911e62d845891f2d215420",
-      "title": "Government Proposes Rs 20 Billion 'Bad Bank' Plan",
-      "category": "nepal",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
-      "title_hash": "748368ccf4c8a15750cfe65b8458ecdcb875db1d",
-      "title": "UN Faces Leadership Deadline by December 31",
-      "category": "world_major",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-      "title_hash": "6be3a9338cba8f5d641989935c35b68a9232e1d8",
-      "title": "Qualcomm Announces Datacenter Job Cuts",
-      "category": "tech_career",
-      "date_sent": "2026-12-18"
-    },
-    {
-      "url_normalized": "rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-      "title_hash": "5d615ed48ab7124c329ae9a98f7659aa6cb3a0c0",
-      "title": "Alundra PC Remaster Faces Controversy",
-      "category": "gaming",
-      "date_sent": "2026-12-18"
-    },
-    {
       "url_normalized": "english.khabarhub.com/2026/19/579964",
       "title_hash": "f3bbcbc95a62e0cfed1bd5608d5893ec5e37e755",
       "title": "[redacted] Highway nightly closures begin December 22",
@@ -1378,6 +1182,48 @@
       "title": "Promise Me the Spotlight Anime Streams First Promotional Video",
       "category": "anime",
       "date_sent": "2026-12-25"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084698/prohibitory-orders-in-six-places-in-kathmandu-gatherings-of-more-than-five-people-are-not-allowed",
+      "title_hash": "3092eb86690a16e11c47036272b1c8ce494b0525",
+      "title": "Prohibitory orders issued in six locations across Kathmandu",
+      "category": "local_city",
+      "date_sent": "2026-12-26"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "title_hash": "8bb38c3a9ece463a607d2821c85b9f94b0899751",
+      "title": "Russia launches missile strikes on Kyiv following ceasefire expiration",
+      "category": "world_major",
+      "date_sent": "2026-12-26"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084690/govinda-kc-breaks-hunger-strike-reaches-7-point-agreement-with-government",
+      "title_hash": "4048a734142b0891782e4d0fc6c4f65e77aad99d",
+      "title": "Govinda KC ends hunger strike following agreement with government",
+      "category": "nepal",
+      "date_sent": "2026-12-26"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+      "title_hash": "34b5f9a8df04c5ef897d28218fda1cab3318cad3",
+      "title": "A Certain Scientific Railgun Season 4 reveals new teaser and title",
+      "category": "anime",
+      "date_sent": "2026-12-26"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+      "title_hash": "8c2cfd744d4c93a8ad737706ad738dc2fef22eed",
+      "title": "Firefly Wedding anime adaptation confirms second season production",
+      "category": "anime",
+      "date_sent": "2026-12-26"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2084687/nepal-volleyball-association-elections-to-be-held-on-magh-25",
+      "title_hash": "6e5a53f9362b57014309628bf734ab432cac0ddf",
+      "title": "Nepal Volleyball Association schedules leadership election for Magh 9",
+      "category": "nepal",
+      "date_sent": "2026-12-26"
     }
   ]
 }
