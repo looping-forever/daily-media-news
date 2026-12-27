@@ -1238,6 +1238,34 @@
       "title": "Protests and Clashes Reported at Major Israeli Rally",
       "category": "world_major",
       "date_sent": "2026-12-27"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2085117/bhaise-lamidanda-road-on-tribhuvan-highway-to-be-closed-for-four-hours-daily-from-today",
+      "title_hash": "0db6d23605e2270cd1403d9cfc2f9e7129c6c200",
+      "title": "Tribhuvan Highway Bhaise-Lamidanda Road Section to Close Daily",
+      "category": "local_city",
+      "date_sent": "2026-12-27"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cw5yy4l24873o",
+      "title_hash": "b8599694365233cac83d8d5eac7a88bd20dbebc9",
+      "title": "Israel Targets Hezbollah Military Commander in Airstrike",
+      "category": "world_major",
+      "date_sent": "2026-12-27"
+    },
+    {
+      "url_normalized": "portal.tu.edu.np/downloads/_2026_12_14_15_34_35.pdf",
+      "title_hash": "42f35121a3f90565ffbee15c6c08d7e3af81611e",
+      "title": "Tribhuvan University Issues Internship Guidelines",
+      "category": "education_tu",
+      "date_sent": "2026-12-27"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/27/581127",
+      "title_hash": "6ea4c09ecc240f2a7560ca4e694bc8fa0f342a21",
+      "title": "Kathmandu Valley Temperature Rises for Third Consecutive Day",
+      "category": "local_city",
+      "date_sent": "2026-12-27"
     }
   ]
 }
