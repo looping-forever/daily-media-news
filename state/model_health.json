@@ -163,13 +163,13 @@
       "cooldown_until": 1798400549.2292063
     },
     "gemini-key2/gemini-3.5-flash-lite": {
-      "success": 42,
+      "success": 43,
       "timeout": 1,
       "transport": 0,
       "garbage": 0,
       "quota_notice": 0,
       "consecutive_failures": 0,
-      "last_ok_at": 1798383306.9308875,
+      "last_ok_at": 1798383662.6297443,
       "last_failure": "timeout",
       "last_fail_at": 1796315756.8900964
     }
