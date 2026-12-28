@@ -1,209 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "onlinekhabar.com/2026/12/2080604/power-outage-to-continue-for-6-hours-in-various-parts-of-kathmandu-from-10-am-today",
-      "title_hash": "6fc7c47efaadecd8afd0ce17cdf2073fe9c79182",
-      "title": "Kathmandu Power Outage Scheduled for Six Hours Due to Balaju Substation Upgrades",
-      "category": "action",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "title_hash": "d026cd9b94cd528ca782c7ef343d8c9f005418b9",
-      "title": "Australian Government Agencies and Major Retailers Impacted by Ongoing Cyber Incidents",
-      "category": "world_major",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2080596/foreign-minister-khanal-urges-syria-to-cooperate-with-un-led-investigation",
-      "title_hash": "fa0fd36521381190b5b10334add2075761b33688",
-      "title": "Foreign Minister Khanal Calls for UN-Led Investigation Into Syrian Attack on Peacekeepers",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2080594/partial-effect-of-westerly-wind-partly-cloudy-across-the-country-today-fog-in-the-terai-and-valley",
-      "title_hash": "e0e1a07a991ea4f8bfa51b30d431396017a699f4",
-      "title": "Westerly Wind Influence Brings Fog and Partly Cloudy Skies Across Nepal",
-      "category": "local_city",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
-      "title_hash": "4b30e3da3ff15f3bf71ac1c3bd7fca947975e3e1",
-      "title": "Ken Levine Comments on Lack of Direct Involvement in Upcoming BioShock Remake",
-      "category": "gaming",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "polygon.com/phantom-blade-zero-physical-release-ps5-2027",
-      "title_hash": "3cf1fc434673946ed9d0e35af882573e8e3d8807",
-      "title": "S-Game Announces Physical Release Plans for Phantom Blade Zero on PlayStation 5 in 2027",
-      "category": "gaming",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-      "title_hash": "0649ed2c346a72628b8315e2d1dac6a6f9e90f8f",
-      "title": "Canadian Supreme Court Rules Random Police Traffic Stops Unconstitutional",
-      "category": "world_major",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2080621/apples-worth-rs-660-million-sold-from-jumla",
-      "title_hash": "26c262b33274840cf8ffb6159ba5562bd501078e",
-      "title": "Jumla Records Commercial Apple Revenue Reaching 660 Million Rupees",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/20/580072",
-      "title_hash": "e082f58805c0adac20384ddcd63ea54187d51a3d",
-      "title": "Lower Mustang Residents Stockpile Firewood in Preparation for Harsh Winter",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/20/580084",
-      "title_hash": "dbe10d70861cb5acc7ed428b9dc63a02d9c7c7ae",
-      "title": "Power Supply Interrupted in Parts of Kathmandu Due to Maintenance",
-      "category": "action",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "title_hash": "8d104514f690b467c3c2e5dd4d5d3266c3dd22bc",
-      "title": "Anti-Government Protests Lead to Injuries in Israel",
-      "category": "world_major",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/20/580080",
-      "title_hash": "a0c0e563c8aa6f5856ad036dadf1ef1b3eb1b9ea",
-      "title": "Kathmandu Metropolitan City Rescues Vulnerable Individuals from Streets",
-      "category": "local_city",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
-      "title_hash": "101d5a0015a5f0fb6b7335740e4df4a18d4e345c",
-      "title": "Jordanian Court Sentences Three Men for Church Attack",
-      "category": "world_major",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75072092",
-      "title_hash": "97a8826f8d35a0076fbcbcc8c9677eb08dbb39ee",
-      "title": "Chainsaw Man Assassins Arc Reveals Supporting Cast and Teaser Promo",
-      "category": "anime",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75072236",
-      "title_hash": "d2ea7c33bd4556f15302d407867593df3068f5d7",
-      "title": "Dandadan Anime Announces Movie Adaptation and Third Season Premiere",
-      "category": "anime",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "title_hash": "8f7826425bbad75ddba03f5565ea4d067a644355",
-      "title": "Like a Dragon Studio Head Addresses Fan Feedback on Series Target Audience",
-      "category": "gaming",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/ddc-raises-milk-prices.html",
-      "title_hash": "fe762caee421a217ede2b1244852ba59bd111cde",
-      "title": "Dairy Development Corporation Raises Retail Milk Prices by Up to Rs 20",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight",
-      "title_hash": "39ce3de786a6521b8fd3bdd9bd68828bbf47ac57",
-      "title": "Arrowhead Games Outlines Upcoming Fixes for Helldivers 2 Core Systems",
-      "category": "gaming",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.onlinekhabar.com/see-exams-may-shift-to-province.html",
-      "title_hash": "7b8dc46488bbda5d682b058d4191442f84c833eb",
-      "title": "SEE Exams May Shift to Provincial Governments Under Proposed Framework",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "eurogamer.net/queens-domain-500000-copies-sold",
-      "title_hash": "ea1594aab6d032985c319a8399c9a52da327175e",
-      "title": "Queen's Domain Indie Action RPG Reaches Sales Milestone",
-      "category": "gaming",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081030/government-will-provide-subsidy-even-if-you-make-manure-and-vermicompost-at-home-applicable-in-125-municipalities",
-      "title_hash": "7305f12e8c7174e0e51a0259054eafc2453a15a7",
-      "title": "Government Extends Home-Made Manure and Vermicompost Subsidy to 125 Municipalities",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75072631",
-      "title_hash": "8aa635ad153c90116dd10ef8e620b6cc65f8c894",
-      "title": "Dark Gathering Second Season Unveils Additional Staff and Teaser for Summer 2027",
-      "category": "anime",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75072839",
-      "title_hash": "a223ff488ae25b37e859880213bb8a66cdb027e6",
-      "title": "Manga Series Egao no Taenai Shokuba desu and Amayo no Tsuki Announce Hiatus",
-      "category": "manga_manhwa_manhua",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16426",
-      "title_hash": "220abdd44144ad8e4e73e16ba8347debe4fef30c",
-      "title": "Tribhuvan University IOST announces B.Sc. CSIT merit scholarship for 2083",
-      "category": "education_tu",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/society/jhapa-records-133-road-accidents-in-one-month-11-dead",
-      "title_hash": "73cff391498626db409e6df6b883308bf6d5eb31",
-      "title": "Jhapa reports 133 road accidents in Mangsir with 11 fatalities",
-      "category": "local_city",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081060/madhesh-chief-minister-yadav-fails-to-get-vote-of-confidence",
-      "title_hash": "8790ba247057312cc1777a93c913a702c76503f2",
-      "title": "Madhesh Province Chief Minister fails to secure vote of confidence",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75072432",
-      "title_hash": "fba00be183b8de7a0306465ca3ac665c28678841",
-      "title": "Haikyuu!! Movie: vs. Chiisana Kyojin Announces Additional Cast",
-      "category": "anime",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081049/foreign-minister-khanal-inspects-attack-site-after-reaching-syria-meets-injured-soldier-in-hospital",
-      "title_hash": "f2596d0f354178d834fefa9bf3465285312aa2f1",
-      "title": "Foreign Minister inspects UN attack site in Syria",
-      "category": "nepal",
-      "date_sent": "2026-12-20"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081051/which-governor-received-how-much-salary-and-allowance-from-the-national-bank",
-      "title_hash": "c41ba81ab8e65e98d02cc581a7c6bc917ba21a31",
-      "title": "Annual Salary and Meeting Allowances for NRB Governor",
-      "category": "bank_local",
-      "date_sent": "2026-12-20"
-    },
-    {
       "url_normalized": "aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
       "title_hash": "b28e1e16c90e5efec32cbac1e01a3e64df90b026",
       "title": "Iran tension: Tankers hit by mines in Hormuz Strait",
@@ -1329,6 +1126,41 @@
       "title": "KairosHelix and Supporters Raise Relief Funds for Nepal",
       "category": "nepal",
       "date_sent": "2026-12-27"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2085731/impact-of-western-low-pressure-system-chance-of-snowfall-and-rain-across-the-country",
+      "title_hash": "0591fd764dbda27da1e56cebd4e85df8bb0f6e3a",
+      "title": "Department of Hydrology and Meteorology Warns of Nationwide Snowfall and Rainfall",
+      "category": "local_city",
+      "date_sent": "2026-12-28"
+    },
+    {
+      "url_normalized": "polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date",
+      "title_hash": "d2cb4476cdbbac7f5e4e4c14b903c7fabccbbf15",
+      "title": "Official Baldur's Gate 3 Prequel Novel Announced for 2027 Release",
+      "category": "gaming",
+      "date_sent": "2026-12-28"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75100974",
+      "title_hash": "f268d80f73d41dbddb31627802f7fea5323cda6b",
+      "title": "Blue Box Anime Confirms Third Season Production",
+      "category": "anime",
+      "date_sent": "2026-12-28"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75101074",
+      "title_hash": "bfb989cd67b5efaebaa605a253f7af8047f60d6e",
+      "title": "Odoru Sennen Kazoku Anime Reveals First Promotional Video and Spring 2027 Premiere",
+      "category": "anime",
+      "date_sent": "2026-12-28"
+    },
+    {
+      "url_normalized": "myanimelist.net/news/75101386",
+      "title_hash": "c1436e4df39a952191d16310fd3764564c2f459f",
+      "title": "Spirit Circle Anime Adaptation Details Additional Cast Members",
+      "category": "anime",
+      "date_sent": "2026-12-28"
     }
   ]
 }
