@@ -101,7 +101,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "latest_development": "Reported: Health authorities in Sankhuwasabha announced a special 10-day active case finding campaign across all 10 local levels starting from December 1, 2026, to identify new tuberculosis patients.",
       "alerted": false,
@@ -111,7 +111,7 @@
       "in_evening": null,
       "deadline": "2026-12-10",
       "effective_date": "2026-12-01",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-4e2d4f85d101",
@@ -941,7 +941,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: Manga creator Fuyu Yukimiya, known for Sakura's Dedication, has announced the upcoming debut of the new manga series Girl Meets Cakeboy, scheduled to launch on December 24.",
       "latest_development": "Reported: Manga creator Fuyu Yukimiya, known for Sakura's Dedication, has announced the upcoming debut of the new manga series Girl Meets Cakeboy, scheduled to launch on December 24.",
       "alerted": false,
@@ -951,7 +951,7 @@
       "in_evening": null,
       "deadline": "2026-12-24",
       "effective_date": "2026-12-24",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-92f2ffcbde52",
@@ -9334,7 +9334,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -9344,7 +9344,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -10286,7 +10286,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -10296,7 +10296,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -11658,7 +11658,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: Author Asato Asato's Yaebuki Kikan light novel series is receiving a manga adaptation drawn by Monaga Iwazu, scheduled to launch on December 25.",
       "latest_development": "Confirmed: Author Asato Asato's Yaebuki Kikan light novel series is receiving a manga adaptation drawn by Monaga Iwazu, scheduled to launch on December 25.",
       "alerted": false,
@@ -11668,7 +11668,7 @@
       "in_evening": "2026-12-13",
       "deadline": "2026-12-25",
       "effective_date": "2026-12-25",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-d669573753a0",
@@ -13089,7 +13089,7 @@
       ],
       "source_count": 1,
       "reliability": "tier1",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: The third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition are scheduled to take place in Pokhara on December 19-20.",
       "latest_development": "Confirmed: The third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition are scheduled to take place in Pokhara on December 19-20.",
       "alerted": false,
@@ -13099,7 +13099,7 @@
       "in_evening": null,
       "deadline": "2026-12-19",
       "effective_date": null,
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-da31c58b86f3",
@@ -13229,7 +13229,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Indian Premier League (IPL) 2027 mini-auction is scheduled to begin at 11:15 am Nepal Standard Time today, December 16, 2026, in Goa, India.",
       "latest_development": "Reported: The Indian Premier League (IPL) 2027 mini-auction is scheduled to begin at 11:15 am Nepal Standard Time today, December 16, 2026, in Goa, India.",
       "alerted": false,
@@ -13239,7 +13239,7 @@
       "in_evening": null,
       "deadline": "2026-12-16",
       "effective_date": "2026-12-16",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-a07b9cc1cf3b",
@@ -13623,7 +13623,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The Nepal Communist Party (NCP) has finalized its 721-member central working committee following a meeting at its Parisdanda headquarters. The first formal meeting of the expanded body is scheduled for Poush 10.",
       "latest_development": "Reported: The Nepal Communist Party (NCP) has finalized its 721-member central working committee following a meeting at its Parisdanda headquarters. The first formal meeting of the expanded body is scheduled for Poush 10.",
       "alerted": false,
@@ -13633,7 +13633,7 @@
       "in_evening": "2026-12-16",
       "deadline": "2026-12-25",
       "effective_date": "2026-12-25",
-      "updated_at": "2026-12-28T18:44:00+05:45"
+      "updated_at": "2026-12-28T19:24:36+05:45"
     },
     {
       "event_id": "evt-0a3ab72d831b",
@@ -21157,6 +21157,202 @@
       "deadline": null,
       "effective_date": "2026-12-27",
       "updated_at": "2026-12-28T18:44:00+05:45"
+    },
+    {
+      "event_id": "evt-8dddea7ebf7f",
+      "event_key": "rsp-education-minister-investigation",
+      "canonical_title": "RSP lawmaker calls for investigation into Education Minister",
+      "category": "nepal",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "english.khabarhub.com/2026/28/581309"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: Ruling party lawmaker Bodhnarayan Shrestha has officially requested a probe into Education and Sports Minister over allegations of a Rs. 5 crore financial transaction.",
+      "latest_development": "Confirmed: Ruling party lawmaker Bodhnarayan Shrestha has officially requested a probe into Education and Sports Minister over allegations of a Rs. 5 crore financial transaction.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-62565e5f1559",
+      "event_key": "afcon-2027-inspection",
+      "canonical_title": "CAF President to Lead AFCON Inspection",
+      "category": "world_major",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 5,
+      "sources": [
+        "aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: CAF President Patrice Motsepe is set to personally lead an inspection of infrastructure preparations for the Africa Cup of Nations, which is scheduled to begin in June across Kenya, Tanzania, and Uganda.",
+      "latest_development": "Reported: CAF President Patrice Motsepe is set to personally lead an inspection of infrastructure preparations for the Africa Cup of Nations, which is scheduled to begin in June across Kenya, Tanzania, and Uganda.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-630013759fc9",
+      "event_key": "ruri-dragon-anime-fall-2027",
+      "canonical_title": "Ruri Dragon Anime Adaptation News",
+      "category": "anime",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "myanimelist.net/news/75105070"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: The production company Shochiku has launched an official website for the upcoming Ruri Dragon television anime, confirming it will premiere in Fall 2027.",
+      "latest_development": "Confirmed: The production company Shochiku has launched an official website for the upcoming Ruri Dragon television anime, confirming it will premiere in Fall 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-5209bf8b9cb7",
+      "event_key": "airbus-sap-cloud-migration",
+      "canonical_title": "Airbus Cloud Migration Strategy",
+      "category": "tech_career",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Confirmed: Airbus has initiated a ten-year plan to migrate over 100 SAP systems to the cloud, aiming to consolidate approximately 30 applications onto the S/4 HANA platform.",
+      "latest_development": "Confirmed: Airbus has initiated a ten-year plan to migrate over 100 SAP systems to the cloud, aiming to consolidate approximately 30 applications onto the S/4 HANA platform.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-149fdca9c8e0",
+      "event_key": "disney-plus-away-feature-issue",
+      "canonical_title": "Disney Plus 'I'm Away' Feature Controversy",
+      "category": "gaming",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "polygon.com/disney-plus-im-away-request-single-household-controversy"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: Disney Plus has faced criticism over its \"I'm away\" feature, which reportedly conflicts with the streaming platform's strict single-household access policy, rendering the feature ineffective for users traveling.",
+      "latest_development": "Reported: Disney Plus has faced criticism over its \"I'm away\" feature, which reportedly conflicts with the streaming platform's strict single-household access policy, rendering the feature ineffective for users traveling.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-7c4b3e89b780",
+      "event_key": "ruriko-aoki-marriage",
+      "canonical_title": "Voice Actor Ruriko Aoki Marries",
+      "category": "anime",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Voice actor Ruriko Aoki, known for her roles as Riina Tada in The Idolm@ster Cinderella Girls and Air Groove in Uma Musume, has publicly announced her marriage.",
+      "latest_development": "Confirmed: Voice actor Ruriko Aoki, known for her roles as Riina Tada in The Idolm@ster Cinderella Girls and Air Groove in Uma Musume, has publicly announced her marriage.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
+    },
+    {
+      "event_id": "evt-85d71a914a39",
+      "event_key": "tu-data-science-result-2081",
+      "canonical_title": "Master in Data Science IV Semester Exam Result",
+      "category": "education_tu",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "iost.tu.edu.np/notices/16856"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Institute of Science and Technology has released the official exam results for the fourth semester of the Master in Data Science program (batch 2081).",
+      "latest_development": "Confirmed: The Institute of Science and Technology has released the official exam results for the fourth semester of the Master in Data Science program (batch 2081).",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2026-12-28",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2026-12-28T19:24:36+05:45"
     }
   ],
   "archived": [
