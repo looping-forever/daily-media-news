@@ -1,188 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
-      "title_hash": "b28e1e16c90e5efec32cbac1e01a3e64df90b026",
-      "title": "Iran tension: Tankers hit by mines in Hormuz Strait",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/580222",
-      "title_hash": "fe6d210880869bd2ad563efc74d9049bae5053cf",
-      "title": "Nepal Rastra Bank fixes foreign exchange rates for December 21",
-      "category": "bank_local",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/580227",
-      "title_hash": "025e479f3134c3d0c7d906f664bf429299326b60",
-      "title": "Dhulikhel-Khawa road section construction continues to disrupt travel",
-      "category": "local_city",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081177/partial-effect-of-westerly-winds-partly-cloudy-across-the-country-today",
-      "title_hash": "62afe1f153e7fd4fc5500f5aa3b860a6b40e0250",
-      "title": "Partial effect of westerly winds: Partly cloudy across Nepal today",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "title_hash": "c32587efb0932c0bc3ada2dceaece990dbe310af",
-      "title": "US Senate passes new chip export controls",
-      "category": "tech_career",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/580171",
-      "title_hash": "ee73da18dad293ae62154832f254e601cfb1fbd8",
-      "title": "Opposition parties set to raise Bhote Koshi flood issues in House today",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/580236",
-      "title_hash": "7a5a2d0daa0d1df7e2adde4ffae77b2b816d3511",
-      "title": "World Meditation Day observed in Nepal",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081212/complete-ban-on-tipper-operations-on-dhulikhel-khawa-road-alternative-routes-for-other-vehicles",
-      "title_hash": "caec322f4f188f8a59804ee24f64fd6f16438445",
-      "title": "Dhulikhel–Khawa Road Closure",
-      "category": "local_city",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081204/education-minister-discusses-with-experts-in-dhangadhi-for-geta-operation-senate-meeting-today",
-      "title_hash": "76441ad2b7ad8e70ad63487599ae492cb1eff85c",
-      "title": "Geta Medical University Senate Meeting Today",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75073792",
-      "title_hash": "7430481e4935ce53170c3925a40af7ffab32d4eb",
-      "title": "One Piece Film: God Valley Announced",
-      "category": "anime",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/business/nepal-rastra-bank-publishes-foreign-exchange-rates-for-today-4",
-      "title_hash": "9396dc0f0ccf298f5dadaa9ee5688ebcd166f85c",
-      "title": "Nepal Rastra Bank Foreign Exchange Rates",
-      "category": "bank_local",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081757/nea-clarifies-on-power-outages-load-shedding-has-not-started-in-kathmandu",
-      "title_hash": "377c8ef1b872f0d95a4cff9eb6c184088f4ebe80",
-      "title": "NEA Clarification: No Load Shedding Initiated in Kathmandu",
-      "category": "local_city",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16763",
-      "title_hash": "12b6c759460128bc6cc25c1abb1c97bef781a050",
-      "title": "Tribhuvan University Revised Exam Schedule for B.Sc. CSIT and BIT",
-      "category": "education_tu",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cvrllr2w18n0o",
-      "title_hash": "96824e1181c72a296e171fdfe1f9055af621b272",
-      "title": "European Investigators Assist Serbia After Deadly Explosion",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
-      "title_hash": "bfbae7f06b3eca6e27ac7730895ec4dba31de74f",
-      "title": "Polish Authorities Arrest Four for Alleged Sabotage",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/c8y5542lpp35o",
-      "title_hash": "c292c79449580dc02cf83958e890719346737f87",
-      "title": "Flash Flood in Ecuador Causes 19 Fatalities",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "title_hash": "a2e64afbf7b18c9e34d1793357120f0195a74c80",
-      "title": "GitHub Apps Now Support Trusting Actions Workflows as Credentials",
-      "category": "tech_career",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cqp88nw0nxyyo",
-      "title_hash": "0d4f6935b2a55b380ccc0ec69be0c9aecb4bc055",
-      "title": "China Threatens Countermeasures Regarding US AI Chip Export Legislation",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081759/suspension-of-the-list-of-surnames-used-by-the-dalit-community",
-      "title_hash": "6ba22572a32585f0dc12171e770a6b8c79785710",
-      "title": "Government Suspends List of Surnames for Dalit Community",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-      "title_hash": "7c0f07ddd9f1d3c15bbeffd7c53e5632c3b5d558",
-      "title": "Eurostar Passengers Affected by Third-Party Data Breach",
-      "category": "tech_career",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch",
-      "title_hash": "a1fdb4a02e9e7424340532b9884342f4606fe659",
-      "title": "Destiny: Rising Mobile Spin-off Announces Closure",
-      "category": "gaming",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2081752/recommendation-to-the-provincial-chief-to-end-the-rainy-season-convention-in-bagmati",
-      "title_hash": "50590d6bce942e2ac77a38f7857228f1c683ec30",
-      "title": "Bagmati Province Recommends Termination of Rainy Season Convention",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-      "title_hash": "32055f3230fe225a50b3d5dc421644a764fe600d",
-      "title": "Israel Gives 90-Day Deadline to Disarm Hamas",
-      "category": "world_major",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "myanimelist.net/news/75076797",
-      "title_hash": "71f50fa353efc90f15ccaa9efbf3924a9c1dd8d4",
-      "title": "New 'Magic Knight Rayearth' Anime Reveals Supporting Cast and Second Cour Preview",
-      "category": "anime",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
-      "title_hash": "04771f1030f7bc8b46b5fd66c7779656a4283e31",
-      "title": "BepiColombo Sunshield Attachment Issues Reported",
-      "category": "tech_career",
-      "date_sent": "2026-12-21"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/21/580363",
-      "title_hash": "d414d57866b2fa36acbf0ce07bfa475f53a92aeb",
-      "title": "Hira Bahadur Gharti Magar Appointed Chief Information Commissioner",
-      "category": "nepal",
-      "date_sent": "2026-12-21"
-    },
-    {
       "url_normalized": "nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
       "title_hash": "295c39666a49a331d2672dd64926020e75658002",
       "title": "China Reports Three Cases of MERS",
@@ -1245,6 +1063,48 @@
       "title": "Voice Actor Ruriko Aoki Marries",
       "category": "anime",
       "date_sent": "2026-12-28"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/581348",
+      "title_hash": "44a70f9c5588b68b34059b335c1cd563637fc749",
+      "title": "Nepal Rastra Bank Sets Foreign Exchange Rates for Tuesday",
+      "category": "bank_local",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/581334",
+      "title_hash": "0b041f84318019d389bee5aad43655bc730ed9ab",
+      "title": "Western Low-Pressure System Brings Rain and Snowfall Across Nepal",
+      "category": "nepal",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2086502/india-concerned-over-us-attack-on-cuba-urges-restraint",
+      "title_hash": "66c7577d4cbe51da8cfdc6352f5e84e28e68d488",
+      "title": "India Expresses Concern Over US Military Strikes in Cuba and Urges Restraint",
+      "category": "world_major",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/581336",
+      "title_hash": "a2fd9c4c7884f31ffec6542ed28c9ec0c455177e",
+      "title": "CIAA Files Corruption Charges Over Udayapur Cement Machinery Procurement",
+      "category": "nepal",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
+      "title_hash": "d4655a8dfe99ddd9bd6ef6d74f4a1fd99920b465",
+      "title": "Nintendo Files Patent Application for Neural Network Game Data Compression",
+      "category": "gaming",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "polygon.com/draw-a-line-roblox-pre-release-ai-clones",
+      "title_hash": "a5acec9d62cec73dd146224b59aeece9369c50b8",
+      "title": "Indie Studio Pre-Releases Game on Roblox to Counter AI Asset Clones",
+      "category": "gaming",
+      "date_sent": "2026-12-29"
     }
   ]
 }
