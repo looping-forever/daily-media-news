@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T00:57:10Z",
+  "as_of": "2026-12-29T12:57:48Z",
   "days": {
     "2026-12-23": {
       "evening": {
@@ -206,10 +206,26 @@
       }
     },
     "2026-12-29": {
+      "evening": {
+        "built_at": "2026-12-29T12:57:40Z",
+        "source_health_state": "degraded",
+        "story_count": 10
+      },
       "morning": {
-        "built_at": "2026-12-29T00:56:58Z",
-        "source_health_state": "partial",
-        "story_count": 6
+        "attempts": 1,
+        "build": "723ebbf",
+        "edition": "partial",
+        "edition_kind": "full",
+        "first_ntfy_sent_at": "2026-12-29T01:35:26Z",
+        "http_status": 200,
+        "is_partial": true,
+        "kind": "partial",
+        "ntfy_failed": false,
+        "ntfy_sent_at": "2026-12-29T01:35:26Z",
+        "pending_at": "2026-12-29T01:35:25Z",
+        "scheduled_instant": "2026-12-29T01:35:00Z",
+        "sequence_id": "dmn-2026-12-29-morning",
+        "state": "sent"
       }
     }
   },
