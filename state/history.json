@@ -1105,6 +1105,76 @@
       "title": "Indie Studio Pre-Releases Game on Roblox to Counter AI Asset Clones",
       "category": "gaming",
       "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "title_hash": "ca7dfcf2942df51c945ed7ed8e029bf2544bb975",
+      "title": "US Military Strikes on Cuba Prompt Global Response and UN Security Council Session",
+      "category": "world_major",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/29/581447",
+      "title_hash": "e613742b80aa3fa1e85a1bb18fb947cea8b37e5c",
+      "title": "Government Introduces Ordinances to Facilitate Investment and Infrastructure",
+      "category": "nepal",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2087022/what-did-the-ministry-of-energy-do-in-9-months-160-point-progress-report-made-public",
+      "title_hash": "656b9a7160fef8cb211a53b06d2bb178dd5effc0",
+      "title": "Energy Ministry Publishes 9-Month Progress Report",
+      "category": "nepal",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title_hash": "df203355d20c60f9a5d3595f75073cf8ca20a6b1",
+      "title": "Anthropic Discontinues Claude Feature That Scanned User Devices",
+      "category": "tech_career",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title_hash": "2fc3be41a6bcf861d8e84cff69d1dbd5fe38028e",
+      "title": "Sony Updates PlayStation Privacy Policy Regarding AI Training Data",
+      "category": "tech_career",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+      "title_hash": "3f8ec840828949ab95f3641aa38f64f6d63592cd",
+      "title": "Astronauts Successfully Repair ISS Pump During Third Spacewalk",
+      "category": "world_major",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
+      "title_hash": "b57c78728906ff3c651d5e2e10a9342f1d331dc7",
+      "title": "Legendary Hitman Manga 'Topman' Slated for January Launch",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+      "title_hash": "c3e774bd7670b4cd2399969621b297c59b9d3f43",
+      "title": "Nia Liston: The Merciless Maiden Anime Part 2 Cast Update",
+      "category": "anime",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
+      "title_hash": "0c012fde3706d9b7e9ac4a414dbb948fb4225d16",
+      "title": "Upcoming Lacrosse Manga by Yu Muraoka Announced",
+      "category": "manga_manhwa_manhua",
+      "date_sent": "2026-12-29"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
+      "title_hash": "df9f0839dee954a81b0693d7efc85f38fd344887",
+      "title": "Silent Hill f Manga Delay to February 2027",
+      "category": "anime",
+      "date_sent": "2026-12-29"
     }
   ]
 }
