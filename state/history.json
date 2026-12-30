@@ -1084,6 +1084,34 @@
       "title": "Yuu Muraoka Announces New Manga Series Hoshikuzu Cross",
       "category": "manga_manhwa_manhua",
       "date_sent": "2026-12-30"
+    },
+    {
+      "url_normalized": "theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "title_hash": "ee035460c6ea39515febc18a87a80ffbe80c5765",
+      "title": "MariaDB Welcomes AI-Assisted Code Contributions While Insisting on Human Accountability",
+      "category": "tech_career",
+      "date_sent": "2026-12-30"
+    },
+    {
+      "url_normalized": "nepalitimes.com/seeing-the-world-on-a-conjugal-canvas",
+      "title_hash": "7b916aaf653d8997bc05b73e1554782aa0cfc5b4",
+      "title": "Four Nepali Artist Couples Hold Joint Art Exhibition",
+      "category": "nepal",
+      "date_sent": "2026-12-30"
+    },
+    {
+      "url_normalized": "theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+      "title_hash": "cbe584418a4881e726449a65bf2f15c0edc01805",
+      "title": "Freenet Reaches 1.0 Release Without Original Flagship Privacy Guarantees",
+      "category": "tech_career",
+      "date_sent": "2026-12-30"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2087698/narayanman-bijukchhe-says-there-is-a-scientific-basis-for-celebrating-yomari-purnima",
+      "title_hash": "94b3c79d7aaef4a5205039721160560b39231c61",
+      "title": "Yomari Purnima Celebrated Across Nepal With Cultural Events",
+      "category": "nepal",
+      "date_sent": "2026-12-30"
     }
   ]
 }
