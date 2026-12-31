@@ -1,132 +1,6 @@
 {
   "stories": [
     {
-      "url_normalized": "aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
-      "title_hash": "78d3eea58d8ff8468dc5207f364f1b39b0e4fd41",
-      "title": "Russian Strikes on Kyiv and Zaporizhzhia Result in Casualties Ahead of Proposed Ceasefire",
-      "category": "world_major",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/580562",
-      "title_hash": "1d73ec8e548ad4f42fa81d525eb046ff4e4e2396",
-      "title": "Nepal Rastra Bank Sets US Dollar Buying Rate at Rs 148.17",
-      "category": "bank_local",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "news.ycombinator.com/item",
-      "title_hash": "7470cb078116875eb7310a26385429afb770e2e0",
-      "title": "Cloudflare Alters Responsible AI Policy Regarding LLM Training Data",
-      "category": "tech_career",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2082609/discussions-at-the-ministry-of-education-today-to-resolve-the-intern-doctors-subsistence-allowance-dispute-to-be-broadcast-live",
-      "title_hash": "69524f01205e22d1c7b81b3b1d7c62719f834b6c",
-      "title": "Ministry of Education Holds Live-Streamed Discussion to Resolve Intern Doctors' Allowance Dispute",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-      "title_hash": "ac3fb99507d7144bb33079dcba4a5a4cab5d09aa",
-      "title": "President Trump States No Immediate Plans for New Strikes on Iran Following Meeting with Gadi Eisenkot",
-      "category": "world_major",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/23/580557",
-      "title_hash": "c058cc79f2d9486c86d2ea26347f16f48f97d8c5",
-      "title": "Siddharthanagar Municipality Distributes Land Ownership Certificates to 160 Local Residents",
-      "category": "local_city",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "title_hash": "a3c4699fcb59156e16201acc81cc46de15589e0a",
-      "title": "Yaiba: Samurai Legend Season 2 Anime Schedules Hulu and Netflix Streaming Premieres",
-      "category": "anime",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/23/580525",
-      "title_hash": "2d259e10295ffc69c30d54a3c1b2f2c9ac295745",
-      "title": "President Ram Chandra Paudel Summons Special Session of House of Representatives",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
-      "title_hash": "5faa7cfb41c08a6d02cc90bf65eac0e30e8f611a",
-      "title": "Haruto Shiota Launches Kōkyū no Chōki Historical Fantasy Manga Series",
-      "category": "anime",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-      "title_hash": "b8d4ae73f3b2f3c1c3cab6fd58d7a2bd8628a615",
-      "title": "Steam Updates Rules for Third-Party Events and Next Fest Alternatives",
-      "category": "gaming",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.nepalnews.com/s/health/health-ministry-to-livestream-talks-on-intern-doctors-allowance-dispute",
-      "title_hash": "0f8441fa52dbb0e99a123ff2fc2d130e959d7eef",
-      "title": "Health Ministry Convenes Virtual Stakeholder Meeting on Intern Doctor Allowance Dispute",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/2026/23/580565",
-      "title_hash": "4a24f443381787d4286b07e166a0974073062d02",
-      "title": "Kathmandu Valley Minimum Temperature Rises to 7.8 Degrees Celsius",
-      "category": "local_city",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "english.khabarhub.com/english.khabarhub.com/2026/23/580576",
-      "title_hash": "c1e9af8786f08cc99104a92d60c8bc804b1e0ae1",
-      "title": "Nepal Projects 6.07 Million Tonnes in Paddy Production for Fiscal Year",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2082616/three-parliamentary-committees-meet-today-from-hearings-of-proposed-ambassadors-from-9-countries-to-discussions-on-the-foundation-bill",
-      "title_hash": "714edaa4b78857c9e6df703b5c1e522d512c1833",
-      "title": "Federal Parliament Convenes Special Session Featuring Committee Hearings",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16819",
-      "title_hash": "fe6cbcebb9669292aa3c9f6da8112ece9455cf89",
-      "title": "Tribhuvan University Exam Center Notice for B.Sc. CSIT VIII Semester",
-      "category": "education_tu",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "iost.tu.edu.np/notices/16816",
-      "title_hash": "60c0750fcb5859108d7c28cb6a02bc460d45d5fe",
-      "title": "B.Sc. CSIT I Semester Re-Totaling Results Published",
-      "category": "education_tu",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "bbc.co.uk/news/articles/cqgkk722013zo",
-      "title_hash": "a924ee6bbca28245effdd271a4c45c97caea4d93",
-      "title": "Russian Strikes Cut Power to Thousands in Ukraine",
-      "category": "world_major",
-      "date_sent": "2026-12-23"
-    },
-    {
-      "url_normalized": "onlinekhabar.com/2026/12/2083243/poverty-alleviation-fund-corruption-case-after-10-and-a-half-years-supreme-court-acquits-all-accused",
-      "title_hash": "005db59a1c54b4153084f44aebd3e78217dd477e",
-      "title": "Supreme Court Acquits All Accused in Poverty Alleviation Fund Corruption Case",
-      "category": "nepal",
-      "date_sent": "2026-12-23"
-    },
-    {
       "url_normalized": "myanimelist.net/news/75086311",
       "title_hash": "f25368bb74d2980398ced0be94153117b045fa5d",
       "title": "A Returner's Magic Should Be Special Anime Greenlit for Third Season",
@@ -1112,6 +986,55 @@
       "title": "Yomari Purnima Celebrated Across Nepal With Cultural Events",
       "category": "nepal",
       "date_sent": "2026-12-30"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581634",
+      "title_hash": "291c7af43b5e186ee239588c18beffb20f47bdf1",
+      "title": "Mid-Hill Highway Section Reopened Following Snow Clearance",
+      "category": "local_city",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "nsa.gov/press-room/press-releases-statements/press-release-view/article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+      "title_hash": "4989249438fad0826e2e0c18563824f0c2e4754b",
+      "title": "NSA Urges Immediate Migration to Post-Quantum Cryptography Algorithms",
+      "category": "tech_career",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581616",
+      "title_hash": "28e38de8b3aa83f71163f03916e8cbdf1cfb7704",
+      "title": "Nepal Rastra Bank Publishes Daily Foreign Currency Exchange Rates",
+      "category": "bank_local",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581624",
+      "title_hash": "175a8692e033cafb2208301a0c925d6eedc91ec4",
+      "title": "Babai Lifting Project Completes Successful Tests to Alleviate Tulsipur Water Shortage",
+      "category": "local_city",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581619",
+      "title_hash": "a08eb4df3e2f2fd6b140bacfb6a377146a2a0500",
+      "title": "National Heritage Foundation Organizes Cultural Run on National Topi Day",
+      "category": "local_city",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+      "title_hash": "a924a68b6b6f0871a9494d081e13d16f74e86a4b",
+      "title": "Mikase Hayashi Launches New High School Time-Travel Manga",
+      "category": "anime",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
+      "title_hash": "3ba828ab785c283dedafdccd1127fabe14c333ab",
+      "title": "OMORI Manga Switches to Bimonthly Serialization Schedule",
+      "category": "anime",
+      "date_sent": "2026-12-31"
     }
   ]
 }
