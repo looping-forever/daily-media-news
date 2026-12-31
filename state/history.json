@@ -1070,6 +1070,41 @@
       "title": "California Rose Parade Postponed Due to Severe Winter Storm",
       "category": "world_major",
       "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16929",
+      "title_hash": "e6ef4f2729475c5586df4ef0a5996ae086bd02e7",
+      "title": "Tribhuvan University Expands Graduate Admission Form Deadline",
+      "category": "education_tu",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+      "title_hash": "2c11cd3921d72dfe337353cb378aae16ff1000a1",
+      "title": "Himalayan Avalanche Claims Lives in Remote Community",
+      "category": "world_major",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "arstechnica.com/information-technology/2026/12/31/ruby-4-1-0-addresses-the-rampocalypse",
+      "title_hash": "9f2d160ac1581895ea1543cb041ef107d2ed2e10",
+      "title": "Ruby 4.1.0 Addresses Memory Allocation Limits",
+      "category": "tech_career",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2088363/fifa-lifts-suspension-on-nepali-football",
+      "title_hash": "ffd644b95ee7be753313016cf5aabb0c25107442",
+      "title": "FIFA Lifts Suspension on All Nepal Football Association",
+      "category": "nepal",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "pcgamer.com/hardware/pc-gamer-hardware-awards-2026",
+      "title_hash": "4706eef7a48f5f984133f03a39e5588979fff90f",
+      "title": "PC Gamer Awards Highlight Top Hardware Innovations of 2026",
+      "category": "gaming",
+      "date_sent": "2026-12-31"
     }
   ]
 }
