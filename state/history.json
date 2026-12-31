@@ -1035,6 +1035,41 @@
       "title": "OMORI Manga Switches to Bimonthly Serialization Schedule",
       "category": "anime",
       "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581638",
+      "title_hash": "710bcf7aa7813654809e20ddcd380f824b0452de",
+      "title": "Kathmandu Minimum Temperature Drops to 5.5 Degrees Celsius",
+      "category": "local_city",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2026/12/2087852/russia-and-ukraine-enter-second-48-hour-ceasefire-preceded-by-deadly-attacks-on-both-sides",
+      "title_hash": "e28c880c1c11974d7dcf333e8ad4b28a8006d857",
+      "title": "Russia and Ukraine Enter Second 48-Hour Ceasefire",
+      "category": "world_major",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "title_hash": "6f03b96060a69c8f4e85cd54600bd1d7330e6214",
+      "title": "Federal Judge Rejects Tech Giants Bid to Block California Youth Social Media Law",
+      "category": "world_major",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "english.khabarhub.com/2026/31/581641",
+      "title_hash": "b0ba4d31fd1175187617ad47fb9fad7fd02315f5",
+      "title": "Nepal Secures 16 Gold Medals at International Karate Championship",
+      "category": "nepal",
+      "date_sent": "2026-12-31"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "title_hash": "95b0bffbb5d29010033ce5ad70b2b41030a3da0a",
+      "title": "California Rose Parade Postponed Due to Severe Winter Storm",
+      "category": "world_major",
+      "date_sent": "2026-12-31"
     }
   ]
 }
