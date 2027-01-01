@@ -6758,7 +6758,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "latest_development": "Confirmed: Techland is offering Call of Juarez Gunslinger for free to claim on Steam as part of its 35th anniversary celebration until Friday.",
       "alerted": false,
@@ -6768,7 +6768,7 @@
       "in_evening": "2026-12-10",
       "deadline": "2026-12-12",
       "effective_date": null,
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-3b82994aab34",
@@ -7710,7 +7710,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "latest_development": "Reported: The Champas-Turature road section along the Dumre-Besisahar highway in Tanahu will remain closed for seven and a half hours daily from today until Poush 2 due to ongoing construction work.",
       "alerted": false,
@@ -7720,7 +7720,7 @@
       "in_evening": null,
       "deadline": "2026-12-17",
       "effective_date": "2026-12-12",
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-b5e48e274702",
@@ -9082,7 +9082,7 @@
       ],
       "source_count": 1,
       "reliability": "tier3",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: Author Asato Asato's Yaebuki Kikan light novel series is receiving a manga adaptation drawn by Monaga Iwazu, scheduled to launch on December 25.",
       "latest_development": "Confirmed: Author Asato Asato's Yaebuki Kikan light novel series is receiving a manga adaptation drawn by Monaga Iwazu, scheduled to launch on December 25.",
       "alerted": false,
@@ -9092,7 +9092,7 @@
       "in_evening": "2026-12-13",
       "deadline": "2026-12-25",
       "effective_date": "2026-12-25",
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-d669573753a0",
@@ -10513,7 +10513,7 @@
       ],
       "source_count": 1,
       "reliability": "tier1",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Confirmed: The third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition are scheduled to take place in Pokhara on December 19-20.",
       "latest_development": "Confirmed: The third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition are scheduled to take place in Pokhara on December 19-20.",
       "alerted": false,
@@ -10523,7 +10523,7 @@
       "in_evening": null,
       "deadline": "2026-12-19",
       "effective_date": null,
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-da31c58b86f3",
@@ -10653,7 +10653,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Indian Premier League (IPL) 2027 mini-auction is scheduled to begin at 11:15 am Nepal Standard Time today, December 16, 2026, in Goa, India.",
       "latest_development": "Reported: The Indian Premier League (IPL) 2027 mini-auction is scheduled to begin at 11:15 am Nepal Standard Time today, December 16, 2026, in Goa, India.",
       "alerted": false,
@@ -10663,7 +10663,7 @@
       "in_evening": null,
       "deadline": "2026-12-16",
       "effective_date": "2026-12-16",
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-a07b9cc1cf3b",
@@ -11047,7 +11047,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "STALE",
+      "status": "RESOLVED",
       "known_facts": "Reported: The Nepal Communist Party (NCP) has finalized its 721-member central working committee following a meeting at its Parisdanda headquarters. The first formal meeting of the expanded body is scheduled for Poush 10.",
       "latest_development": "Reported: The Nepal Communist Party (NCP) has finalized its 721-member central working committee following a meeting at its Parisdanda headquarters. The first formal meeting of the expanded body is scheduled for Poush 10.",
       "alerted": false,
@@ -11057,7 +11057,7 @@
       "in_evening": "2026-12-16",
       "deadline": "2026-12-25",
       "effective_date": "2026-12-25",
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-0a3ab72d831b",
@@ -12338,7 +12338,7 @@
       ],
       "source_count": 1,
       "reliability": "tier2",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Reported: The United Nations is under pressure to appoint a replacement for Secretary-General Antonio Guterres by December 31, with seven candidates currently under consideration by the council.",
       "latest_development": "Reported: The United Nations is under pressure to appoint a replacement for Secretary-General Antonio Guterres by December 31, with seven candidates currently under consideration by the council.",
       "alerted": false,
@@ -12348,7 +12348,7 @@
       "in_evening": "2026-12-18",
       "deadline": "2026-12-31",
       "effective_date": null,
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-910bc5d5284d",
@@ -14078,7 +14078,7 @@
       ],
       "source_count": 1,
       "reliability": "tier1",
-      "status": "RESOLVED",
+      "status": "STALE",
       "known_facts": "Confirmed: The Dhulikhel–Khawa road section of the Arniko Highway is fully closed to traffic starting today until December 25 due to ongoing construction work.",
       "latest_development": "Confirmed: The Dhulikhel–Khawa road section of the Arniko Highway is fully closed to traffic starting today until December 25 due to ongoing construction work.",
       "alerted": false,
@@ -14088,7 +14088,7 @@
       "in_evening": null,
       "deadline": "2026-12-25",
       "effective_date": "2026-12-21",
-      "updated_at": "2027-01-01T18:41:26+05:45"
+      "updated_at": "2027-01-01T19:21:26+05:45"
     },
     {
       "event_id": "evt-c9eafe66dfdb",
@@ -20793,6 +20793,230 @@
       "deadline": null,
       "effective_date": null,
       "updated_at": "2027-01-01T18:41:27+05:45"
+    },
+    {
+      "event_id": "evt-924275a33bd4",
+      "event_key": "tu-iost-math-science-i-semester-exam",
+      "canonical_title": "Tribhuvan University Institute of Science and Technology Releases I Semester Exam Form Notice",
+      "category": "education_tu",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 9,
+      "sources": [
+        "iost.tu.edu.np/notices/16962"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Tribhuvan University's Institute of Science and Technology published the official exam form fill-up notice for the Bachelor in Mathematical Science I Semester-2083 program.",
+      "latest_development": "Confirmed: Tribhuvan University's Institute of Science and Technology published the official exam form fill-up notice for the Bachelor in Mathematical Science I Semester-2083 program.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-aa71357e8916",
+      "event_key": "tu-52nd-convocation-certificate-distribution",
+      "canonical_title": "Tribhuvan University Announces 52nd Convocation Certificate Distribution Details",
+      "category": "education_tu",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "tu.edu.np/notices/16939"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: Tribhuvan University published special information regarding certificate distribution for its 52nd Convocation ceremony.",
+      "latest_development": "Confirmed: Tribhuvan University published special information regarding certificate distribution for its 52nd Convocation ceremony.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-7a7611ad7615",
+      "event_key": "nagdhunga-piplamod-road-four-day-closure",
+      "canonical_title": "Tribhuvan Highway Road Section from Nagdhunga to Piplamod to Close for Four Days",
+      "category": "local_city",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 10,
+      "sources": [
+        "english.nepalnews.com/s/nation/nagdhunga-piplamod-road-to-close-for-four-days"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The road section from Nagdhunga to Piplamod under the Tribhuvan Highway will be completely closed for four days for construction and maintenance work.",
+      "latest_development": "Reported: The road section from Nagdhunga to Piplamod under the Tribhuvan Highway will be completely closed for four days for construction and maintenance work.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": "2027-01-01",
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-8f1953a29c99",
+      "event_key": "siraha-local-driving-license-distribution",
+      "canonical_title": "Siraha Begins Local Distribution of Printed Driving Licenses",
+      "category": "nepal",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "onlinekhabar.com/2027/01/2089094/distribution-of-printed-drivers-licenses-begins-at-the-local-level-in-siraha"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: The Transport Management Office in Lahan has started sending printed driving licenses to local levels, allowing service seekers to receive their licenses directly from their local municipality in Siraha.",
+      "latest_development": "Reported: The Transport Management Office in Lahan has started sending printed driving licenses to local levels, allowing service seekers to receive their licenses directly from their local municipality in Siraha.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-3c43cb58e4b8",
+      "event_key": "security-printing-center-postal-stamps-agreement",
+      "canonical_title": "Security Printing Center and Postal Services Department Sign Agreement for Postage Stamp Printing",
+      "category": "nepal",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 6,
+      "sources": [
+        "onlinekhabar.com/2027/01/2089093/agreement-between-security-printing-center-and-department-of-postal-services-for-printing-postage-stamps"
+      ],
+      "source_count": 1,
+      "reliability": "tier1",
+      "status": "NEW",
+      "known_facts": "Confirmed: The Security Printing Center and the Department of Postal Services signed an agreement to ensure secure and quality printing and supply of postage stamps in Nepal.",
+      "latest_development": "Confirmed: The Security Printing Center and the Department of Postal Services signed an agreement to ensure secure and quality printing and supply of postage stamps in Nepal.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-7a745e5f9c7d",
+      "event_key": "home-minister-indian-ambassador-border-talks",
+      "canonical_title": "Home Minister Holds Courtesy Meeting with Indian Ambassador on Border Management",
+      "category": "nepal",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 7,
+      "sources": [
+        "english.onlinekhabar.com/home-minister-border-indian-ambassador.html"
+      ],
+      "source_count": 1,
+      "reliability": "tier2",
+      "status": "NEW",
+      "known_facts": "Reported: Home Minister Sudan Gurung held a courtesy meeting with Indian Ambassador to Nepal Sudhakar Dalela at the Ministry of Home Affairs in Kathmandu to discuss digital border management.",
+      "latest_development": "Reported: Home Minister Sudan Gurung held a courtesy meeting with Indian Ambassador to Nepal Sudhakar Dalela at the Ministry of Home Affairs in Kathmandu to discuss digital border management.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-be5fe7bf19d2",
+      "event_key": "kakao-ent-spin-off-webtoon-kakaopage",
+      "canonical_title": "Kakao Entertainment to Spin Off Webtoon and Web Novel Business into KakaoPage",
+      "category": "anime",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": "2027-01-01",
+      "last_reported": "2027-01-01",
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Reported: Kakao Entertainment announced plans to spin off its webtoon and web novel business division and transfer operations to Kakao piccoma under the tentative company name KakaoPage.",
+      "latest_development": "Reported: Kakao Entertainment announced plans to spin off its webtoon and web novel business division and transfer operations to Kakao piccoma under the tentative company name KakaoPage.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": "2027-01-01",
+      "deadline": null,
+      "effective_date": null,
+      "updated_at": "2027-01-01T19:21:26+05:45"
+    },
+    {
+      "event_id": "evt-d5b3a572c0e0",
+      "event_key": "mushoku-tensei-season-3-part-2-july-2027",
+      "canonical_title": "Mushoku Tensei: Jobless Reincarnation Season 3 Part 2 Scheduled to Air in July 2027",
+      "category": "anime",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "first_reported": null,
+      "last_reported": null,
+      "importance": 0,
+      "personal_relevance": 8,
+      "sources": [
+        "animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-part-2-airs-july-2027/.245375"
+      ],
+      "source_count": 1,
+      "reliability": "tier3",
+      "status": "NEW",
+      "known_facts": "Confirmed: Production committees revealed a new teaser visual confirming that the second part of Mushoku Tensei: Jobless Reincarnation Season 3 will broadcast starting in July 2027.",
+      "latest_development": "Confirmed: Production committees revealed a new teaser visual confirming that the second part of Mushoku Tensei: Jobless Reincarnation Season 3 will broadcast starting in July 2027.",
+      "alerted": false,
+      "alert_count": 0,
+      "last_alerted": null,
+      "in_morning": null,
+      "in_evening": null,
+      "deadline": null,
+      "effective_date": "2027-07-01",
+      "updated_at": "2027-01-01T19:21:26+05:45"
     }
   ],
   "archived": [

@@ -209,7 +209,7 @@
       "evening": {
         "built_at": "2027-01-01T12:57:17Z",
         "source_health_state": "ok",
-        "story_count": 7
+        "story_count": 6
       },
       "morning": {
         "actions_dispatch_at": "2027-01-01T01:35:27Z",

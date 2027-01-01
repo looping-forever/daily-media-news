@@ -1119,6 +1119,48 @@
       "title": "Survivors Gather in Crans-Montana One Year After Fatal Swiss Ski Resort Fire",
       "category": "world_major",
       "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/nagdhunga-piplamod-road-to-close-for-four-days",
+      "title_hash": "3d48cf5e60eafa096c815aeb2bccb7bd1015a613",
+      "title": "Tribhuvan Highway Road Section from Nagdhunga to Piplamod to Close for Four Days",
+      "category": "local_city",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16962",
+      "title_hash": "c6beff7b27a187bea941af0a339613c0beeeddb2",
+      "title": "Tribhuvan University Institute of Science and Technology Releases I Semester Exam Form Notice",
+      "category": "education_tu",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "title_hash": "94126aa03c23d44f26641db6f8461c7ee4b94a48",
+      "title": "Kakao Entertainment to Spin Off Webtoon and Web Novel Business into KakaoPage",
+      "category": "anime",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "english.onlinekhabar.com/home-minister-border-indian-ambassador.html",
+      "title_hash": "ce9f9d128bd71e28ae71f167a50726125cd0fa41",
+      "title": "Home Minister Holds Courtesy Meeting with Indian Ambassador on Border Management",
+      "category": "nepal",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2027/01/2089094/distribution-of-printed-drivers-licenses-begins-at-the-local-level-in-siraha",
+      "title_hash": "c66e4b4b5c0a725a7cc6ab957359f3cbdc06bc79",
+      "title": "Siraha Begins Local Distribution of Printed Driving Licenses",
+      "category": "nepal",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2027/01/2089093/agreement-between-security-printing-center-and-department-of-postal-services-for-printing-postage-stamps",
+      "title_hash": "c12bbab1e65c198cae3f5a04680bb22424e118f8",
+      "title": "Security Printing Center and Postal Services Department Sign Agreement for Postage Stamp Printing",
+      "category": "nepal",
+      "date_sent": "2027-01-01"
     }
   ]
 }
