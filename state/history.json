@@ -1070,6 +1070,55 @@
       "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
       "category": "manga_manhwa_manhua",
       "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "iost.tu.edu.np/notices/16963",
+      "title_hash": "1f951d7ed5a57ae6047cce346da915b0866ac1c0",
+      "title": "Tribhuvan University Publishes Make Up Exam Form Fill Up Notice for Bachelor in Mathematical Science VIII Semester",
+      "category": "education_tu",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/capital/over-2000-drivers-booked-for-traffic-violations-in-kathmandu-on-new-year",
+      "title_hash": "3e28ee157d0dd4f025d1e3ed76d667aef35d1005",
+      "title": "Kathmandu Valley Traffic Police Book Over 2,000 Drivers for Rule Violations on New Year",
+      "category": "local_city",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+      "title_hash": "6a96d444db919e9fadfa96c5c0facc856bfaabf8",
+      "title": "Pope Leo XIV Issues New Year Appeal for Peace Amid Global Conflicts",
+      "category": "world_major",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "title_hash": "14f35ab5e5cbf2c7dd6a329825de2b61652d0166",
+      "title": "The Quintessential Quintuplets Franchise Announces 10th Anniversary Visual and New Video Game",
+      "category": "anime",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "onlinekhabar.com/2027/01/2089043/ministry-of-energy-closely-monitors-procurement-process-of-alternative-energy-promotion-center",
+      "title_hash": "971a52b3d8f26a18433b3dc52d9de37b02e532ad",
+      "title": "Ministry of Energy Closely Monitors Procurement Process of Alternative Energy Promotion Center",
+      "category": "nepal",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue",
+      "title_hash": "6fac65d0479bf6ebb73f54f4e1b057c5dd619b8a",
+      "title": "Indian-Administered Kashmir Holds Funerals Following Deadly Gurez Avalanche",
+      "category": "world_major",
+      "date_sent": "2027-01-01"
+    },
+    {
+      "url_normalized": "bbc.co.uk/news/videos/cmlyygv2xp23o",
+      "title_hash": "d85d737d0c6a3858ab8789f0278928af5b408e0c",
+      "title": "Survivors Gather in Crans-Montana One Year After Fatal Swiss Ski Resort Fire",
+      "category": "world_major",
+      "date_sent": "2027-01-01"
     }
   ]
 }
