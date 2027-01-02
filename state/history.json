@@ -1063,6 +1063,41 @@
       "title": "OpenAudible Project Discontinued",
       "category": "tech_career",
       "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+      "title_hash": "e0d96dbda74d00671847a46cc20c5fc691054913",
+      "title": "Escalation in Middle East: U.S.-Israeli Strikes on Iran",
+      "category": "world_major",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/nepali-citizens-in-uae-urged-to-stay-alert-in-view-of-middle-east-tensions",
+      "title_hash": "3f36adde4fe4ee714aa0edea2a805dc05a089f9c",
+      "title": "Nepali Citizens in UAE Urged to Maintain Vigilance",
+      "category": "nepal",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "title_hash": "d0064915b866162afd8f777dd1889b96392b13a0",
+      "title": "PlayStation Plus January 2027 Monthly Games Revealed",
+      "category": "gaming",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+      "title_hash": "44f6c8275968221a2bcbd2ccb070cee218a31a4c",
+      "title": "MangaGamer Releases Third Season of 'Rose Guns Days'",
+      "category": "anime",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/two-die-in-auto-rickshaw-accident-in-dang",
+      "title_hash": "e82bdae89963e84930b86f4b4c16e1fd948284fc",
+      "title": "Fatal Road Accident in Dang",
+      "category": "nepal",
+      "date_sent": "2027-01-02"
     }
   ]
 }
