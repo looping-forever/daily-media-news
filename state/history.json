@@ -1035,6 +1035,34 @@
       "title": "Voice Actor Junya Enoki Announces Marriage",
       "category": "anime",
       "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "tu.edu.np/notices/16943",
+      "title_hash": "f9ce4152d947ddf234707ac74f09a73d54679f18",
+      "title": "Tribhuvan University Issues Tender Call",
+      "category": "education_tu",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "english.nepalnews.com/s/nation/conservationists-demand-relocation-of-festival-venue",
+      "title_hash": "e3357566aaf094b306b26d2c9a757b7f1edfa6c8",
+      "title": "Conservationists Request Trade Festival Venue Relocation",
+      "category": "local_city",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+      "title_hash": "50443e1070840dbb9a246c79beab9d5c7186d8bc",
+      "title": "Update: Senate Armed Forces Committee Chair Criticizes Strikes",
+      "category": "world_major",
+      "date_sent": "2027-01-02"
+    },
+    {
+      "url_normalized": "openaudible.org",
+      "title_hash": "d5a1ff4ef04f1a0ac9a14f972e65467d011c8025",
+      "title": "OpenAudible Project Discontinued",
+      "category": "tech_career",
+      "date_sent": "2027-01-02"
     }
   ]
 }
